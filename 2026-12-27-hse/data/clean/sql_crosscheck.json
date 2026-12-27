@@ -1,0 +1,47 @@
+{
+  "sql_bearer_shares_2024_25": [
+    [
+      "Individuals",
+      14483.0,
+      59.0
+    ],
+    [
+      "Employers",
+      4627.0,
+      18.8
+    ],
+    [
+      "Government / taxpayer",
+      5443.0,
+      22.2
+    ]
+  ],
+  "sql_ill_vs_injury_2024_25": [
+    [
+      "Injury- Fatalility and Non-fatal",
+      6924.0
+    ],
+    [
+      "Ill health - All",
+      17631.0
+    ]
+  ],
+  "sql_top_industries": [
+    [
+      "Q: Human health / Social work",
+      3840.0
+    ],
+    [
+      "J-N: Professional, technical, financial and admin services",
+      3652.0
+    ],
+    [
+      "Industry not known6",
+      2839.0
+    ],
+    [
+      "G: Wholesale and retail, repair of vehicles",
+      2612.0
+    ]
+  ]
+}

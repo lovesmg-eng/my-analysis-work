@@ -1,0 +1,53 @@
+{
+  "period": "2024/25, 2025 prices, Great Britain",
+  "total_gbp_m": 24555.0,
+  "total_ci_gbp_m": [
+    22891.0,
+    26218.0
+  ],
+  "ill_health_gbp_m": 17631.0,
+  "ill_health_share_pct": 71.8,
+  "injury_gbp_m": 6924.0,
+  "injury_share_pct": 28.2,
+  "ill_health_change_vs_2019_20_pct": 23.5,
+  "injury_change_vs_2019_20_pct": -28.1,
+  "total_change_vs_2019_20_pct": 2.7,
+  "ill_health_ci_overlap_2019_20": false,
+  "injury_ci_overlap_2019_20": false,
+  "total_ci_overlap_2019_20": true,
+  "bearer_gbp_m": {
+    "Individuals": 14483.0,
+    "Employers": 4627.0,
+    "Government / taxpayer": 5443.0
+  },
+  "bearer_share_pct": {
+    "Individuals": 59.0,
+    "Employers": 18.8,
+    "Government / taxpayer": 22.2
+  },
+  "individuals_to_employers_ratio": 3.13,
+  "human_costs_gbp_m": 13644.0,
+  "human_costs_share_pct": 55.6,
+  "top_named_industry": {
+    "cost_due_to": "Ill health and injury",
+    "industry": "Q: Human health / Social work",
+    "central_gbp_m": 3840.0,
+    "ci_low_gbp_m": 3205.0,
+    "ci_high_gbp_m": 4476.0
+  },
+  "second_named_industry": {
+    "cost_due_to": "Ill health and injury",
+    "industry": "J-N: Professional, technical, financial and admin services",
+    "central_gbp_m": 3652.0,
+    "ci_low_gbp_m": 2979.0,
+    "ci_high_gbp_m": 4325.0
+  },
+  "industry_not_known_gbp_m": 2839.0,
+  "industry_not_known_share_pct": 11.6,
+  "west_midlands_gbp_m": 2115.0,
+  "reconciliation_gbp_m": {
+    "COST02_total": 24555.0,
+    "COST03_total": 24553.0,
+    "COST01_total": 24554.0
+  }
+}

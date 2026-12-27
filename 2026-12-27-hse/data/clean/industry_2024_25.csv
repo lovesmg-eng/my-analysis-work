@@ -1,0 +1,41 @@
+cost_due_to,industry,central_gbp_m,ci_low_gbp_m,ci_high_gbp_m
+Ill health,"A: Agriculture, forestry and fishing8",,,
+Ill health,"B, D, E: Mining and quarrying, electricity, gas, steam and air conditioning supply, water supply; sewerage, waste management and remediation activities8",,,
+Ill health,C: Manufacturing,1186.0,792.0,1580.0
+Ill health,F: Construction,766.0,460.0,1072.0
+Ill health,"G: Wholesale and retail, repair of vehicles",1560.0,1157.0,1964.0
+Ill health,H: Transportation and storage,821.0,533.0,1108.0
+Ill health,I: Accommodation and food services,497.0,244.0,751.0
+Ill health,"J-N: Professional, technical, financial and admin services",3092.0,2460.0,3723.0
+Ill health,O: Public administration / defence,2092.0,1579.0,2605.0
+Ill health,P: Education,1623.0,1167.0,2080.0
+Ill health,Q: Human health / Social work,2908.0,2356.0,3460.0
+Ill health,"R-U: Arts, entertainment, recreation and other services.",694.0,429.0,960.0
+Ill health,Industry not known6,2172.0,1678.0,2667.0
+Injury,"A: Agriculture, forestry and fishing5",,,
+Injury,"B, D, E: Mining and quarrying, electricity, gas, steam and air conditioning supply, water supply; sewerage, waste management and remediation activities5",,,
+Injury,C: Manufacturing,592.0,373.0,811.0
+Injury,F: Construction,648.0,427.0,870.0
+Injury,"G: Wholesale and retail, repair of vehicles",1051.0,732.0,1370.0
+Injury,H: Transportation and storage,455.0,254.0,657.0
+Injury,I: Accommodation and food services,245.0,121.0,369.0
+Injury,"J-N: Professional, technical, financial and admin services",560.0,339.0,781.0
+Injury,O: Public administration / defence,414.0,220.0,609.0
+Injury,P: Education,662.0,418.0,907.0
+Injury,Q: Human health / Social work,932.0,629.0,1235.0
+Injury,"R-U: Arts, entertainment, recreation and other services.",285.0,138.0,431.0
+Injury,Industry not known6,667.0,395.0,938.0
+Injury,Total7,6862.0,6038.0,7686.0
+Ill health and injury,"A: Agriculture, forestry and fishing",160.0,81.0,240.0
+Ill health and injury,"B, D, E: Mining and quarrying, electricity, gas, steam and air conditioning supply, water supply; sewerage, waste management and remediation activities",409.0,197.0,622.0
+Ill health and injury,C: Manufacturing,1778.0,1325.0,2231.0
+Ill health and injury,F: Construction,1414.0,1035.0,1793.0
+Ill health and injury,"G: Wholesale and retail, repair of vehicles",2612.0,2095.0,3128.0
+Ill health and injury,H: Transportation and storage,1276.0,924.0,1628.0
+Ill health and injury,I: Accommodation and food services,742.0,460.0,1025.0
+Ill health and injury,"J-N: Professional, technical, financial and admin services",3652.0,2979.0,4325.0
+Ill health and injury,O: Public administration / defence,2506.0,1954.0,3059.0
+Ill health and injury,P: Education,2286.0,1765.0,2806.0
+Ill health and injury,Q: Human health / Social work,3840.0,3205.0,4476.0
+Ill health and injury,"R-U: Arts, entertainment, recreation and other services.",979.0,675.0,1282.0
+Ill health and injury,Industry not known6,2839.0,2272.0,3407.0

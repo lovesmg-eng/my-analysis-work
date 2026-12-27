@@ -1,0 +1,43 @@
+cost_due_to,region,central_gbp_m,ci_low_gbp_m,ci_high_gbp_m
+Ill health,England- Overall,14118.0,12911.0,15325.0
+Ill health,England- North East,575.0,338.0,813.0
+Ill health,England- North West,2128.0,1592.0,2663.0
+Ill health,England- Yorkshire & the Humber,1776.0,1339.0,2213.0
+Ill health,England- East Midlands,876.0,595.0,1157.0
+Ill health,England- West Midlands,1260.0,888.0,1632.0
+Ill health,England- East,1343.0,980.0,1706.0
+Ill health,England- London,2479.0,1858.0,3100.0
+Ill health,England- South East,2141.0,1631.0,2652.0
+Ill health,England- South West,1539.0,1163.0,1916.0
+Ill health,Wales,440.0,207.0,672.0
+Ill health,Scotland,1316.0,948.0,1684.0
+Ill health,Country/Region not known4,1758.0,1298.0,2217.0
+Ill health,Total,17631.0,16298.0,18963.0
+Injury,England- Overall,5810.0,5064.0,6556.0
+Injury,England- North East,139.0,34.0,245.0
+Injury,England- North West,546.0,321.0,771.0
+Injury,England- Yorkshire & the Humber,479.0,285.0,672.0
+Injury,England- East Midlands,677.0,423.0,930.0
+Injury,England- West Midlands,855.0,551.0,1159.0
+Injury,England- East,711.0,466.0,956.0
+Injury,England- London,666.0,384.0,948.0
+Injury,England- South East,932.0,640.0,1223.0
+Injury,England- South West,806.0,528.0,1083.0
+Injury,Wales,191.0,86.0,297.0
+Injury,Scotland,459.0,286.0,632.0
+Injury,Country/Region not known4,463.0,251.0,675.0
+Injury,Total,6924.0,6096.0,7753.0
+Ill health and injury,England- Overall,19928.0,18441.0,21415.0
+Ill health and injury,England- North East,714.0,454.0,975.0
+Ill health and injury,England- North West,2673.0,2090.0,3257.0
+Ill health and injury,England- Yorkshire & the Humber,2254.0,1775.0,2734.0
+Ill health and injury,England- East Midlands,1553.0,1172.0,1933.0
+Ill health and injury,England- West Midlands,2115.0,1632.0,2598.0
+Ill health and injury,England- East,2054.0,1616.0,2493.0
+Ill health and injury,England- London,3145.0,2460.0,3830.0
+Ill health and injury,England- South East,3073.0,2480.0,3666.0
+Ill health and injury,England- South West,2345.0,1875.0,2815.0
+Ill health and injury,Wales,631.0,375.0,887.0
+Ill health and injury,Scotland,1775.0,1368.0,2182.0
+Ill health and injury,Country/Region not known4,2221.0,1713.0,2729.0
+Ill health and injury,Total,24555.0,22891.0,26219.0

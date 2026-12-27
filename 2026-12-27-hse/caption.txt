@@ -1,0 +1,35 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+Who pays when work makes people ill or injured?
+
+The problem
+Safety reporting usually counts injuries. It rarely asks what harm costs, or who carries that cost. I examined the Health and Safety Executive Costs to Britain dataset for 2024/25, in 2025 prices, to see how the bill is shared and whether the mix is changing.
+
+Dataset source
+Health and Safety Executive, Costs to Britain dataset (COST01, COST02, COST03, COSTIND and COSTREG), 2024/25, Great Britain.
+https://www.hse.gov.uk/statistics/assets/docs/costs_tables.xlsx
+
+Data preparation
+Year labels were standardised, suppressed industry cells were treated as missing rather than zero, and totals were reconciled across the five tables. The published totals differ by no more than £2 million between COST01, COST02 and COST03, which is rounding. Confidence intervals were ordered and tested for overlap before any change was described as clear.
+
+KPIs
+Total cost to society, share by cost bearer, ill health against injury share, change since 2019/20, and confidence interval overlap.
+
+Findings
+Workplace injury and new cases of work related ill health cost society £24.6 billion in 2024/25, with a 95% confidence interval of £22.9 billion to £26.2 billion.
+Individuals and families bear £14.48 billion, 59.0% of the total. Government and the taxpayer bear £5.44 billion (22.2%) and employers £4.63 billion (18.8%). The individual share is more than three times the employer share.
+Ill health accounts for £17.6 billion, 71.8% of the cost, against £6.9 billion for injury. Since 2019/20 the ill health cost is up 23.5% and the injury cost is down 28.1%. Their confidence intervals do not overlap, so both moves are clear. The total is up only 2.7% and its interval overlaps, so the real story is the changing mix.
+Human costs, the monetised value of pain and lost quality of life, are £13.6 billion, 55.6% of the whole bill. Human health and social work is the largest named industry at £3.84 billion, and the West Midlands accounts for £2.12 billion.
+
+Limitations
+The estimates rest mainly on Labour Force Survey self reports averaged over three years, with fatal injuries from RIDDOR. Ill health from past working conditions, such as most occupational cancer, is largely excluded, and human costs are inherently hard to value. Industry was not known for £2.84 billion, 11.6% of the total, which limits industry comparisons.
+
+Recommendation
+Judge prevention on ill health and on who bears the cost, not on injury counts alone, and report the confidence interval alongside every figure. A falling injury trend is not the same as a falling cost of harm.
+
+Does your organisation track the cost of ill health with the same discipline as injury counts?
+
+Dataset source: Health and Safety Executive, Costs to Britain dataset, hse.gov.uk, 2024/25 in 2025 prices. Analysis by Emmanuel Chukwukereuba.
+
+#HealthAndSafety #DataAnalytics #HSE #OccupationalHealth #DataVisualisation

@@ -1,0 +1,115 @@
+{
+  "school": {
+    "rows": 900,
+    "columns": 7,
+    "unique_person_keys": 900,
+    "duplicate_keys": 0,
+    "missing_cells_pct": 0.37,
+    "date_min": "2129-09-01",
+    "date_max": "2129-09-01",
+    "invalid_dates": 0,
+    "future_after_2026": 900
+  },
+  "survey": {
+    "rows": 1000,
+    "columns": 10,
+    "unique_person_keys": 1000,
+    "duplicate_keys": 0,
+    "missing_cells_pct": 3.63,
+    "date_min": "2129-11-01",
+    "date_max": "2129-11-30",
+    "invalid_dates": 0,
+    "future_after_2026": 1000
+  },
+  "tax": {
+    "rows": 3000,
+    "columns": 8,
+    "unique_person_keys": 3000,
+    "duplicate_keys": 0,
+    "missing_cells_pct": 0.31,
+    "date_min": "2129-12-01",
+    "date_max": "2129-12-01",
+    "invalid_dates": 0,
+    "future_after_2026": 3000
+  },
+  "gp": {
+    "rows": 6003,
+    "columns": 7,
+    "unique_person_keys": 5999,
+    "duplicate_keys": 4,
+    "missing_cells_pct": 0.0,
+    "date_min": "2125-01-01",
+    "date_max": "2130-01-01",
+    "invalid_dates": 0,
+    "future_after_2026": 6003
+  },
+  "linkage": [
+    {
+      "pair": "school-survey",
+      "matched_keys": 123,
+      "pct_of_smaller": 13.7
+    },
+    {
+      "pair": "school-tax",
+      "matched_keys": 14,
+      "pct_of_smaller": 1.6
+    },
+    {
+      "pair": "school-gp",
+      "matched_keys": 702,
+      "pct_of_smaller": 78.0
+    },
+    {
+      "pair": "survey-tax",
+      "matched_keys": 426,
+      "pct_of_smaller": 42.6
+    },
+    {
+      "pair": "survey-gp",
+      "matched_keys": 415,
+      "pct_of_smaller": 41.5
+    },
+    {
+      "pair": "tax-gp",
+      "matched_keys": 1935,
+      "pct_of_smaller": 64.5
+    }
+  ],
+  "unique_people_all": 7626,
+  "in_all_four": 2,
+  "survey_income": {
+    "recorded": 668,
+    "missing": 332,
+    "median": 34600.0,
+    "mean": 36210.0,
+    "p90": 60300.0
+  },
+  "survey_employment_top": {
+    "Employed Full-Time": 506,
+    "Child - school age": 187,
+    "Employed Part-Time": 162,
+    "Retired": 46,
+    "Economically Inactive": 40
+  },
+  "survey_sex": {
+    "Female": 517,
+    "Male": 483
+  },
+  "tax_paid": {
+    "recorded": 3000,
+    "median": 4286.0,
+    "mean": 5340.0,
+    "total_m": 16.02,
+    "zero_or_negative": 237
+  },
+  "nhs": {
+    "gp_unique": 6003,
+    "school_unique": 899,
+    "shared_nhs": 791
+  },
+  "sql_crosscheck": {
+    "survey-gp": 415,
+    "school-gp": 702,
+    "survey-tax": 426
+  }
+}

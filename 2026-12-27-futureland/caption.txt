@@ -1,0 +1,9 @@
+Four datasets. One population. How well do they join?
+
+Dataset source: Futureland school census, survey, tax and GP files.
+
+10,903 records gave 7,626 unique people. Only 2 people appear in all four datasets. School to GP linkage is 78.0%, survey to GP is 41.5%, school to tax is 1.6%.
+
+Fix identifiers and reference dates before using linked data for decisions.
+
+#DataAnalysis #DataQuality #RecordLinkage #PublicSectorData #SeniorDataAnalyst

@@ -1,0 +1,5 @@
+dataset,rows,columns,unique_person_keys,duplicate_keys,missing_cells_pct,date_min,date_max,invalid_dates,future_after_2026
+school,900,7,900,0,0.37,2129-09-01,2129-09-01,0,900
+survey,1000,10,1000,0,3.63,2129-11-01,2129-11-30,0,1000
+tax,3000,8,3000,0,0.31,2129-12-01,2129-12-01,0,3000
+gp,6003,7,5999,4,0.0,2125-01-01,2130-01-01,0,6003

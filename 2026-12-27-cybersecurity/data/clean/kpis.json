@@ -1,0 +1,73 @@
+{
+  "epss_model_version": "v2026.06.15",
+  "epss_score_date": "2026-12-26T12:00:21Z",
+  "epss_cves": 434534,
+  "kev_version": "2026.12.23",
+  "kev_released": "2026-12-23T17:48:01.4745Z",
+  "kev_cves": 1867,
+  "kev_unmatched_in_epss": 0,
+  "median_epss_all_pct": 0.599,
+  "median_epss_kev_pct": 57.3,
+  "median_epss_kev_2026_pct": 43.3,
+  "kev_2026_additions": 383,
+  "kev_2026_ge_10pct": 68.1,
+  "kev_ransomware_known": 366,
+  "kev_ransomware_ge_10pct": 87.7,
+  "kev_below_1pct": 51,
+  "thresholds": [
+    {
+      "threshold": 0.01,
+      "queue_cves": 153682,
+      "queue_share_pct": 35.37,
+      "kev_captured": 1816,
+      "kev_coverage_pct": 97.3,
+      "kev_missed": 51,
+      "kev_share_of_queue_pct": 1.18
+    },
+    {
+      "threshold": 0.05,
+      "queue_cves": 31803,
+      "queue_share_pct": 7.32,
+      "kev_captured": 1550,
+      "kev_coverage_pct": 83.0,
+      "kev_missed": 317,
+      "kev_share_of_queue_pct": 4.87
+    },
+    {
+      "threshold": 0.1,
+      "queue_cves": 17993,
+      "queue_share_pct": 4.14,
+      "kev_captured": 1421,
+      "kev_coverage_pct": 76.1,
+      "kev_missed": 446,
+      "kev_share_of_queue_pct": 7.9
+    },
+    {
+      "threshold": 0.2,
+      "queue_cves": 10500,
+      "queue_share_pct": 2.42,
+      "kev_captured": 1258,
+      "kev_coverage_pct": 67.4,
+      "kev_missed": 609,
+      "kev_share_of_queue_pct": 11.98
+    },
+    {
+      "threshold": 0.5,
+      "queue_cves": 4518,
+      "queue_share_pct": 1.04,
+      "kev_captured": 984,
+      "kev_coverage_pct": 52.7,
+      "kev_missed": 883,
+      "kev_share_of_queue_pct": 21.78
+    },
+    {
+      "threshold": 0.9,
+      "queue_cves": 881,
+      "queue_share_pct": 0.2,
+      "kev_captured": 535,
+      "kev_coverage_pct": 28.7,
+      "kev_missed": 1332,
+      "kev_share_of_queue_pct": 60.73
+    }
+  ]
+}

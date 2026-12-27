@@ -1,0 +1,11 @@
+A probability score can shrink your patch queue. It cannot replace known exploitation.
+
+Dataset source: FIRST EPSS daily scores, model v2026.06.15, scored 26 December 2026; CISA Known Exploited Vulnerabilities catalogue, version 2026.12.23.
+
+Patching only CVEs scoring 10% or more cuts the queue from 434,534 to 17,993. But 446 known exploited flaws sit below that line, 23.9% of the catalogue. Even a 1% line misses 51.
+
+Use EPSS to order the queue. Patch known exploited flaws first, whatever the score says.
+
+Where does your team draw the line?
+
+#CyberSecurity #VulnerabilityManagement #DataAnalysis #PatchManagement #InfoSec

@@ -1,0 +1,313 @@
+vendor,additions_all,share_all_pct
+Microsoft,396,21.2
+Cisco,106,5.7
+Apple,99,5.3
+Adobe,84,4.5
+Google,78,4.2
+Oracle,46,2.5
+Apache,45,2.4
+Ivanti,38,2.0
+Fortinet,34,1.8
+Linux,33,1.8
+Citrix,27,1.4
+VMware,26,1.4
+D-Link,26,1.4
+Mitel,20,1.1
+SonicWall,20,1.1
+Synacor,19,1.0
+Palo Alto Networks,17,0.9
+Android,17,0.9
+SAP,16,0.9
+Samsung,15,0.8
+Zyxel,14,0.7
+Atlassian,14,0.7
+Mozilla,13,0.7
+Qualcomm,12,0.6
+Trend Micro,12,0.6
+F5,11,0.6
+QNAP,11,0.6
+Roundcube,11,0.6
+SolarWinds,11,0.6
+Progress,9,0.5
+Red Hat,9,0.5
+Arm,9,0.5
+IBM,9,0.5
+Zoho,9,0.5
+Drupal,8,0.4
+NETGEAR,8,0.4
+Juniper,8,0.4
+Broadcom,8,0.4
+Sophos,7,0.4
+WordPress,7,0.4
+N-able,6,0.3
+Veeam,6,0.3
+TP-Link,6,0.3
+GitLab,6,0.3
+Check Point,6,0.3
+Jenkins,6,0.3
+Exim,5,0.3
+Plex,5,0.3
+DrayTek,5,0.3
+PaperCut,5,0.3
+Langflow,5,0.3
+RARLAB,5,0.3
+GNU,5,0.3
+MikroTik,5,0.3
+Acronis,5,0.3
+JetBrains,5,0.3
+OSGeo,5,0.3
+Meta Platforms,4,0.2
+Liferay,4,0.2
+JFrog,4,0.2
+Barracuda Networks,4,0.2
+Sangoma,4,0.2
+Fortra,4,0.2
+Sitecore,4,0.2
+Kentico,4,0.2
+SimpleHelp,4,0.2
+WatchGuard,4,0.2
+Gladinet,4,0.2
+ConnectWise,4,0.2
+Nagios,4,0.2
+Accellion,4,0.2
+GIGABYTE,4,0.2
+BeyondTrust,4,0.2
+BerriAI,4,0.2
+Ubiquiti,4,0.2
+Craft CMS,4,0.2
+Arista,4,0.2
+Dassault Systèmes,3,0.2
+Elastic,3,0.2
+ServiceNow,3,0.2
+VMware Tanzu,3,0.2
+Rejetto,3,0.2
+Rails,3,0.2
+PHP,3,0.2
+ASUS,3,0.2
+Realtek,3,0.2
+Laravel,3,0.2
+TeleMessage,3,0.2
+TrueConf,3,0.2
+SmarterTools,3,0.2
+CrushFTP,3,0.2
+SysAid,3,0.2
+ImageMagick,3,0.2
+SaltStack,3,0.2
+PHP Group,3,0.2
+Danfoss,3,0.2
+Kaseya,3,0.2
+Qlik,3,0.2
+Veritas,3,0.2
+Tenda,3,0.2
+DotNetNuke (DNN),3,0.2
+Unraid,2,0.1
+OpenBSD,2,0.1
+MongoDB,2,0.1
+PEAR,2,0.1
+TIBCO,2,0.1
+Telerik,2,0.1
+Dahua,2,0.1
+Intel,2,0.1
+Versa,2,0.1
+MinIO,2,0.1
+Zammad GmbH,2,0.1
+Metabase,2,0.1
+ONLYOFFICE,2,0.1
+Dell,2,0.1
+LiteSpeed,2,0.1
+ThinkPHP,2,0.1
+WSO2,2,0.1
+ownCloud,2,0.1
+Ahsay,2,0.1
+Siemens,2,0.1
+Hikvision,2,0.1
+Quest,2,0.1
+IETF,2,0.1
+Wing FTP Server,2,0.1
+vBulletin,2,0.1
+Advantive,2,0.1
+Hitachi Vantara,2,0.1
+Sonatype,2,0.1
+EyesOfNetwork,2,0.1
+Grafana Labs,2,0.1
+CWP,2,0.1
+Six Apart,2,0.1
+Paessler,2,0.1
+Hewlett Packard (HP),2,0.1
+Quantum,2,0.1
+OpenPLC,2,0.1
+Commvault,2,0.1
+Aviatrix,2,0.1
+GeoVision,2,0.1
+PTZOptics,2,0.1
+Reolink,2,0.1
+Zabbix,2,0.1
+NUUO,2,0.1
+Cleo,2,0.1
+CyberPersons,2,0.1
+Array Networks,2,0.1
+Dasan,2,0.1
+Hewlett Packard Enterprise (HPE),2,0.1
+Sudo,2,0.1
+Vite,2,0.1
+Micro Focus,2,0.1
+Ignite Realtime,1,0.1
+Netwrix,1,0.1
+SolarView,1,0.1
+Trimble,1,0.1
+Audinate,1,0.1
+7-Zip,1,0.1
+JQuery,1,0.1
+Acclaim Systems,1,0.1
+ProjectSend,1,0.1
+North Grid,1,0.1
+Nostromo,1,0.1
+ScienceLogic,1,0.1
+Docker,1,0.1
+Twilio,1,0.1
+Justice AV Solutions,1,0.1
+NextGen Healthcare,1,0.1
+Nice,1,0.1
+Sunhillo,1,0.1
+Joomla!,1,0.1
+Spreadsheet::ParseExcel,1,0.1
+FXC,1,0.1
+Unitronics,1,0.1
+Kingsoft,1,0.1
+Code Aurora,1,0.1
+dotCMS,1,0.1
+WebRTC,1,0.1
+TYPO3,1,0.1
+Redis,1,0.1
+QNAP Systems,1,0.1
+Webmin,1,0.1
+Treck TCP/IP stack,1,0.1
+ChakraCore,1,0.1
+TeamViewer,1,0.1
+Grandstream,1,0.1
+October CMS,1,0.1
+Yealink,1,0.1
+Claris,1,0.1
+Grafana,1,0.1
+ADOdb,1,0.1
+Argo Project,1,0.1
+Primetek,1,0.1
+FatPipe,1,0.1
+Embedthis,1,0.1
+PHPUnit,1,0.1
+ForgeRock,1,0.1
+McAfee,1,0.1
+Netis,1,0.1
+PlaySMS,1,0.1
+rConfig,1,0.1
+SIMalliance,1,0.1
+Sumavision,1,0.1
+Symantec,1,0.1
+TVT,1,0.1
+Collabora,1,0.1
+SugarCRM,1,0.1
+ISC,1,0.1
+Strapi,1,0.1
+Ruckus Wireless,1,0.1
+Novi Survey,1,0.1
+Samba,1,0.1
+XStream,1,0.1
+Teclib,1,0.1
+ZK Framework,1,0.1
+Cacti,1,0.1
+TerraMaster,1,0.1
+EG Secure Solutions,1,0.1
+SignalWire,1,0.1
+Delta Electronics,1,0.1
+Artifex,1,0.1
+WebKitGTK,1,0.1
+OpenSSL,1,0.1
+Crestron,1,0.1
+Schneider Electric,1,0.1
+Trihedral,1,0.1
+InduSoft,1,0.1
+Alcatel,1,0.1
+Srimax,1,0.1
+Splunk,1,0.1
+Widget Factory,1,0.1
+Mirasvit,1,0.1
+Nx,1,0.1
+TanStack,1,0.1
+Daemon,1,0.1
+WebPros,1,0.1
+Marimo,1,0.1
+Aquasecurity,1,0.1
+n8n,1,0.1
+Omnissa,1,0.1
+Checkbox,1,0.1
+Npm package,1,0.1
+Ping Identity,1,0.1
+Vercel,1,0.1
+LG,1,0.1
+Arcserve,1,0.1
+D-Link and TRENDnet,1,0.1
+phpMyAdmin,1,0.1
+Pulse Secure,1,0.1
+Pi-hole,1,0.1
+Perl,1,0.1
+Amcrest,1,0.1
+GPUStack,1,0.1
+Arcadyan,1,0.1
+BQE,1,0.1
+Vates,1,0.1
+Optimizely,1,0.1
+Idunno,1,0.1
+Project MONAI,1,0.1
+Synology,1,0.1
+Vanderbilt University,1,0.1
+Perforce,1,0.1
+UnrealIRCd,1,0.1
+Openwave Messaging Limited,1,0.1
+MediaTek,1,0.1
+KNX Association,1,0.1
+Balbooa,1,0.1
+iCagenda,1,0.1
+JoomShaper,1,0.1
+Joomlack,1,0.1
+PTC,1,0.1
+Lantronix,1,0.1
+Git,1,0.1
+Looking Glass,1,0.1
+AMI,1,0.1
+Rockwell,1,0.1
+Erlang,1,0.1
+ZKTeco,1,0.1
+Fuel CMS,1,0.1
+MDaemon,1,0.1
+FreeType,1,0.1
+Yiiframework,1,0.1
+Qualitia,1,0.1
+reviewdog,1,0.1
+NAKIVO,1,0.1
+Edimax,1,0.1
+tj-actions,1,0.1
+Wazuh,1,0.1
+Soliton Systems K.K,1,0.1
+TeamT5,1,0.1
+Notepad++,1,0.1
+React Native Community,1,0.1
+Prettier,1,0.1
+Gogs,1,0.1
+Digiever,1,0.1
+Sierra Wireless,1,0.1
+Meta,1,0.1
+XWiki,1,0.1
+Motex,1,0.1
+DD-WRT,1,0.1
+SKYSEA,1,0.1
+Smartbedded,1,0.1
+Libraesva,1,0.1
+Adminer,1,0.1
+ProFTPD,1,0.1
+Kludex,1,0.1
+Kestra,1,0.1
+Ajax.NET Professional,1,0.1
+Gitea,1,0.1
+MLflow,1,0.1
+Ray-Project,1,0.1
+IGEL,1,0.1

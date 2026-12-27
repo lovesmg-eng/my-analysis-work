@@ -1,0 +1,11 @@
+Patch and move on is over. Now you must prove what happened.
+
+Dataset source: CISA Known Exploited Vulnerabilities catalogue, version 2026.12.23. Period analysed: additions from 3 November 2021 to 23 December 2026.
+
+In 2026, 162 of 383 additions were flagged for forensic triage. Since 1 July, the share reached 67.9%, and every flagged record carried a 3-day deadline. Identity and access flaws also rose from 6.4% in 2021 to 2022 to 18.5% in 2026.
+
+Emergency patching now needs evidence capture, log preservation and identity checks alongside the fix.
+
+Could your team patch a critical exploited flaw in 3 days and still prove whether anyone got in first?
+
+#CyberSecurity #VulnerabilityManagement #DataAnalysis #IncidentResponse #InfoSec

@@ -1,0 +1,1321 @@
+year,year_flag,industry_level,sic_code,industry,nonfatal_employees,specified,over7day,nonfatal_rate_per_100k,is_duplicate_aggregate
+2014/15,,All,All (01-99),All industries,75919,18047,57872,292.0,False
+2014/15,,Section,A (01-03),"Agriculture, forestry and fishing",911,356,555,523.0,False
+2014/15,,Division,01,"Crop and animal production, hunting and related service activities",757,315,442,500.0,False
+2014/15,,Division,02,Forestry and logging,114,31,83,734.0,False
+2014/15,,Division,03,Fishing and aquaculture,40,10,30,551.0,False
+2014/15,,Section,B (05-09),Mining and quarrying,223,64,159,205.0,False
+2014/15,,Division,05,Mining of coal and lignite,70,11,59,,False
+2014/15,,Division,06,Extraction of crude petroleum and natural gas,16,9,7,,False
+2014/15,,Division,07,Mining of metal ores,1,0,1,,False
+2014/15,,Division,08,Other mining and quarrying,115,35,80,662.0,False
+2014/15,,Division,09,Mining support service activities,21,9,12,25.0,False
+2014/15,,Section,C (10-33),Manufacturing,13479,2947,10532,501.0,False
+2014/15,,Division,10,Manufacture of food products,3375,582,2793,1031.0,False
+2014/15,,Division,11,Manufacture of beverages,273,67,206,460.0,False
+2014/15,,Division,12,Manufacture of tobacco products,3,1,2,,False
+2014/15,,Division,13,Manufacture of textiles,263,59,204,544.0,False
+2014/15,,Division,14,Manufacture of wearing apparel,14,2,12,49.0,False
+2014/15,,Division,15,Manufacture of leather and related products,22,5,17,203.0,False
+2014/15,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",443,120,323,770.0,False
+2014/15,,Division,17,Manufacture of paper and paper products,316,78,238,558.0,False
+2014/15,,Division,18,Printing and reproduction of recorded media,337,79,258,304.0,False
+2014/15,,Division,19,Manufacture of coke and refined petroleum products,27,8,19,78.0,False
+2014/15,,Division,20,Manufacture of chemicals and chemical products,215,46,169,233.0,False
+2014/15,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,133,26,107,122.0,False
+2014/15,,Division,22,Manufacture of rubber and plastic products,784,140,644,574.0,False
+2014/15,,Division,23,Manufacture of other non-metallic mineral products,423,89,334,484.0,False
+2014/15,,Division,24,Manufacture of basic metals,861,198,663,872.0,False
+2014/15,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",1041,286,755,481.0,False
+2014/15,,Division,26,"Manufacture of computer, electronic and optical products",62,11,51,37.0,False
+2014/15,,Division,27,Manufacture of electrical equipment,162,46,116,201.0,False
+2014/15,,Division,28,Manufacture of machinery and equipment n.e.c.,520,126,394,216.0,False
+2014/15,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",602,160,442,339.0,False
+2014/15,,Division,30,Manufacture of other transport equipment,363,87,276,202.0,False
+2014/15,,Division,31,Manufacture of furniture,303,66,237,408.0,False
+2014/15,,Division,32,Other manufacturing,2330,520,1810,2543.0,False
+2014/15,,Division,33,Repair and installation of machinery and equipment,607,145,462,306.0,False
+2014/15,,Section,D (35),"Electricity, gas, steam and air conditioning supply",325,112,213,190.0,False
+2014/15,,Division,35,"Electricity, gas, steam and air conditioning supply",325,112,213,190.0,False
+2014/15,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",2237,547,1690,1146.0,False
+2014/15,,Division,"36,37","Water collection, treatment and supply; Sewerage",319,83,236,494.0,False
+2014/15,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1873,453,1420,1714.0,False
+2014/15,,Division,39,Remediation activities and other waste management services,45,11,34,210.0,False
+2014/15,,Section,F (41-43),Construction,5150,1786,3364,399.0,False
+2014/15,,Division,"41,43",Construction of buildings; Specialised construction activities,4448,1541,2907,431.0,False
+2014/15,,Division,42,Civil engineering,702,245,457,270.0,False
+2014/15,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,9730,2148,7582,268.0,False
+2014/15,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,972,264,708,257.0,False
+2014/15,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",1668,384,1284,260.0,False
+2014/15,,Division,47,"Retail trade, except of motor vehicles and motorcycles",7090,1500,5590,271.0,False
+2014/15,,Section,H (49-53),Transportation and storage,9791,2001,7790,862.0,False
+2014/15,,Division,49,Land transport and transport via pipelines,1267,253,1014,293.0,False
+2014/15,,Division,50,Water transport,210,33,177,645.0,False
+2014/15,,Division,51,Air transport,794,102,692,1304.0,False
+2014/15,,Division,52,Warehousing and support activities for transportation,5898,1218,4680,1746.0,False
+2014/15,,Division,53,Postal and courier activities,1622,395,1227,595.0,False
+2014/15,,Section,I (55-56),Accommodation and food service activities,5367,1146,4221,359.0,False
+2014/15,,Division,55,Accommodation,1701,389,1312,516.0,False
+2014/15,,Division,56,Food and beverage service activities,3666,757,2909,314.0,False
+2014/15,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",3367,962,2405,67.0,True
+2014/15,,Section,J (58-63),Information and communication,688,162,526,72.0,False
+2014/15,,Division,58,Publishing activities,23,5,18,16.0,False
+2014/15,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",117,17,100,175.0,False
+2014/15,,Division,60,Programming and broadcasting activities,100,14,86,178.0,False
+2014/15,,Division,61,Telecommunications,309,81,228,178.0,False
+2014/15,,Division,62,"Computer programming, consultancy and related activities",50,21,29,10.0,False
+2014/15,,Division,63,Information service activities,89,24,65,315.0,False
+2014/15,,Section,K (64-66),Financial and insurance activities,439,125,314,40.0,False
+2014/15,,Division,64,"Financial service activities, except insurance and pension funding",376,102,274,74.0,False
+2014/15,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",59,21,38,26.0,False
+2014/15,,Division,66,Activities auxiliary to financial services and insurance activities,4,2,2,1.0,False
+2014/15,,Section,L (68),Real estate activities,92,29,63,34.0,False
+2014/15,,Division,68,Real estate activities,92,29,63,34.0,False
+2014/15,,Section,M (69-75),"Professional, scientific and technical activities",441,162,279,28.0,False
+2014/15,,Division,69,Legal and accounting activities,69,26,43,19.0,False
+2014/15,,Division,70,Activities of head offices; management consultancy activities,74,39,35,21.0,False
+2014/15,,Division,71,Architectural and engineering activities; technical testing and analysis,24,10,14,6.0,False
+2014/15,,Division,72,Scientific research and development,58,14,44,52.0,False
+2014/15,,Division,73,Advertising and market research,18,7,11,13.0,False
+2014/15,,Division,74,"Other professional, scientific and technical activities",83,31,52,65.0,False
+2014/15,,Division,75,Veterinary activities,115,35,80,218.0,False
+2014/15,,Section,N (77-82),Administrative and support service activities,1707,484,1223,153.0,False
+2014/15,,Division,77,Rental and leasing activities,94,32,62,94.0,False
+2014/15,,Division,78,Employment activities,50,18,32,27.0,False
+2014/15,,Division,79,"Travel agency, tour operator and other reservation service and related activities",17,5,12,18.0,False
+2014/15,,Division,80,Security and investigation activities,242,76,166,140.0,False
+2014/15,,Division,81,Services to buildings and landscape activities,918,217,701,223.0,False
+2014/15,,Division,82,"Office administrative, office support and other business support activities",386,136,250,246.0,False
+2014/15,,Section,O (84),Public administration and defence; compulsory social security,4120,970,3150,231.0,False
+2014/15,,Division,84,Public administration and defence; compulsory social security,4120,970,3150,231.0,False
+2014/15,,Section,P (85),Education,4231,1508,2723,141.0,False
+2014/15,,Division,85,Education,4231,1508,2723,141.0,False
+2014/15,,Section,Q (86-88),Human health and social work activities,13290,2376,10914,354.0,False
+2014/15,,Division,86,Human health activities,8365,1285,7080,418.0,False
+2014/15,,Division,87,Residential care activities,3965,895,3070,439.0,False
+2014/15,,Division,88,Social work activities without accommodation,960,196,764,113.0,False
+2014/15,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3698,1124,2574,294.0,True
+2014/15,,Section,R (90-93),"Arts, entertainment and recreation",1735,664,1071,274.0,False
+2014/15,,Division,90,"Creative, arts and entertainment activities",206,78,128,322.0,False
+2014/15,,Division,91,"Libraries, archives, museums and other cultural activities",188,55,133,191.0,False
+2014/15,,Division,92,Gambling and betting activities,119,34,85,147.0,False
+2014/15,,Division,93,Sports activities and amusement and recreation activities,1222,497,725,313.0,False
+2014/15,,Section,S (94-96),Other service activities,1371,332,1039,251.0,False
+2014/15,,Division,94,Activities of membership organisations,216,63,153,82.0,False
+2014/15,,Division,95,Repair of computers and personal and household goods,167,25,142,296.0,False
+2014/15,,Division,96,Other personal service activities,988,244,744,435.0,False
+2014/15,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,146,34,112,383.0,False
+2014/15,,Division,97,Activities of households as employers of domestic personnel,114,29,85,375.0,False
+2014/15,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,32,5,27,419.0,False
+2014/15,,Section,U (99),Activities of extraterritorial organisations and bodies,446,94,352,1080.0,False
+2014/15,,Division,99,Activities of extraterritorial organisations and bodies,446,94,352,1080.0,False
+2015/16,,All,All (01-99),All industries,72029,17930,54099,272.0,False
+2015/16,,Section,A (01-03),"Agriculture, forestry and fishing",892,342,550,529.0,False
+2015/16,,Division,01,"Crop and animal production, hunting and related service activities",731,286,445,503.0,False
+2015/16,,Division,02,Forestry and logging,115,37,78,669.0,False
+2015/16,,Division,03,Fishing and aquaculture,46,19,27,731.0,False
+2015/16,,Section,B (05-09),Mining and quarrying,154,49,105,146.0,False
+2015/16,,Division,05,Mining of coal and lignite,35,6,29,692.0,False
+2015/16,,Division,06,Extraction of crude petroleum and natural gas,11,5,6,,False
+2015/16,,Division,07,Mining of metal ores,3,1,2,,False
+2015/16,,Division,08,Other mining and quarrying,96,36,60,687.0,False
+2015/16,,Division,09,Mining support service activities,9,1,8,11.0,False
+2015/16,,Section,C (10-33),Manufacturing,12753,2848,9905,475.0,False
+2015/16,,Division,10,Manufacture of food products,3162,608,2554,1008.0,False
+2015/16,,Division,11,Manufacture of beverages,265,49,216,489.0,False
+2015/16,,Division,12,Manufacture of tobacco products,3,0,3,,False
+2015/16,,Division,13,Manufacture of textiles,260,55,205,449.0,False
+2015/16,,Division,14,Manufacture of wearing apparel,17,4,13,44.0,False
+2015/16,,Division,15,Manufacture of leather and related products,19,4,15,177.0,False
+2015/16,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",495,103,392,966.0,False
+2015/16,,Division,17,Manufacture of paper and paper products,284,68,216,609.0,False
+2015/16,,Division,18,Printing and reproduction of recorded media,306,63,243,285.0,False
+2015/16,,Division,19,Manufacture of coke and refined petroleum products,25,10,15,98.0,False
+2015/16,,Division,20,Manufacture of chemicals and chemical products,207,42,165,207.0,False
+2015/16,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,96,25,71,84.0,False
+2015/16,,Division,22,Manufacture of rubber and plastic products,641,132,509,507.0,False
+2015/16,,Division,23,Manufacture of other non-metallic mineral products,498,132,366,569.0,False
+2015/16,,Division,24,Manufacture of basic metals,762,181,581,890.0,False
+2015/16,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",966,243,723,406.0,False
+2015/16,,Division,26,"Manufacture of computer, electronic and optical products",58,13,45,34.0,False
+2015/16,,Division,27,Manufacture of electrical equipment,127,32,95,173.0,False
+2015/16,,Division,28,Manufacture of machinery and equipment n.e.c.,454,119,335,181.0,False
+2015/16,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",644,166,478,344.0,False
+2015/16,,Division,30,Manufacture of other transport equipment,339,81,258,186.0,False
+2015/16,,Division,31,Manufacture of furniture,343,83,260,454.0,False
+2015/16,,Division,32,Other manufacturing,2189,491,1698,2594.0,False
+2015/16,,Division,33,Repair and installation of machinery and equipment,593,144,449,292.0,False
+2015/16,,Section,D (35),"Electricity, gas, steam and air conditioning supply",316,104,212,185.0,False
+2015/16,,Division,35,"Electricity, gas, steam and air conditioning supply",316,104,212,185.0,False
+2015/16,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",2140,537,1603,1067.0,False
+2015/16,,Division,"36,37","Water collection, treatment and supply; Sewerage",268,86,182,361.0,False
+2015/16,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1829,439,1390,1817.0,False
+2015/16,,Division,39,Remediation activities and other waste management services,43,12,31,167.0,False
+2015/16,,Section,F (41-43),Construction,4990,1764,3226,379.0,False
+2015/16,,Division,"41,43",Construction of buildings; Specialised construction activities,4335,1552,2783,416.0,False
+2015/16,,Division,42,Civil engineering,655,212,443,238.0,False
+2015/16,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,9006,2139,6867,245.0,False
+2015/16,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,889,265,624,226.0,False
+2015/16,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",1629,400,1229,241.0,False
+2015/16,,Division,47,"Retail trade, except of motor vehicles and motorcycles",6488,1474,5014,249.0,False
+2015/16,,Section,H (49-53),Transportation and storage,9278,1946,7332,788.0,False
+2015/16,,Division,49,Land transport and transport via pipelines,1226,297,929,272.0,False
+2015/16,,Division,50,Water transport,219,35,184,612.0,False
+2015/16,,Division,51,Air transport,748,103,645,1201.0,False
+2015/16,,Division,52,Warehousing and support activities for transportation,5700,1176,4524,1644.0,False
+2015/16,,Division,53,Postal and courier activities,1385,335,1050,491.0,False
+2015/16,,Section,I (55-56),Accommodation and food service activities,5350,1166,4184,348.0,False
+2015/16,,Division,55,Accommodation,1754,416,1338,525.0,False
+2015/16,,Division,56,Food and beverage service activities,3596,750,2846,299.0,False
+2015/16,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",3092,892,2200,60.0,True
+2015/16,,Section,J (58-63),Information and communication,598,153,445,60.0,False
+2015/16,,Division,58,Publishing activities,24,2,22,17.0,False
+2015/16,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",133,19,114,204.0,False
+2015/16,,Division,60,Programming and broadcasting activities,78,18,60,120.0,False
+2015/16,,Division,61,Telecommunications,276,92,184,168.0,False
+2015/16,,Division,62,"Computer programming, consultancy and related activities",40,11,29,7.0,False
+2015/16,,Division,63,Information service activities,47,11,36,206.0,False
+2015/16,,Section,K (64-66),Financial and insurance activities,352,98,254,31.0,False
+2015/16,,Division,64,"Financial service activities, except insurance and pension funding",306,79,227,58.0,False
+2015/16,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",40,17,23,18.0,False
+2015/16,,Division,66,Activities auxiliary to financial services and insurance activities,6,2,4,2.0,False
+2015/16,,Section,L (68),Real estate activities,76,30,46,26.0,False
+2015/16,,Division,68,Real estate activities,76,30,46,26.0,False
+2015/16,,Section,M (69-75),"Professional, scientific and technical activities",455,141,314,28.0,False
+2015/16,,Division,69,Legal and accounting activities,54,18,36,14.0,False
+2015/16,,Division,70,Activities of head offices; management consultancy activities,85,40,45,26.0,False
+2015/16,,Division,71,Architectural and engineering activities; technical testing and analysis,13,1,12,3.0,False
+2015/16,,Division,72,Scientific research and development,48,13,35,42.0,False
+2015/16,,Division,73,Advertising and market research,10,4,6,6.0,False
+2015/16,,Division,74,"Other professional, scientific and technical activities",101,23,78,73.0,False
+2015/16,,Division,75,Veterinary activities,144,42,102,256.0,False
+2015/16,,Section,N (77-82),Administrative and support service activities,1611,470,1141,140.0,False
+2015/16,,Division,77,Rental and leasing activities,78,25,53,78.0,False
+2015/16,,Division,78,Employment activities,38,13,25,19.0,False
+2015/16,,Division,79,"Travel agency, tour operator and other reservation service and related activities",21,12,9,22.0,False
+2015/16,,Division,80,Security and investigation activities,230,72,158,134.0,False
+2015/16,,Division,81,Services to buildings and landscape activities,920,232,688,219.0,False
+2015/16,,Division,82,"Office administrative, office support and other business support activities",324,116,208,193.0,False
+2015/16,,Section,O (84),Public administration and defence; compulsory social security,3931,1008,2923,217.0,False
+2015/16,,Division,84,Public administration and defence; compulsory social security,3931,1008,2923,217.0,False
+2015/16,,Section,P (85),Education,4158,1596,2562,135.0,False
+2015/16,,Division,85,Education,4158,1596,2562,135.0,False
+2015/16,,Section,Q (86-88),Human health and social work activities,12504,2316,10188,325.0,False
+2015/16,,Division,86,Human health activities,7785,1257,6528,378.0,False
+2015/16,,Division,87,Residential care activities,3766,815,2951,407.0,False
+2015/16,,Division,88,Social work activities without accommodation,953,244,709,111.0,False
+2015/16,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3465,1223,2242,260.0,True
+2015/16,,Section,R (90-93),"Arts, entertainment and recreation",1716,733,983,254.0,False
+2015/16,,Division,90,"Creative, arts and entertainment activities",241,90,151,335.0,False
+2015/16,,Division,91,"Libraries, archives, museums and other cultural activities",153,48,105,142.0,False
+2015/16,,Division,92,Gambling and betting activities,89,20,69,110.0,False
+2015/16,,Division,93,Sports activities and amusement and recreation activities,1233,575,658,298.0,False
+2015/16,,Section,S (94-96),Other service activities,1177,345,832,203.0,False
+2015/16,,Division,94,Activities of membership organisations,172,68,104,64.0,False
+2015/16,,Division,95,Repair of computers and personal and household goods,167,30,137,284.0,False
+2015/16,,Division,96,Other personal service activities,838,247,591,334.0,False
+2015/16,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,161,52,109,411.0,False
+2015/16,,Division,97,Activities of households as employers of domestic personnel,122,44,78,391.0,False
+2015/16,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,39,8,31,494.0,False
+2015/16,,Section,U (99),Activities of extraterritorial organisations and bodies,411,93,318,1029.0,False
+2015/16,,Division,99,Activities of extraterritorial organisations and bodies,411,93,318,1029.0,False
+2016/17,,All,All (01-99),All industries,69912,17413,52499,262.0,False
+2016/17,,Section,A (01-03),"Agriculture, forestry and fishing",836,325,511,458.0,False
+2016/17,,Division,01,"Crop and animal production, hunting and related service activities",674,285,389,420.0,False
+2016/17,,Division,02,Forestry and logging,113,27,86,684.0,False
+2016/17,,Division,03,Fishing and aquaculture,49,13,36,869.0,False
+2016/17,,Section,B (05-09),Mining and quarrying,157,51,106,167.0,False
+2016/17,,Division,05,Mining of coal and lignite,13,3,10,,False
+2016/17,,Division,06,Extraction of crude petroleum and natural gas,13,5,8,,False
+2016/17,,Division,07,Mining of metal ores,1,0,1,,False
+2016/17,,Division,08,Other mining and quarrying,122,42,80,697.0,False
+2016/17,,Division,09,Mining support service activities,8,1,7,11.0,False
+2016/17,,Section,C (10-33),Manufacturing,12610,2829,9781,478.0,False
+2016/17,,Division,10,Manufacture of food products,3102,576,2526,965.0,False
+2016/17,,Division,11,Manufacture of beverages,267,56,211,512.0,False
+2016/17,,Division,12,Manufacture of tobacco products,5,2,3,,False
+2016/17,,Division,13,Manufacture of textiles,267,71,196,489.0,False
+2016/17,,Division,14,Manufacture of wearing apparel,9,4,5,19.0,False
+2016/17,,Division,15,Manufacture of leather and related products,18,3,15,204.0,False
+2016/17,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",499,133,366,993.0,False
+2016/17,,Division,17,Manufacture of paper and paper products,266,77,189,565.0,False
+2016/17,,Division,18,Printing and reproduction of recorded media,263,62,201,286.0,False
+2016/17,,Division,19,Manufacture of coke and refined petroleum products,21,12,9,77.0,False
+2016/17,,Division,20,Manufacture of chemicals and chemical products,239,50,189,233.0,False
+2016/17,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,117,27,90,96.0,False
+2016/17,,Division,22,Manufacture of rubber and plastic products,709,143,566,582.0,False
+2016/17,,Division,23,Manufacture of other non-metallic mineral products,455,116,339,543.0,False
+2016/17,,Division,24,Manufacture of basic metals,765,182,583,970.0,False
+2016/17,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",896,204,692,400.0,False
+2016/17,,Division,26,"Manufacture of computer, electronic and optical products",53,15,38,33.0,False
+2016/17,,Division,27,Manufacture of electrical equipment,129,35,94,182.0,False
+2016/17,,Division,28,Manufacture of machinery and equipment n.e.c.,444,121,323,182.0,False
+2016/17,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",688,163,525,355.0,False
+2016/17,,Division,30,Manufacture of other transport equipment,309,76,233,169.0,False
+2016/17,,Division,31,Manufacture of furniture,362,59,303,484.0,False
+2016/17,,Division,32,Other manufacturing,2136,465,1671,2439.0,False
+2016/17,,Division,33,Repair and installation of machinery and equipment,591,177,414,320.0,False
+2016/17,,Section,D (35),"Electricity, gas, steam and air conditioning supply",300,101,199,176.0,False
+2016/17,,Division,35,"Electricity, gas, steam and air conditioning supply",300,101,199,176.0,False
+2016/17,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",2134,494,1640,1069.0,False
+2016/17,,Division,"36,37","Water collection, treatment and supply; Sewerage",281,71,210,402.0,False
+2016/17,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1810,413,1397,1737.0,False
+2016/17,,Division,39,Remediation activities and other waste management services,43,10,33,168.0,False
+2016/17,,Section,F (41-43),Construction,4810,1809,3001,377.0,False
+2016/17,,Division,"41,43",Construction of buildings; Specialised construction activities,4180,1568,2612,421.0,False
+2016/17,,Division,42,Civil engineering,630,241,389,223.0,False
+2016/17,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,8703,2016,6687,236.0,False
+2016/17,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,915,282,633,242.0,False
+2016/17,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",1415,330,1085,217.0,False
+2016/17,,Division,47,"Retail trade, except of motor vehicles and motorcycles",6373,1404,4969,239.0,False
+2016/17,,Section,H (49-53),Transportation and storage,9056,1879,7177,739.0,False
+2016/17,,Division,49,Land transport and transport via pipelines,1111,259,852,231.0,False
+2016/17,,Division,50,Water transport,178,41,137,449.0,False
+2016/17,,Division,51,Air transport,741,102,639,1135.0,False
+2016/17,,Division,52,Warehousing and support activities for transportation,5645,1145,4500,1604.0,False
+2016/17,,Division,53,Postal and courier activities,1381,332,1049,480.0,False
+2016/17,,Section,I (55-56),Accommodation and food service activities,4834,1061,3773,307.0,False
+2016/17,,Division,55,Accommodation,1591,426,1165,467.0,False
+2016/17,,Division,56,Food and beverage service activities,3243,635,2608,262.0,False
+2016/17,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2891,887,2004,55.0,True
+2016/17,,Section,J (58-63),Information and communication,442,133,309,43.0,False
+2016/17,,Division,58,Publishing activities,20,4,16,14.0,False
+2016/17,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",34,17,17,41.0,False
+2016/17,,Division,60,Programming and broadcasting activities,54,14,40,91.0,False
+2016/17,,Division,61,Telecommunications,239,68,171,145.0,False
+2016/17,,Division,62,"Computer programming, consultancy and related activities",35,9,26,6.0,False
+2016/17,,Division,63,Information service activities,60,21,39,250.0,False
+2016/17,,Section,K (64-66),Financial and insurance activities,320,95,225,29.0,False
+2016/17,,Division,64,"Financial service activities, except insurance and pension funding",255,72,183,49.0,False
+2016/17,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",61,21,40,28.0,False
+2016/17,,Division,66,Activities auxiliary to financial services and insurance activities,4,2,2,1.0,False
+2016/17,,Section,L (68),Real estate activities,76,29,47,26.0,False
+2016/17,,Division,68,Real estate activities,76,29,47,26.0,False
+2016/17,,Section,M (69-75),"Professional, scientific and technical activities",430,148,282,26.0,False
+2016/17,,Division,69,Legal and accounting activities,66,31,35,17.0,False
+2016/17,,Division,70,Activities of head offices; management consultancy activities,61,28,33,18.0,False
+2016/17,,Division,71,Architectural and engineering activities; technical testing and analysis,21,5,16,5.0,False
+2016/17,,Division,72,Scientific research and development,41,10,31,33.0,False
+2016/17,,Division,73,Advertising and market research,27,11,16,17.0,False
+2016/17,,Division,74,"Other professional, scientific and technical activities",79,27,52,55.0,False
+2016/17,,Division,75,Veterinary activities,135,36,99,203.0,False
+2016/17,,Section,N (77-82),Administrative and support service activities,1623,482,1141,140.0,False
+2016/17,,Division,77,Rental and leasing activities,72,31,41,71.0,False
+2016/17,,Division,78,Employment activities,41,14,27,20.0,False
+2016/17,,Division,79,"Travel agency, tour operator and other reservation service and related activities",18,4,14,20.0,False
+2016/17,,Division,80,Security and investigation activities,227,76,151,135.0,False
+2016/17,,Division,81,Services to buildings and landscape activities,916,231,685,223.0,False
+2016/17,,Division,82,"Office administrative, office support and other business support activities",349,126,223,190.0,False
+2016/17,,Section,O (84),Public administration and defence; compulsory social security,3886,921,2965,205.0,False
+2016/17,,Division,84,Public administration and defence; compulsory social security,3886,921,2965,205.0,False
+2016/17,,Section,P (85),Education,4038,1483,2555,131.0,False
+2016/17,,Division,85,Education,4038,1483,2555,131.0,False
+2016/17,,Section,Q (86-88),Human health and social work activities,12380,2381,9999,328.0,False
+2016/17,,Division,86,Human health activities,7798,1276,6522,379.0,False
+2016/17,,Division,87,Residential care activities,3695,889,2806,422.0,False
+2016/17,,Division,88,Social work activities without accommodation,887,216,671,106.0,False
+2016/17,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3277,1176,2101,241.0,True
+2016/17,,Section,R (90-93),"Arts, entertainment and recreation",1610,673,937,237.0,False
+2016/17,,Division,90,"Creative, arts and entertainment activities",212,85,127,320.0,False
+2016/17,,Division,91,"Libraries, archives, museums and other cultural activities",138,48,90,135.0,False
+2016/17,,Division,92,Gambling and betting activities,100,24,76,115.0,False
+2016/17,,Division,93,Sports activities and amusement and recreation activities,1160,516,644,275.0,False
+2016/17,,Section,S (94-96),Other service activities,1166,352,814,199.0,False
+2016/17,,Division,94,Activities of membership organisations,216,70,146,74.0,False
+2016/17,,Division,95,Repair of computers and personal and household goods,124,23,101,228.0,False
+2016/17,,Division,96,Other personal service activities,826,259,567,342.0,False
+2016/17,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,130,57,73,294.0,False
+2016/17,,Division,97,Activities of households as employers of domestic personnel,107,49,58,285.0,False
+2016/17,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,23,8,15,,False
+2016/17,,Section,U (99),Activities of extraterritorial organisations and bodies,371,94,277,710.0,False
+2016/17,,Division,99,Activities of extraterritorial organisations and bodies,371,94,277,710.0,False
+2017/18,,All,All (01-99),All industries,70452,18222,52230,261.0,False
+2017/18,,Section,A (01-03),"Agriculture, forestry and fishing",796,309,487,461.0,False
+2017/18,,Division,01,"Crop and animal production, hunting and related service activities",646,261,385,438.0,False
+2017/18,,Division,02,Forestry and logging,102,34,68,614.0,False
+2017/18,,Division,03,Fishing and aquaculture,48,14,34,554.0,False
+2017/18,,Section,B (05-09),Mining and quarrying,121,41,80,131.0,False
+2017/18,,Division,05,Mining of coal and lignite,10,2,8,,False
+2017/18,,Division,06,Extraction of crude petroleum and natural gas,12,4,8,,False
+2017/18,,Division,07,Mining of metal ores,4,0,4,,False
+2017/18,,Division,08,Other mining and quarrying,83,30,53,490.0,False
+2017/18,,Division,09,Mining support service activities,12,5,7,16.0,False
+2017/18,,Section,C (10-33),Manufacturing,12513,2779,9734,472.0,False
+2017/18,,Division,10,Manufacture of food products,3205,596,2609,1089.0,False
+2017/18,,Division,11,Manufacture of beverages,276,69,207,515.0,False
+2017/18,,Division,12,Manufacture of tobacco products,7,0,7,,False
+2017/18,,Division,13,Manufacture of textiles,239,52,187,482.0,False
+2017/18,,Division,14,Manufacture of wearing apparel,15,5,10,45.0,False
+2017/18,,Division,15,Manufacture of leather and related products,19,4,15,169.0,False
+2017/18,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",465,108,357,880.0,False
+2017/18,,Division,17,Manufacture of paper and paper products,246,61,185,430.0,False
+2017/18,,Division,18,Printing and reproduction of recorded media,267,74,193,246.0,False
+2017/18,,Division,19,Manufacture of coke and refined petroleum products,23,9,14,98.0,False
+2017/18,,Division,20,Manufacture of chemicals and chemical products,216,30,186,234.0,False
+2017/18,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,131,22,109,107.0,False
+2017/18,,Division,22,Manufacture of rubber and plastic products,692,149,543,538.0,False
+2017/18,,Division,23,Manufacture of other non-metallic mineral products,468,120,348,618.0,False
+2017/18,,Division,24,Manufacture of basic metals,768,166,602,916.0,False
+2017/18,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",896,231,665,425.0,False
+2017/18,,Division,26,"Manufacture of computer, electronic and optical products",49,17,32,31.0,False
+2017/18,,Division,27,Manufacture of electrical equipment,118,24,94,162.0,False
+2017/18,,Division,28,Manufacture of machinery and equipment n.e.c.,415,114,301,166.0,False
+2017/18,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",623,151,472,307.0,False
+2017/18,,Division,30,Manufacture of other transport equipment,295,71,224,152.0,False
+2017/18,,Division,31,Manufacture of furniture,345,51,294,528.0,False
+2017/18,,Division,32,Other manufacturing,2134,486,1648,2076.0,False
+2017/18,,Division,33,Repair and installation of machinery and equipment,601,169,432,300.0,False
+2017/18,,Section,D (35),"Electricity, gas, steam and air conditioning supply",319,98,221,171.0,False
+2017/18,,Division,35,"Electricity, gas, steam and air conditioning supply",319,98,221,171.0,False
+2017/18,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",2082,541,1541,965.0,False
+2017/18,,Division,"36,37","Water collection, treatment and supply; Sewerage",273,91,182,340.0,False
+2017/18,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1758,438,1320,1582.0,False
+2017/18,,Division,39,Remediation activities and other waste management services,51,12,39,210.0,False
+2017/18,,Section,F (41-43),Construction,4630,1771,2859,337.0,False
+2017/18,,Division,"41,43",Construction of buildings; Specialised construction activities,4019,1519,2500,376.0,False
+2017/18,,Division,42,Civil engineering,611,252,359,200.0,False
+2017/18,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,8974,2077,6897,238.0,False
+2017/18,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,987,279,708,269.0,False
+2017/18,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",1379,339,1040,192.0,False
+2017/18,,Division,47,"Retail trade, except of motor vehicles and motorcycles",6608,1459,5149,247.0,False
+2017/18,,Section,H (49-53),Transportation and storage,9453,2181,7272,801.0,False
+2017/18,,Division,49,Land transport and transport via pipelines,1166,318,848,256.0,False
+2017/18,,Division,50,Water transport,194,35,159,465.0,False
+2017/18,,Division,51,Air transport,817,134,683,1421.0,False
+2017/18,,Division,52,Warehousing and support activities for transportation,5819,1251,4568,1595.0,False
+2017/18,,Division,53,Postal and courier activities,1457,443,1014,560.0,False
+2017/18,,Section,I (55-56),Accommodation and food service activities,4844,1108,3736,299.0,False
+2017/18,,Division,55,Accommodation,1683,421,1262,500.0,False
+2017/18,,Division,56,Food and beverage service activities,3161,687,2474,246.0,False
+2017/18,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2961,991,1970,55.0,True
+2017/18,,Section,J (58-63),Information and communication,456,141,315,43.0,False
+2017/18,,Division,58,Publishing activities,17,7,10,11.0,False
+2017/18,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",37,19,18,42.0,False
+2017/18,,Division,60,Programming and broadcasting activities,66,13,53,123.0,False
+2017/18,,Division,61,Telecommunications,229,65,164,137.0,False
+2017/18,,Division,62,"Computer programming, consultancy and related activities",30,10,20,5.0,False
+2017/18,,Division,63,Information service activities,77,27,50,307.0,False
+2017/18,,Section,K (64-66),Financial and insurance activities,293,111,182,27.0,False
+2017/18,,Division,64,"Financial service activities, except insurance and pension funding",246,88,158,51.0,False
+2017/18,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",41,22,19,18.0,False
+2017/18,,Division,66,Activities auxiliary to financial services and insurance activities,6,1,5,2.0,False
+2017/18,,Section,L (68),Real estate activities,98,41,57,33.0,False
+2017/18,,Division,68,Real estate activities,98,41,57,33.0,False
+2017/18,,Section,M (69-75),"Professional, scientific and technical activities",458,176,282,26.0,False
+2017/18,,Division,69,Legal and accounting activities,48,23,25,12.0,False
+2017/18,,Division,70,Activities of head offices; management consultancy activities,80,34,46,22.0,False
+2017/18,,Division,71,Architectural and engineering activities; technical testing and analysis,11,5,6,2.0,False
+2017/18,,Division,72,Scientific research and development,58,22,36,47.0,False
+2017/18,,Division,73,Advertising and market research,21,7,14,13.0,False
+2017/18,,Division,74,"Other professional, scientific and technical activities",79,26,53,52.0,False
+2017/18,,Division,75,Veterinary activities,161,59,102,216.0,False
+2017/18,,Section,N (77-82),Administrative and support service activities,1656,522,1134,138.0,False
+2017/18,,Division,77,Rental and leasing activities,67,26,41,57.0,False
+2017/18,,Division,78,Employment activities,39,19,20,19.0,False
+2017/18,,Division,79,"Travel agency, tour operator and other reservation service and related activities",23,7,16,23.0,False
+2017/18,,Division,80,Security and investigation activities,227,81,146,132.0,False
+2017/18,,Division,81,Services to buildings and landscape activities,943,233,710,219.0,False
+2017/18,,Division,82,"Office administrative, office support and other business support activities",357,156,201,201.0,False
+2017/18,,Section,O (84),Public administration and defence; compulsory social security,4127,1038,3089,212.0,False
+2017/18,,Division,84,Public administration and defence; compulsory social security,4127,1038,3089,212.0,False
+2017/18,,Section,P (85),Education,4070,1573,2497,133.0,False
+2017/18,,Division,85,Education,4070,1573,2497,133.0,False
+2017/18,,Section,Q (86-88),Human health and social work activities,12335,2501,9834,322.0,False
+2017/18,,Division,86,Human health activities,7696,1206,6490,372.0,False
+2017/18,,Division,87,Residential care activities,3757,1042,2715,399.0,False
+2017/18,,Division,88,Social work activities without accommodation,882,253,629,108.0,False
+2017/18,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3227,1214,2013,243.0,True
+2017/18,,Section,R (90-93),"Arts, entertainment and recreation",1690,758,932,260.0,False
+2017/18,,Division,90,"Creative, arts and entertainment activities",253,110,143,425.0,False
+2017/18,,Division,91,"Libraries, archives, museums and other cultural activities",162,58,104,154.0,False
+2017/18,,Division,92,Gambling and betting activities,59,24,35,75.0,False
+2017/18,,Division,93,Sports activities and amusement and recreation activities,1216,566,650,300.0,False
+2017/18,,Section,S (94-96),Other service activities,1162,341,821,197.0,False
+2017/18,,Division,94,Activities of membership organisations,214,81,133,70.0,False
+2017/18,,Division,95,Repair of computers and personal and household goods,137,22,115,228.0,False
+2017/18,,Division,96,Other personal service activities,811,238,573,361.0,False
+2017/18,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,121,33,88,292.0,False
+2017/18,,Division,97,Activities of households as employers of domestic personnel,102,31,71,308.0,False
+2017/18,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,19,2,17,228.0,False
+2017/18,,Section,U (99),Activities of extraterritorial organisations and bodies,254,82,172,559.0,False
+2017/18,,Division,99,Activities of extraterritorial organisations and bodies,254,82,172,559.0,False
+2018/19,,All,All (01-99),All industries,69306,17833,51473,254.0,False
+2018/19,,Section,A (01-03),"Agriculture, forestry and fishing",809,334,475,494.0,False
+2018/19,,Division,01,"Crop and animal production, hunting and related service activities",670,286,384,467.0,False
+2018/19,,Division,02,Forestry and logging,100,37,63,665.0,False
+2018/19,,Division,03,Fishing and aquaculture,39,11,28,741.0,False
+2018/19,,Section,B (05-09),Mining and quarrying,125,52,73,117.0,False
+2018/19,,Division,05,Mining of coal and lignite,10,3,7,,False
+2018/19,,Division,06,Extraction of crude petroleum and natural gas,15,8,7,,False
+2018/19,,Division,07,Mining of metal ores,1,1,0,,False
+2018/19,,Division,08,Other mining and quarrying,87,35,52,400.0,False
+2018/19,,Division,09,Mining support service activities,12,5,7,15.0,False
+2018/19,,Section,C (10-33),Manufacturing,12432,2841,9591,479.0,False
+2018/19,,Division,10,Manufacture of food products,2981,597,2384,1054.0,False
+2018/19,,Division,11,Manufacture of beverages,258,70,188,463.0,False
+2018/19,,Division,12,Manufacture of tobacco products,7,1,6,,False
+2018/19,,Division,13,Manufacture of textiles,322,73,249,746.0,False
+2018/19,,Division,14,Manufacture of wearing apparel,15,6,9,39.0,False
+2018/19,,Division,15,Manufacture of leather and related products,19,3,16,267.0,False
+2018/19,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",511,121,390,860.0,False
+2018/19,,Division,17,Manufacture of paper and paper products,285,75,210,563.0,False
+2018/19,,Division,18,Printing and reproduction of recorded media,251,54,197,275.0,False
+2018/19,,Division,19,Manufacture of coke and refined petroleum products,23,8,15,81.0,False
+2018/19,,Division,20,Manufacture of chemicals and chemical products,222,46,176,213.0,False
+2018/19,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,107,25,82,94.0,False
+2018/19,,Division,22,Manufacture of rubber and plastic products,653,132,521,472.0,False
+2018/19,,Division,23,Manufacture of other non-metallic mineral products,491,132,359,600.0,False
+2018/19,,Division,24,Manufacture of basic metals,733,178,555,928.0,False
+2018/19,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",924,228,696,470.0,False
+2018/19,,Division,26,"Manufacture of computer, electronic and optical products",49,7,42,33.0,False
+2018/19,,Division,27,Manufacture of electrical equipment,120,33,87,161.0,False
+2018/19,,Division,28,Manufacture of machinery and equipment n.e.c.,486,124,362,189.0,False
+2018/19,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",545,132,413,261.0,False
+2018/19,,Division,30,Manufacture of other transport equipment,315,86,229,185.0,False
+2018/19,,Division,31,Manufacture of furniture,370,63,307,605.0,False
+2018/19,,Division,32,Other manufacturing,2139,480,1659,2349.0,False
+2018/19,,Division,33,Repair and installation of machinery and equipment,606,167,439,288.0,False
+2018/19,,Section,D (35),"Electricity, gas, steam and air conditioning supply",283,89,194,159.0,False
+2018/19,,Division,35,"Electricity, gas, steam and air conditioning supply",283,89,194,159.0,False
+2018/19,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",2025,533,1492,961.0,False
+2018/19,,Division,"36,37","Water collection, treatment and supply; Sewerage",282,87,195,369.0,False
+2018/19,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1696,426,1270,1561.0,False
+2018/19,,Division,39,Remediation activities and other waste management services,47,20,27,183.0,False
+2018/19,,Section,F (41-43),Construction,4634,1639,2995,348.0,False
+2018/19,,Division,"41,43",Construction of buildings; Specialised construction activities,4067,1442,2625,391.0,False
+2018/19,,Division,42,Civil engineering,567,197,370,195.0,False
+2018/19,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,8330,2009,6321,225.0,False
+2018/19,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,987,288,699,255.0,False
+2018/19,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",1414,369,1045,210.0,False
+2018/19,,Division,47,"Retail trade, except of motor vehicles and motorcycles",5929,1352,4577,225.0,False
+2018/19,,Section,H (49-53),Transportation and storage,9026,1995,7031,751.0,False
+2018/19,,Division,49,Land transport and transport via pipelines,1135,279,856,265.0,False
+2018/19,,Division,50,Water transport,135,23,112,346.0,False
+2018/19,,Division,51,Air transport,643,113,530,1069.0,False
+2018/19,,Division,52,Warehousing and support activities for transportation,5597,1214,4383,1428.0,False
+2018/19,,Division,53,Postal and courier activities,1516,366,1150,539.0,False
+2018/19,,Section,I (55-56),Accommodation and food service activities,4765,1042,3723,295.0,False
+2018/19,,Division,55,Accommodation,1571,387,1184,502.0,False
+2018/19,,Division,56,Food and beverage service activities,3194,655,2539,246.0,False
+2018/19,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2921,942,1979,53.0,True
+2018/19,,Section,J (58-63),Information and communication,474,151,323,44.0,False
+2018/19,,Division,58,Publishing activities,22,8,14,15.0,False
+2018/19,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",40,23,17,50.0,False
+2018/19,,Division,60,Programming and broadcasting activities,61,11,50,109.0,False
+2018/19,,Division,61,Telecommunications,272,76,196,166.0,False
+2018/19,,Division,62,"Computer programming, consultancy and related activities",22,8,14,4.0,False
+2018/19,,Division,63,Information service activities,57,25,32,199.0,False
+2018/19,,Section,K (64-66),Financial and insurance activities,237,85,152,21.0,False
+2018/19,,Division,64,"Financial service activities, except insurance and pension funding",195,66,129,39.0,False
+2018/19,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",36,17,19,15.0,False
+2018/19,,Division,66,Activities auxiliary to financial services and insurance activities,6,2,4,1.0,False
+2018/19,,Section,L (68),Real estate activities,69,26,43,23.0,False
+2018/19,,Division,68,Real estate activities,69,26,43,23.0,False
+2018/19,,Section,M (69-75),"Professional, scientific and technical activities",437,148,289,24.0,False
+2018/19,,Division,69,Legal and accounting activities,51,25,26,13.0,False
+2018/19,,Division,70,Activities of head offices; management consultancy activities,63,29,34,17.0,False
+2018/19,,Division,71,Architectural and engineering activities; technical testing and analysis,21,12,9,5.0,False
+2018/19,,Division,72,Scientific research and development,51,19,32,38.0,False
+2018/19,,Division,73,Advertising and market research,15,6,9,9.0,False
+2018/19,,Division,74,"Other professional, scientific and technical activities",76,24,52,44.0,False
+2018/19,,Division,75,Veterinary activities,160,33,127,212.0,False
+2018/19,,Section,N (77-82),Administrative and support service activities,1704,532,1172,139.0,False
+2018/19,,Division,77,Rental and leasing activities,79,34,45,69.0,False
+2018/19,,Division,78,Employment activities,34,16,18,17.0,False
+2018/19,,Division,79,"Travel agency, tour operator and other reservation service and related activities",20,6,14,20.0,False
+2018/19,,Division,80,Security and investigation activities,226,72,154,129.0,False
+2018/19,,Division,81,Services to buildings and landscape activities,1007,259,748,216.0,False
+2018/19,,Division,82,"Office administrative, office support and other business support activities",338,145,193,192.0,False
+2018/19,,Section,O (84),Public administration and defence; compulsory social security,4235,1119,3116,208.0,False
+2018/19,,Division,84,Public administration and defence; compulsory social security,4235,1119,3116,208.0,False
+2018/19,,Section,P (85),Education,4421,1669,2752,141.0,False
+2018/19,,Division,85,Education,4421,1669,2752,141.0,False
+2018/19,,Section,Q (86-88),Human health and social work activities,12170,2402,9768,311.0,False
+2018/19,,Division,86,Human health activities,7664,1256,6408,364.0,False
+2018/19,,Division,87,Residential care activities,3668,932,2736,385.0,False
+2018/19,,Division,88,Social work activities without accommodation,838,214,624,97.0,False
+2018/19,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3130,1167,1963,234.0,True
+2018/19,,Section,R (90-93),"Arts, entertainment and recreation",1590,680,910,243.0,False
+2018/19,,Division,90,"Creative, arts and entertainment activities",213,78,135,317.0,False
+2018/19,,Division,91,"Libraries, archives, museums and other cultural activities",167,57,110,168.0,False
+2018/19,,Division,92,Gambling and betting activities,39,13,26,47.0,False
+2018/19,,Division,93,Sports activities and amusement and recreation activities,1171,532,639,289.0,False
+2018/19,,Section,S (94-96),Other service activities,1185,370,815,194.0,False
+2018/19,,Division,94,Activities of membership organisations,192,67,125,61.0,False
+2018/19,,Division,95,Repair of computers and personal and household goods,152,32,120,245.0,False
+2018/19,,Division,96,Other personal service activities,841,271,570,361.0,False
+2018/19,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,142,55,87,489.0,False
+2018/19,,Division,97,Activities of households as employers of domestic personnel,120,51,69,518.0,False
+2018/19,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,22,4,18,,False
+2018/19,,Section,U (99),Activities of extraterritorial organisations and bodies,213,62,151,459.0,False
+2018/19,,Division,99,Activities of extraterritorial organisations and bodies,213,62,151,459.0,False
+2019/20,,All,All (01-99),All industries,65543,17271,48272,238.0,False
+2019/20,,Section,A (01-03),"Agriculture, forestry and fishing",818,339,479,496.0,False
+2019/20,,Division,01,"Crop and animal production, hunting and related service activities",675,302,373,483.0,False
+2019/20,,Division,02,Forestry and logging,91,24,67,520.0,False
+2019/20,,Division,03,Fishing and aquaculture,52,13,39,701.0,False
+2019/20,,Section,B (05-09),Mining and quarrying,102,28,74,92.0,False
+2019/20,,Division,05,Mining of coal and lignite,16,1,15,,False
+2019/20,,Division,06,Extraction of crude petroleum and natural gas,6,1,5,,False
+2019/20,,Division,07,Mining of metal ores,1,1,0,,False
+2019/20,,Division,08,Other mining and quarrying,69,22,47,260.0,False
+2019/20,,Division,09,Mining support service activities,10,3,7,12.0,False
+2019/20,,Section,C (10-33),Manufacturing,11523,2663,8860,441.0,False
+2019/20,,Division,10,Manufacture of food products,3004,594,2410,1058.0,False
+2019/20,,Division,11,Manufacture of beverages,266,50,216,423.0,False
+2019/20,,Division,12,Manufacture of tobacco products,5,1,4,,False
+2019/20,,Division,13,Manufacture of textiles,225,51,174,487.0,False
+2019/20,,Division,14,Manufacture of wearing apparel,24,5,19,78.0,False
+2019/20,,Division,15,Manufacture of leather and related products,16,4,12,174.0,False
+2019/20,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",473,105,368,903.0,False
+2019/20,,Division,17,Manufacture of paper and paper products,281,76,205,584.0,False
+2019/20,,Division,18,Printing and reproduction of recorded media,258,56,202,266.0,False
+2019/20,,Division,19,Manufacture of coke and refined petroleum products,24,7,17,70.0,False
+2019/20,,Division,20,Manufacture of chemicals and chemical products,207,52,155,193.0,False
+2019/20,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,108,28,80,89.0,False
+2019/20,,Division,22,Manufacture of rubber and plastic products,583,137,446,429.0,False
+2019/20,,Division,23,Manufacture of other non-metallic mineral products,432,115,317,521.0,False
+2019/20,,Division,24,Manufacture of basic metals,674,167,507,928.0,False
+2019/20,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",852,192,660,413.0,False
+2019/20,,Division,26,"Manufacture of computer, electronic and optical products",58,17,41,38.0,False
+2019/20,,Division,27,Manufacture of electrical equipment,112,35,77,143.0,False
+2019/20,,Division,28,Manufacture of machinery and equipment n.e.c.,439,128,311,163.0,False
+2019/20,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",508,131,377,279.0,False
+2019/20,,Division,30,Manufacture of other transport equipment,290,50,240,165.0,False
+2019/20,,Division,31,Manufacture of furniture,313,70,243,437.0,False
+2019/20,,Division,32,Other manufacturing,1811,428,1383,1822.0,False
+2019/20,,Division,33,Repair and installation of machinery and equipment,560,164,396,300.0,False
+2019/20,,Section,D (35),"Electricity, gas, steam and air conditioning supply",330,92,238,193.0,False
+2019/20,,Division,35,"Electricity, gas, steam and air conditioning supply",330,92,238,193.0,False
+2019/20,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",1896,493,1403,880.0,False
+2019/20,,Division,"36,37","Water collection, treatment and supply; Sewerage",277,83,194,317.0,False
+2019/20,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1556,397,1159,1509.0,False
+2019/20,,Division,39,Remediation activities and other waste management services,63,13,50,253.0,False
+2019/20,,Section,F (41-43),Construction,4305,1639,2666,314.0,False
+2019/20,,Division,"41,43",Construction of buildings; Specialised construction activities,3741,1439,2302,348.0,False
+2019/20,,Division,42,Civil engineering,564,200,364,191.0,False
+2019/20,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,7627,1933,5694,210.0,False
+2019/20,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,933,265,668,234.0,False
+2019/20,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",1004,273,731,147.0,False
+2019/20,,Division,47,"Retail trade, except of motor vehicles and motorcycles",5690,1395,4295,222.0,False
+2019/20,,Section,H (49-53),Transportation and storage,8212,1893,6319,686.0,False
+2019/20,,Division,49,Land transport and transport via pipelines,1052,276,776,243.0,False
+2019/20,,Division,50,Water transport,139,39,100,314.0,False
+2019/20,,Division,51,Air transport,568,90,478,795.0,False
+2019/20,,Division,52,Warehousing and support activities for transportation,5090,1123,3967,1345.0,False
+2019/20,,Division,53,Postal and courier activities,1363,365,998,504.0,False
+2019/20,,Section,I (55-56),Accommodation and food service activities,4574,1043,3531,276.0,False
+2019/20,,Division,55,Accommodation,1533,372,1161,481.0,False
+2019/20,,Division,56,Food and beverage service activities,3041,671,2370,228.0,False
+2019/20,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2777,906,1871,49.0,True
+2019/20,,Section,J (58-63),Information and communication,444,124,320,40.0,False
+2019/20,,Division,58,Publishing activities,19,6,13,12.0,False
+2019/20,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",34,9,25,47.0,False
+2019/20,,Division,60,Programming and broadcasting activities,57,7,50,97.0,False
+2019/20,,Division,61,Telecommunications,252,79,173,158.0,False
+2019/20,,Division,62,"Computer programming, consultancy and related activities",25,6,19,4.0,False
+2019/20,,Division,63,Information service activities,57,17,40,212.0,False
+2019/20,,Section,K (64-66),Financial and insurance activities,236,79,157,20.0,False
+2019/20,,Division,64,"Financial service activities, except insurance and pension funding",190,58,132,37.0,False
+2019/20,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",38,18,20,18.0,False
+2019/20,,Division,66,Activities auxiliary to financial services and insurance activities,8,3,5,2.0,False
+2019/20,,Section,L (68),Real estate activities,82,26,56,27.0,False
+2019/20,,Division,68,Real estate activities,82,26,56,27.0,False
+2019/20,,Section,M (69-75),"Professional, scientific and technical activities",412,150,262,22.0,False
+2019/20,,Division,69,Legal and accounting activities,47,21,26,12.0,False
+2019/20,,Division,70,Activities of head offices; management consultancy activities,48,28,20,11.0,False
+2019/20,,Division,71,Architectural and engineering activities; technical testing and analysis,13,6,7,3.0,False
+2019/20,,Division,72,Scientific research and development,39,11,28,29.0,False
+2019/20,,Division,73,Advertising and market research,21,7,14,13.0,False
+2019/20,,Division,74,"Other professional, scientific and technical activities",58,23,35,33.0,False
+2019/20,,Division,75,Veterinary activities,186,54,132,238.0,False
+2019/20,,Section,N (77-82),Administrative and support service activities,1603,527,1076,139.0,False
+2019/20,,Division,77,Rental and leasing activities,81,29,52,78.0,False
+2019/20,,Division,78,Employment activities,40,13,27,21.0,False
+2019/20,,Division,79,"Travel agency, tour operator and other reservation service and related activities",25,12,13,24.0,False
+2019/20,,Division,80,Security and investigation activities,188,62,126,107.0,False
+2019/20,,Division,81,Services to buildings and landscape activities,963,267,696,227.0,False
+2019/20,,Division,82,"Office administrative, office support and other business support activities",306,144,162,198.0,False
+2019/20,,Section,O (84),Public administration and defence; compulsory social security,4020,1014,3006,198.0,False
+2019/20,,Division,84,Public administration and defence; compulsory social security,4020,1014,3006,198.0,False
+2019/20,,Section,P (85),Education,4293,1604,2689,137.0,False
+2019/20,,Division,85,Education,4293,1604,2689,137.0,False
+2019/20,,Section,Q (86-88),Human health and social work activities,11983,2496,9487,300.0,False
+2019/20,,Division,86,Human health activities,7418,1237,6181,344.0,False
+2019/20,,Division,87,Residential care activities,3726,1022,2704,385.0,False
+2019/20,,Division,88,Social work activities without accommodation,839,237,602,96.0,False
+2019/20,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3083,1128,1955,229.0,True
+2019/20,,Section,R (90-93),"Arts, entertainment and recreation",1540,648,892,233.0,False
+2019/20,,Division,90,"Creative, arts and entertainment activities",197,78,119,263.0,False
+2019/20,,Division,91,"Libraries, archives, museums and other cultural activities",182,67,115,164.0,False
+2019/20,,Division,92,Gambling and betting activities,58,13,45,83.0,False
+2019/20,,Division,93,Sports activities and amusement and recreation activities,1103,490,613,273.0,False
+2019/20,,Section,S (94-96),Other service activities,1134,350,784,187.0,False
+2019/20,,Division,94,Activities of membership organisations,178,67,111,55.0,False
+2019/20,,Division,95,Repair of computers and personal and household goods,156,24,132,256.0,False
+2019/20,,Division,96,Other personal service activities,800,259,541,358.0,False
+2019/20,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,183,60,123,710.0,False
+2019/20,,Division,97,Activities of households as employers of domestic personnel,135,48,87,660.0,False
+2019/20,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,48,12,36,,False
+2019/20,,Section,U (99),Activities of extraterritorial organisations and bodies,226,70,156,406.0,False
+2019/20,,Division,99,Activities of extraterritorial organisations and bodies,226,70,156,406.0,False
+2020/21,,All,All (01-99),All industries,51229,14117,37112,185.0,False
+2020/21,,Section,A (01-03),"Agriculture, forestry and fishing",735,319,416,477.0,False
+2020/21,,Division,01,"Crop and animal production, hunting and related service activities",612,285,327,468.0,False
+2020/21,,Division,02,Forestry and logging,82,24,58,557.0,False
+2020/21,,Division,03,Fishing and aquaculture,41,10,31,484.0,False
+2020/21,,Section,B (05-09),Mining and quarrying,85,34,51,82.0,False
+2020/21,,Division,05,Mining of coal and lignite,11,2,9,,False
+2020/21,,Division,06,Extraction of crude petroleum and natural gas,6,1,5,,False
+2020/21,,Division,07,Mining of metal ores,0,0,0,0.0,False
+2020/21,,Division,08,Other mining and quarrying,63,30,33,292.0,False
+2020/21,,Division,09,Mining support service activities,5,1,4,6.0,False
+2020/21,,Section,C (10-33),Manufacturing,8873,2256,6617,349.0,False
+2020/21,,Division,10,Manufacture of food products,2495,544,1951,983.0,False
+2020/21,,Division,11,Manufacture of beverages,203,48,155,365.0,False
+2020/21,,Division,12,Manufacture of tobacco products,4,2,2,,False
+2020/21,,Division,13,Manufacture of textiles,179,55,124,409.0,False
+2020/21,,Division,14,Manufacture of wearing apparel,19,5,14,62.0,False
+2020/21,,Division,15,Manufacture of leather and related products,5,1,4,,False
+2020/21,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",324,80,244,625.0,False
+2020/21,,Division,17,Manufacture of paper and paper products,262,85,177,464.0,False
+2020/21,,Division,18,Printing and reproduction of recorded media,169,40,129,191.0,False
+2020/21,,Division,19,Manufacture of coke and refined petroleum products,20,8,12,63.0,False
+2020/21,,Division,20,Manufacture of chemicals and chemical products,163,50,113,176.0,False
+2020/21,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,108,27,81,85.0,False
+2020/21,,Division,22,Manufacture of rubber and plastic products,510,117,393,399.0,False
+2020/21,,Division,23,Manufacture of other non-metallic mineral products,303,91,212,381.0,False
+2020/21,,Division,24,Manufacture of basic metals,466,139,327,656.0,False
+2020/21,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",542,150,392,286.0,False
+2020/21,,Division,26,"Manufacture of computer, electronic and optical products",50,12,38,30.0,False
+2020/21,,Division,27,Manufacture of electrical equipment,88,27,61,119.0,False
+2020/21,,Division,28,Manufacture of machinery and equipment n.e.c.,289,73,216,114.0,False
+2020/21,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",394,95,299,219.0,False
+2020/21,,Division,30,Manufacture of other transport equipment,221,66,155,128.0,False
+2020/21,,Division,31,Manufacture of furniture,209,54,155,281.0,False
+2020/21,,Division,32,Other manufacturing,1464,368,1096,1406.0,False
+2020/21,,Division,33,Repair and installation of machinery and equipment,386,119,267,190.0,False
+2020/21,,Section,D (35),"Electricity, gas, steam and air conditioning supply",274,77,197,158.0,False
+2020/21,,Division,35,"Electricity, gas, steam and air conditioning supply",274,77,197,158.0,False
+2020/21,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",1757,483,1274,794.0,False
+2020/21,,Division,"36,37","Water collection, treatment and supply; Sewerage",248,72,176,300.0,False
+2020/21,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1461,400,1061,1334.0,False
+2020/21,,Division,39,Remediation activities and other waste management services,48,11,37,164.0,False
+2020/21,,Section,F (41-43),Construction,3339,1233,2106,260.0,False
+2020/21,,Division,"41,43",Construction of buildings; Specialised construction activities,2916,1065,1851,294.0,False
+2020/21,,Division,42,Civil engineering,423,168,255,144.0,False
+2020/21,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,6796,1774,5022,193.0,False
+2020/21,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,717,223,494,193.0,False
+2020/21,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",628,192,436,92.0,False
+2020/21,,Division,47,"Retail trade, except of motor vehicles and motorcycles",5451,1359,4092,220.0,False
+2020/21,,Section,H (49-53),Transportation and storage,6678,1682,4996,578.0,False
+2020/21,,Division,49,Land transport and transport via pipelines,820,257,563,191.0,False
+2020/21,,Division,50,Water transport,124,31,93,288.0,False
+2020/21,,Division,51,Air transport,160,37,123,300.0,False
+2020/21,,Division,52,Warehousing and support activities for transportation,4157,964,3193,1171.0,False
+2020/21,,Division,53,Postal and courier activities,1417,393,1024,514.0,False
+2020/21,,Section,I (55-56),Accommodation and food service activities,1771,494,1277,117.0,False
+2020/21,,Division,55,Accommodation,670,199,471,229.0,False
+2020/21,,Division,56,Food and beverage service activities,1101,295,806,90.0,False
+2020/21,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2005,644,1361,33.0,True
+2020/21,,Section,J (58-63),Information and communication,351,111,240,28.0,False
+2020/21,,Division,58,Publishing activities,5,3,2,3.0,False
+2020/21,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",19,5,14,21.0,False
+2020/21,,Division,60,Programming and broadcasting activities,34,9,25,55.0,False
+2020/21,,Division,61,Telecommunications,260,79,181,163.0,False
+2020/21,,Division,62,"Computer programming, consultancy and related activities",10,6,4,1.0,False
+2020/21,,Division,63,Information service activities,23,9,14,70.0,False
+2020/21,,Section,K (64-66),Financial and insurance activities,99,33,66,8.0,False
+2020/21,,Division,64,"Financial service activities, except insurance and pension funding",89,29,60,16.0,False
+2020/21,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",10,4,6,4.0,False
+2020/21,,Division,66,Activities auxiliary to financial services and insurance activities,0,0,0,0.0,False
+2020/21,,Section,L (68),Real estate activities,60,16,44,18.0,False
+2020/21,,Division,68,Real estate activities,60,16,44,18.0,False
+2020/21,,Section,M (69-75),"Professional, scientific and technical activities",270,92,178,13.0,False
+2020/21,,Division,69,Legal and accounting activities,13,8,5,3.0,False
+2020/21,,Division,70,Activities of head offices; management consultancy activities,18,11,7,4.0,False
+2020/21,,Division,71,Architectural and engineering activities; technical testing and analysis,6,4,2,1.0,False
+2020/21,,Division,72,Scientific research and development,23,3,20,14.0,False
+2020/21,,Division,73,Advertising and market research,6,1,5,3.0,False
+2020/21,,Division,74,"Other professional, scientific and technical activities",50,16,34,31.0,False
+2020/21,,Division,75,Veterinary activities,154,49,105,176.0,False
+2020/21,,Section,N (77-82),Administrative and support service activities,1225,392,833,106.0,False
+2020/21,,Division,77,Rental and leasing activities,62,26,36,56.0,False
+2020/21,,Division,78,Employment activities,27,12,15,13.0,False
+2020/21,,Division,79,"Travel agency, tour operator and other reservation service and related activities",0,0,0,0.0,False
+2020/21,,Division,80,Security and investigation activities,185,61,124,117.0,False
+2020/21,,Division,81,Services to buildings and landscape activities,810,224,586,198.0,False
+2020/21,,Division,82,"Office administrative, office support and other business support activities",141,69,72,84.0,False
+2020/21,,Section,O (84),Public administration and defence; compulsory social security,3101,772,2329,140.0,False
+2020/21,,Division,84,Public administration and defence; compulsory social security,3101,772,2329,140.0,False
+2020/21,,Section,P (85),Education,2696,1147,1549,84.0,False
+2020/21,,Division,85,Education,2696,1147,1549,84.0,False
+2020/21,,Section,Q (86-88),Human health and social work activities,11413,2546,8867,282.0,False
+2020/21,,Division,86,Human health activities,7171,1328,5843,317.0,False
+2020/21,,Division,87,Residential care activities,3512,1007,2505,394.0,False
+2020/21,,Division,88,Social work activities without accommodation,730,211,519,81.0,False
+2020/21,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",1706,656,1050,130.0,True
+2020/21,,Section,R (90-93),"Arts, entertainment and recreation",641,308,333,101.0,False
+2020/21,,Division,90,"Creative, arts and entertainment activities",36,16,20,60.0,False
+2020/21,,Division,91,"Libraries, archives, museums and other cultural activities",71,26,45,58.0,False
+2020/21,,Division,92,Gambling and betting activities,6,4,2,9.0,False
+2020/21,,Division,93,Sports activities and amusement and recreation activities,528,262,266,136.0,False
+2020/21,,Section,S (94-96),Other service activities,767,252,515,130.0,False
+2020/21,,Division,94,Activities of membership organisations,86,37,49,27.0,False
+2020/21,,Division,95,Repair of computers and personal and household goods,83,9,74,150.0,False
+2020/21,,Division,96,Other personal service activities,598,206,392,283.0,False
+2020/21,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,134,46,88,425.0,False
+2020/21,,Division,97,Activities of households as employers of domestic personnel,100,37,63,392.0,False
+2020/21,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,34,9,25,,False
+2020/21,,Section,U (99),Activities of extraterritorial organisations and bodies,164,50,114,290.0,False
+2020/21,,Division,99,Activities of extraterritorial organisations and bodies,164,50,114,290.0,False
+2021/22,,All,All (01-99),All industries,62481,17352,45129,225.0,False
+2021/22,,Section,A (01-03),"Agriculture, forestry and fishing",696,292,404,486.0,False
+2021/22,,Division,01,"Crop and animal production, hunting and related service activities",588,261,327,481.0,False
+2021/22,,Division,02,Forestry and logging,72,23,49,556.0,False
+2021/22,,Division,03,Fishing and aquaculture,36,8,28,445.0,False
+2021/22,,Section,B (05-09),Mining and quarrying,99,37,62,91.0,False
+2021/22,,Division,05,Mining of coal and lignite,7,2,5,,False
+2021/22,,Division,06,Extraction of crude petroleum and natural gas,10,4,6,,False
+2021/22,,Division,07,Mining of metal ores,2,1,1,,False
+2021/22,,Division,08,Other mining and quarrying,66,25,41,340.0,False
+2021/22,,Division,09,Mining support service activities,14,5,9,16.0,False
+2021/22,,Section,C (10-33),Manufacturing,10766,2637,8129,430.0,False
+2021/22,,Division,10,Manufacture of food products,2853,599,2254,1095.0,False
+2021/22,,Division,11,Manufacture of beverages,215,58,157,333.0,False
+2021/22,,Division,12,Manufacture of tobacco products,1,1,0,,False
+2021/22,,Division,13,Manufacture of textiles,245,63,182,588.0,False
+2021/22,,Division,14,Manufacture of wearing apparel,32,9,23,125.0,False
+2021/22,,Division,15,Manufacture of leather and related products,13,4,9,,False
+2021/22,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",447,113,334,753.0,False
+2021/22,,Division,17,Manufacture of paper and paper products,284,84,200,610.0,False
+2021/22,,Division,18,Printing and reproduction of recorded media,234,49,185,344.0,False
+2021/22,,Division,19,Manufacture of coke and refined petroleum products,17,7,10,59.0,False
+2021/22,,Division,20,Manufacture of chemicals and chemical products,220,56,164,221.0,False
+2021/22,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,102,24,78,73.0,False
+2021/22,,Division,22,Manufacture of rubber and plastic products,512,114,398,453.0,False
+2021/22,,Division,23,Manufacture of other non-metallic mineral products,458,129,329,592.0,False
+2021/22,,Division,24,Manufacture of basic metals,624,176,448,931.0,False
+2021/22,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",690,167,523,367.0,False
+2021/22,,Division,26,"Manufacture of computer, electronic and optical products",60,17,43,38.0,False
+2021/22,,Division,27,Manufacture of electrical equipment,89,24,65,126.0,False
+2021/22,,Division,28,Manufacture of machinery and equipment n.e.c.,347,109,238,148.0,False
+2021/22,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",436,115,321,246.0,False
+2021/22,,Division,30,Manufacture of other transport equipment,268,64,204,137.0,False
+2021/22,,Division,31,Manufacture of furniture,318,65,253,480.0,False
+2021/22,,Division,32,Other manufacturing,1847,454,1393,1456.0,False
+2021/22,,Division,33,Repair and installation of machinery and equipment,454,136,318,245.0,False
+2021/22,,Section,D (35),"Electricity, gas, steam and air conditioning supply",251,79,172,138.0,False
+2021/22,,Division,35,"Electricity, gas, steam and air conditioning supply",251,79,172,138.0,False
+2021/22,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",1934,546,1388,835.0,False
+2021/22,,Division,"36,37","Water collection, treatment and supply; Sewerage",306,99,207,335.0,False
+2021/22,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1580,430,1150,1323.0,False
+2021/22,,Division,39,Remediation activities and other waste management services,48,17,31,231.0,False
+2021/22,,Section,F (41-43),Construction,4223,1574,2649,329.0,False
+2021/22,,Division,"41,43",Construction of buildings; Specialised construction activities,3723,1382,2341,377.0,False
+2021/22,,Division,42,Civil engineering,500,192,308,167.0,False
+2021/22,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,7496,1967,5529,225.0,False
+2021/22,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,875,254,621,255.0,False
+2021/22,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",781,275,506,121.0,False
+2021/22,,Division,47,"Retail trade, except of motor vehicles and motorcycles",5840,1438,4402,249.0,False
+2021/22,,Section,H (49-53),Transportation and storage,7907,1901,6006,688.0,False
+2021/22,,Division,49,Land transport and transport via pipelines,915,258,657,233.0,False
+2021/22,,Division,50,Water transport,146,39,107,337.0,False
+2021/22,,Division,51,Air transport,395,80,315,751.0,False
+2021/22,,Division,52,Warehousing and support activities for transportation,4683,1087,3596,1214.0,False
+2021/22,,Division,53,Postal and courier activities,1768,437,1331,643.0,False
+2021/22,,Section,I (55-56),Accommodation and food service activities,3679,1081,2598,253.0,False
+2021/22,,Division,55,Accommodation,1223,360,863,473.0,False
+2021/22,,Division,56,Food and beverage service activities,2456,721,1735,206.0,False
+2021/22,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2532,815,1717,41.0,True
+2021/22,,Section,J (58-63),Information and communication,418,135,283,30.0,False
+2021/22,,Division,58,Publishing activities,8,3,5,5.0,False
+2021/22,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",17,7,10,16.0,False
+2021/22,,Division,60,Programming and broadcasting activities,17,5,12,25.0,False
+2021/22,,Division,61,Telecommunications,323,98,225,185.0,False
+2021/22,,Division,62,"Computer programming, consultancy and related activities",15,6,9,2.0,False
+2021/22,,Division,63,Information service activities,38,16,22,110.0,False
+2021/22,,Section,K (64-66),Financial and insurance activities,155,58,97,12.0,False
+2021/22,,Division,64,"Financial service activities, except insurance and pension funding",136,47,89,26.0,False
+2021/22,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",12,8,4,5.0,False
+2021/22,,Division,66,Activities auxiliary to financial services and insurance activities,7,3,4,1.0,False
+2021/22,,Section,L (68),Real estate activities,66,23,43,21.0,False
+2021/22,,Division,68,Real estate activities,66,23,43,21.0,False
+2021/22,,Section,M (69-75),"Professional, scientific and technical activities",392,127,265,19.0,False
+2021/22,,Division,69,Legal and accounting activities,25,11,14,5.0,False
+2021/22,,Division,70,Activities of head offices; management consultancy activities,28,20,8,6.0,False
+2021/22,,Division,71,Architectural and engineering activities; technical testing and analysis,10,5,5,2.0,False
+2021/22,,Division,72,Scientific research and development,46,11,35,29.0,False
+2021/22,,Division,73,Advertising and market research,6,3,3,3.0,False
+2021/22,,Division,74,"Other professional, scientific and technical activities",60,21,39,35.0,False
+2021/22,,Division,75,Veterinary activities,217,56,161,258.0,False
+2021/22,,Section,N (77-82),Administrative and support service activities,1501,472,1029,137.0,False
+2021/22,,Division,77,Rental and leasing activities,65,26,39,65.0,False
+2021/22,,Division,78,Employment activities,29,13,16,14.0,False
+2021/22,,Division,79,"Travel agency, tour operator and other reservation service and related activities",7,4,3,8.0,False
+2021/22,,Division,80,Security and investigation activities,241,81,160,156.0,False
+2021/22,,Division,81,Services to buildings and landscape activities,952,261,691,250.0,False
+2021/22,,Division,82,"Office administrative, office support and other business support activities",207,87,120,119.0,False
+2021/22,,Section,O (84),Public administration and defence; compulsory social security,3580,894,2686,152.0,False
+2021/22,,Division,84,Public administration and defence; compulsory social security,3580,894,2686,152.0,False
+2021/22,,Section,P (85),Education,4787,1953,2834,147.0,False
+2021/22,,Division,85,Education,4787,1953,2834,147.0,False
+2021/22,,Section,Q (86-88),Human health and social work activities,11990,2538,9452,288.0,False
+2021/22,,Division,86,Human health activities,7656,1293,6363,330.0,False
+2021/22,,Division,87,Residential care activities,3438,976,2462,371.0,False
+2021/22,,Division,88,Social work activities without accommodation,896,269,627,98.0,False
+2021/22,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2541,1038,1503,195.0,True
+2021/22,,Section,R (90-93),"Arts, entertainment and recreation",1305,622,683,208.0,False
+2021/22,,Division,90,"Creative, arts and entertainment activities",181,79,102,238.0,False
+2021/22,,Division,91,"Libraries, archives, museums and other cultural activities",128,44,84,119.0,False
+2021/22,,Division,92,Gambling and betting activities,51,21,30,75.0,False
+2021/22,,Division,93,Sports activities and amusement and recreation activities,945,478,467,251.0,False
+2021/22,,Section,S (94-96),Other service activities,875,295,580,154.0,False
+2021/22,,Division,94,Activities of membership organisations,136,48,88,42.0,False
+2021/22,,Division,95,Repair of computers and personal and household goods,112,19,93,201.0,False
+2021/22,,Division,96,Other personal service activities,627,228,399,331.0,False
+2021/22,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,165,56,109,416.0,False
+2021/22,,Division,97,Activities of households as employers of domestic personnel,128,51,77,369.0,False
+2021/22,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,37,5,32,,False
+2021/22,,Section,U (99),Activities of extraterritorial organisations and bodies,196,65,131,298.0,False
+2021/22,,Division,99,Activities of extraterritorial organisations and bodies,196,65,131,298.0,False
+2022/23,,All,All (01-99),All industries,61406,17905,43501,217.0,False
+2022/23,,Section,A (01-03),"Agriculture, forestry and fishing",696,329,367,523.0,False
+2022/23,,Division,01,"Crop and animal production, hunting and related service activities",581,283,298,503.0,False
+2022/23,,Division,02,Forestry and logging,80,32,48,673.0,False
+2022/23,,Division,03,Fishing and aquaculture,35,14,21,,False
+2022/23,,Section,B (05-09),Mining and quarrying,104,36,68,118.0,False
+2022/23,,Division,05,Mining of coal and lignite,7,2,5,,False
+2022/23,,Division,06,Extraction of crude petroleum and natural gas,11,5,6,,False
+2022/23,,Division,07,Mining of metal ores,4,1,3,,False
+2022/23,,Division,08,Other mining and quarrying,71,26,45,374.0,False
+2022/23,,Division,09,Mining support service activities,11,2,9,16.0,False
+2022/23,,Section,C (10-33),Manufacturing,10457,2709,7748,427.0,False
+2022/23,,Division,10,Manufacture of food products,2696,620,2076,997.0,False
+2022/23,,Division,11,Manufacture of beverages,228,52,176,392.0,False
+2022/23,,Division,12,Manufacture of tobacco products,1,1,0,,False
+2022/23,,Division,13,Manufacture of textiles,229,54,175,636.0,False
+2022/23,,Division,14,Manufacture of wearing apparel,27,9,18,78.0,False
+2022/23,,Division,15,Manufacture of leather and related products,13,4,9,,False
+2022/23,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",393,109,284,752.0,False
+2022/23,,Division,17,Manufacture of paper and paper products,219,75,144,480.0,False
+2022/23,,Division,18,Printing and reproduction of recorded media,183,46,137,288.0,False
+2022/23,,Division,19,Manufacture of coke and refined petroleum products,10,4,6,33.0,False
+2022/23,,Division,20,Manufacture of chemicals and chemical products,204,48,156,227.0,False
+2022/23,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,127,32,95,90.0,False
+2022/23,,Division,22,Manufacture of rubber and plastic products,506,115,391,436.0,False
+2022/23,,Division,23,Manufacture of other non-metallic mineral products,407,103,304,576.0,False
+2022/23,,Division,24,Manufacture of basic metals,619,181,438,803.0,False
+2022/23,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",652,195,457,345.0,False
+2022/23,,Division,26,"Manufacture of computer, electronic and optical products",50,8,42,33.0,False
+2022/23,,Division,27,Manufacture of electrical equipment,109,34,75,145.0,False
+2022/23,,Division,28,Manufacture of machinery and equipment n.e.c.,381,100,281,158.0,False
+2022/23,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",440,121,319,254.0,False
+2022/23,,Division,30,Manufacture of other transport equipment,310,91,219,171.0,False
+2022/23,,Division,31,Manufacture of furniture,317,70,247,509.0,False
+2022/23,,Division,32,Other manufacturing,1846,470,1376,1799.0,False
+2022/23,,Division,33,Repair and installation of machinery and equipment,490,167,323,275.0,False
+2022/23,,Section,D (35),"Electricity, gas, steam and air conditioning supply",255,79,176,151.0,False
+2022/23,,Division,35,"Electricity, gas, steam and air conditioning supply",255,79,176,151.0,False
+2022/23,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",1980,539,1441,813.0,False
+2022/23,,Division,"36,37","Water collection, treatment and supply; Sewerage",278,74,204,283.0,False
+2022/23,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1636,437,1199,1410.0,False
+2022/23,,Division,39,Remediation activities and other waste management services,66,28,38,224.0,False
+2022/23,,Section,F (41-43),Construction,4075,1553,2522,299.0,False
+2022/23,,Division,"41,43",Construction of buildings; Specialised construction activities,3554,1358,2196,342.0,False
+2022/23,,Division,42,Civil engineering,521,195,326,161.0,False
+2022/23,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,6918,1892,5026,211.0,False
+2022/23,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,860,247,613,260.0,False
+2022/23,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",839,245,594,134.0,False
+2022/23,,Division,47,"Retail trade, except of motor vehicles and motorcycles",5219,1400,3819,224.0,False
+2022/23,,Section,H (49-53),Transportation and storage,8101,2021,6080,688.0,False
+2022/23,,Division,49,Land transport and transport via pipelines,935,289,646,249.0,False
+2022/23,,Division,50,Water transport,124,28,96,231.0,False
+2022/23,,Division,51,Air transport,410,81,329,812.0,False
+2022/23,,Division,52,Warehousing and support activities for transportation,4849,1148,3701,1173.0,False
+2022/23,,Division,53,Postal and courier activities,1783,475,1308,627.0,False
+2022/23,,Section,I (55-56),Accommodation and food service activities,4022,1155,2867,262.0,False
+2022/23,,Division,55,Accommodation,1303,407,896,447.0,False
+2022/23,,Division,56,Food and beverage service activities,2719,748,1971,219.0,False
+2022/23,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2655,984,1671,42.0,True
+2022/23,,Section,J (58-63),Information and communication,497,170,327,35.0,False
+2022/23,,Division,58,Publishing activities,9,6,3,6.0,False
+2022/23,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",25,21,4,29.0,False
+2022/23,,Division,60,Programming and broadcasting activities,19,8,11,29.0,False
+2022/23,,Division,61,Telecommunications,381,104,277,217.0,False
+2022/23,,Division,62,"Computer programming, consultancy and related activities",17,11,6,2.0,False
+2022/23,,Division,63,Information service activities,46,20,26,133.0,False
+2022/23,,Section,K (64-66),Financial and insurance activities,150,69,81,11.0,False
+2022/23,,Division,64,"Financial service activities, except insurance and pension funding",127,56,71,23.0,False
+2022/23,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",20,12,8,8.0,False
+2022/23,,Division,66,Activities auxiliary to financial services and insurance activities,3,1,2,1.0,False
+2022/23,,Section,L (68),Real estate activities,67,30,37,19.0,False
+2022/23,,Division,68,Real estate activities,67,30,37,19.0,False
+2022/23,,Section,M (69-75),"Professional, scientific and technical activities",435,167,268,20.0,False
+2022/23,,Division,69,Legal and accounting activities,28,13,15,6.0,False
+2022/23,,Division,70,Activities of head offices; management consultancy activities,35,20,15,7.0,False
+2022/23,,Division,71,Architectural and engineering activities; technical testing and analysis,12,7,5,2.0,False
+2022/23,,Division,72,Scientific research and development,49,21,28,30.0,False
+2022/23,,Division,73,Advertising and market research,10,4,6,5.0,False
+2022/23,,Division,74,"Other professional, scientific and technical activities",66,24,42,32.0,False
+2022/23,,Division,75,Veterinary activities,235,78,157,297.0,False
+2022/23,,Section,N (77-82),Administrative and support service activities,1506,548,958,134.0,False
+2022/23,,Division,77,Rental and leasing activities,65,20,45,73.0,False
+2022/23,,Division,78,Employment activities,37,15,22,16.0,False
+2022/23,,Division,79,"Travel agency, tour operator and other reservation service and related activities",11,4,7,13.0,False
+2022/23,,Division,80,Security and investigation activities,217,83,134,125.0,False
+2022/23,,Division,81,Services to buildings and landscape activities,964,314,650,240.0,False
+2022/23,,Division,82,"Office administrative, office support and other business support activities",212,112,100,146.0,False
+2022/23,,Section,O (84),Public administration and defence; compulsory social security,3506,943,2563,140.0,False
+2022/23,,Division,84,Public administration and defence; compulsory social security,3506,943,2563,140.0,False
+2022/23,,Section,P (85),Education,4951,2031,2920,156.0,False
+2022/23,,Division,85,Education,4951,2031,2920,156.0,False
+2022/23,,Section,Q (86-88),Human health and social work activities,11060,2488,8572,264.0,False
+2022/23,,Division,86,Human health activities,7102,1265,5837,299.0,False
+2022/23,,Division,87,Residential care activities,3168,967,2201,350.0,False
+2022/23,,Division,88,Social work activities without accommodation,790,256,534,87.0,False
+2022/23,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2626,1146,1480,199.0,True
+2022/23,,Section,R (90-93),"Arts, entertainment and recreation",1464,726,738,221.0,False
+2022/23,,Division,90,"Creative, arts and entertainment activities",241,121,120,315.0,False
+2022/23,,Division,91,"Libraries, archives, museums and other cultural activities",115,45,70,99.0,False
+2022/23,,Division,92,Gambling and betting activities,41,23,18,58.0,False
+2022/23,,Division,93,Sports activities and amusement and recreation activities,1067,537,530,268.0,False
+2022/23,,Section,S (94-96),Other service activities,822,301,521,143.0,False
+2022/23,,Division,94,Activities of membership organisations,136,69,67,39.0,False
+2022/23,,Division,95,Repair of computers and personal and household goods,104,22,82,230.0,False
+2022/23,,Division,96,Other personal service activities,582,210,372,317.0,False
+2022/23,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,148,58,90,565.0,False
+2022/23,,Division,97,Activities of households as employers of domestic personnel,120,42,78,591.0,False
+2022/23,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,28,16,12,,False
+2022/23,,Section,U (99),Activities of extraterritorial organisations and bodies,192,61,131,355.0,False
+2022/23,,Division,99,Activities of extraterritorial organisations and bodies,192,61,131,355.0,False
+2023/24,,All,All (01-99),All industries,62410,17880,44530,220.0,False
+2023/24,,Section,A (01-03),"Agriculture, forestry and fishing",700,311,389,431.0,False
+2023/24,,Division,01,"Crop and animal production, hunting and related service activities",580,262,318,416.0,False
+2023/24,,Division,02,Forestry and logging,92,41,51,464.0,False
+2023/24,,Division,03,Fishing and aquaculture,28,8,20,,False
+2023/24,,Section,B (05-09),Mining and quarrying,97,36,61,107.0,False
+2023/24,,Division,05,Mining of coal and lignite,5,3,2,,False
+2023/24,,Division,06,Extraction of crude petroleum and natural gas,18,8,10,,False
+2023/24,,Division,07,Mining of metal ores,0,0,0,0.0,False
+2023/24,,Division,08,Other mining and quarrying,60,21,39,441.0,False
+2023/24,,Division,09,Mining support service activities,14,4,10,20.0,False
+2023/24,,Section,C (10-33),Manufacturing,9922,2538,7384,430.0,False
+2023/24,,Division,10,Manufacture of food products,2466,554,1912,1147.0,False
+2023/24,,Division,11,Manufacture of beverages,220,53,167,342.0,False
+2023/24,,Division,12,Manufacture of tobacco products,3,1,2,,False
+2023/24,,Division,13,Manufacture of textiles,196,43,153,578.0,False
+2023/24,,Division,14,Manufacture of wearing apparel,22,3,19,70.0,False
+2023/24,,Division,15,Manufacture of leather and related products,14,2,12,,False
+2023/24,,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",353,97,256,753.0,False
+2023/24,,Division,17,Manufacture of paper and paper products,227,54,173,637.0,False
+2023/24,,Division,18,Printing and reproduction of recorded media,177,41,136,277.0,False
+2023/24,,Division,19,Manufacture of coke and refined petroleum products,28,6,22,141.0,False
+2023/24,,Division,20,Manufacture of chemicals and chemical products,184,58,126,189.0,False
+2023/24,,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,93,28,65,65.0,False
+2023/24,,Division,22,Manufacture of rubber and plastic products,472,132,340,503.0,False
+2023/24,,Division,23,Manufacture of other non-metallic mineral products,370,88,282,457.0,False
+2023/24,,Division,24,Manufacture of basic metals,514,146,368,873.0,False
+2023/24,,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",655,168,487,372.0,False
+2023/24,,Division,26,"Manufacture of computer, electronic and optical products",43,9,34,26.0,False
+2023/24,,Division,27,Manufacture of electrical equipment,120,41,79,226.0,False
+2023/24,,Division,28,Manufacture of machinery and equipment n.e.c.,401,127,274,177.0,False
+2023/24,,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",464,118,346,307.0,False
+2023/24,,Division,30,Manufacture of other transport equipment,376,106,270,198.0,False
+2023/24,,Division,31,Manufacture of furniture,293,70,223,435.0,False
+2023/24,,Division,32,Other manufacturing,1710,452,1258,1893.0,False
+2023/24,,Division,33,Repair and installation of machinery and equipment,521,141,380,264.0,False
+2023/24,,Section,D (35),"Electricity, gas, steam and air conditioning supply",221,70,151,131.0,False
+2023/24,,Division,35,"Electricity, gas, steam and air conditioning supply",221,70,151,131.0,False
+2023/24,,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",1838,499,1339,834.0,False
+2023/24,,Division,"36,37","Water collection, treatment and supply; Sewerage",262,88,174,280.0,False
+2023/24,,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1507,388,1119,1542.0,False
+2023/24,,Division,39,Remediation activities and other waste management services,69,23,46,238.0,False
+2023/24,,Section,F (41-43),Construction,4067,1540,2527,307.0,False
+2023/24,,Division,"41,43",Construction of buildings; Specialised construction activities,3543,1332,2211,359.0,False
+2023/24,,Division,42,Civil engineering,524,208,316,156.0,False
+2023/24,,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,6911,1928,4983,216.0,False
+2023/24,,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,938,281,657,297.0,False
+2023/24,,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",894,260,634,139.0,False
+2023/24,,Division,47,"Retail trade, except of motor vehicles and motorcycles",5079,1387,3692,227.0,False
+2023/24,,Section,H (49-53),Transportation and storage,8007,1917,6090,642.0,False
+2023/24,,Division,49,Land transport and transport via pipelines,1016,284,732,238.0,False
+2023/24,,Division,50,Water transport,113,30,83,249.0,False
+2023/24,,Division,51,Air transport,549,74,475,839.0,False
+2023/24,,Division,52,Warehousing and support activities for transportation,4668,1102,3566,1119.0,False
+2023/24,,Division,53,Postal and courier activities,1661,427,1234,568.0,False
+2023/24,,Section,I (55-56),Accommodation and food service activities,4276,1188,3088,282.0,False
+2023/24,,Division,55,Accommodation,1395,410,985,490.0,False
+2023/24,,Division,56,Food and beverage service activities,2881,778,2103,234.0,False
+2023/24,,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2687,885,1802,41.0,True
+2023/24,,Section,J (58-63),Information and communication,507,143,364,35.0,False
+2023/24,,Division,58,Publishing activities,10,6,4,6.0,False
+2023/24,,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",27,10,17,35.0,False
+2023/24,,Division,60,Programming and broadcasting activities,18,5,13,38.0,False
+2023/24,,Division,61,Telecommunications,394,93,301,231.0,False
+2023/24,,Division,62,"Computer programming, consultancy and related activities",7,4,3,1.0,False
+2023/24,,Division,63,Information service activities,51,25,26,139.0,False
+2023/24,,Section,K (64-66),Financial and insurance activities,117,53,64,9.0,False
+2023/24,,Division,64,"Financial service activities, except insurance and pension funding",94,37,57,16.0,False
+2023/24,,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",18,15,3,7.0,False
+2023/24,,Division,66,Activities auxiliary to financial services and insurance activities,5,1,4,1.0,False
+2023/24,,Section,L (68),Real estate activities,78,28,50,24.0,False
+2023/24,,Division,68,Real estate activities,78,28,50,24.0,False
+2023/24,,Section,M (69-75),"Professional, scientific and technical activities",442,155,287,19.0,False
+2023/24,,Division,69,Legal and accounting activities,36,23,13,8.0,False
+2023/24,,Division,70,Activities of head offices; management consultancy activities,37,19,18,7.0,False
+2023/24,,Division,71,Architectural and engineering activities; technical testing and analysis,16,6,10,3.0,False
+2023/24,,Division,72,Scientific research and development,40,13,27,21.0,False
+2023/24,,Division,73,Advertising and market research,19,9,10,9.0,False
+2023/24,,Division,74,"Other professional, scientific and technical activities",71,24,47,32.0,False
+2023/24,,Division,75,Veterinary activities,223,61,162,255.0,False
+2023/24,,Section,N (77-82),Administrative and support service activities,1543,506,1037,142.0,False
+2023/24,,Division,77,Rental and leasing activities,74,23,51,69.0,False
+2023/24,,Division,78,Employment activities,42,23,19,21.0,False
+2023/24,,Division,79,"Travel agency, tour operator and other reservation service and related activities",9,3,6,10.0,False
+2023/24,,Division,80,Security and investigation activities,243,90,153,146.0,False
+2023/24,,Division,81,Services to buildings and landscape activities,957,252,705,244.0,False
+2023/24,,Division,82,"Office administrative, office support and other business support activities",218,115,103,164.0,False
+2023/24,,Section,O (84),Public administration and defence; compulsory social security,3971,1032,2939,151.0,False
+2023/24,,Division,84,Public administration and defence; compulsory social security,3971,1032,2939,151.0,False
+2023/24,,Section,P (85),Education,5287,2104,3183,164.0,False
+2023/24,,Division,85,Education,5287,2104,3183,164.0,False
+2023/24,,Section,Q (86-88),Human health and social work activities,11499,2604,8895,268.0,False
+2023/24,,Division,86,Human health activities,7223,1292,5931,300.0,False
+2023/24,,Division,87,Residential care activities,3470,1044,2426,362.0,False
+2023/24,,Division,88,Social work activities without accommodation,806,268,538,88.0,False
+2023/24,,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2927,1228,1699,215.0,True
+2023/24,,Section,R (90-93),"Arts, entertainment and recreation",1528,728,800,222.0,False
+2023/24,,Division,90,"Creative, arts and entertainment activities",253,120,133,328.0,False
+2023/24,,Division,91,"Libraries, archives, museums and other cultural activities",162,59,103,161.0,False
+2023/24,,Division,92,Gambling and betting activities,44,23,21,55.0,False
+2023/24,,Division,93,Sports activities and amusement and recreation activities,1069,526,543,249.0,False
+2023/24,,Section,S (94-96),Other service activities,1018,376,642,172.0,False
+2023/24,,Division,94,Activities of membership organisations,187,82,105,51.0,False
+2023/24,,Division,95,Repair of computers and personal and household goods,104,22,82,242.0,False
+2023/24,,Division,96,Other personal service activities,727,272,455,401.0,False
+2023/24,,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,153,52,101,951.0,False
+2023/24,,Division,97,Activities of households as employers of domestic personnel,126,43,83,,False
+2023/24,,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,27,9,18,,False
+2023/24,,Section,U (99),Activities of extraterritorial organisations and bodies,228,72,156,365.0,False
+2023/24,,Division,99,Activities of extraterritorial organisations and bodies,228,72,156,365.0,False
+2024/25,r,All,All (01-99),All industries,59931,18132,41799,211.0,False
+2024/25,r,Section,A (01-03),"Agriculture, forestry and fishing",735,359,376,530.0,False
+2024/25,r,Division,01,"Crop and animal production, hunting and related service activities",615,304,311,552.0,False
+2024/25,r,Division,02,Forestry and logging,83,40,43,461.0,False
+2024/25,r,Division,03,Fishing and aquaculture,37,15,22,,False
+2024/25,r,Section,B (05-09),Mining and quarrying,90,42,48,86.0,False
+2024/25,r,Division,05,Mining of coal and lignite,8,3,5,,False
+2024/25,r,Division,06,Extraction of crude petroleum and natural gas,10,7,3,,False
+2024/25,r,Division,07,Mining of metal ores,0,0,0,0.0,False
+2024/25,r,Division,08,Other mining and quarrying,66,31,35,474.0,False
+2024/25,r,Division,09,Mining support service activities,6,1,5,7.0,False
+2024/25,r,Section,C (10-33),Manufacturing,8927,2485,6442,366.0,False
+2024/25,r,Division,10,Manufacture of food products,2191,584,1607,957.0,False
+2024/25,r,Division,11,Manufacture of beverages,204,67,137,310.0,False
+2024/25,r,Division,12,Manufacture of tobacco products,1,1,0,,False
+2024/25,r,Division,13,Manufacture of textiles,167,36,131,437.0,False
+2024/25,r,Division,14,Manufacture of wearing apparel,8,2,6,21.0,False
+2024/25,r,Division,15,Manufacture of leather and related products,11,4,7,,False
+2024/25,r,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",357,102,255,837.0,False
+2024/25,r,Division,17,Manufacture of paper and paper products,206,60,146,457.0,False
+2024/25,r,Division,18,Printing and reproduction of recorded media,125,37,88,178.0,False
+2024/25,r,Division,19,Manufacture of coke and refined petroleum products,17,6,11,79.0,False
+2024/25,r,Division,20,Manufacture of chemicals and chemical products,195,58,137,213.0,False
+2024/25,r,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,114,25,89,80.0,False
+2024/25,r,Division,22,Manufacture of rubber and plastic products,424,115,309,438.0,False
+2024/25,r,Division,23,Manufacture of other non-metallic mineral products,374,117,257,484.0,False
+2024/25,r,Division,24,Manufacture of basic metals,544,126,418,844.0,False
+2024/25,r,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",588,166,422,318.0,False
+2024/25,r,Division,26,"Manufacture of computer, electronic and optical products",44,14,30,27.0,False
+2024/25,r,Division,27,Manufacture of electrical equipment,92,24,68,114.0,False
+2024/25,r,Division,28,Manufacture of machinery and equipment n.e.c.,302,96,206,124.0,False
+2024/25,r,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",422,125,297,247.0,False
+2024/25,r,Division,30,Manufacture of other transport equipment,349,94,255,181.0,False
+2024/25,r,Division,31,Manufacture of furniture,224,67,157,305.0,False
+2024/25,r,Division,32,Other manufacturing,1537,423,1114,1468.0,False
+2024/25,r,Division,33,Repair and installation of machinery and equipment,431,136,295,232.0,False
+2024/25,r,Section,D (35),"Electricity, gas, steam and air conditioning supply",261,68,193,153.0,False
+2024/25,r,Division,35,"Electricity, gas, steam and air conditioning supply",261,68,193,153.0,False
+2024/25,r,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",1854,511,1343,795.0,False
+2024/25,r,Division,"36,37","Water collection, treatment and supply; Sewerage",260,84,176,259.0,False
+2024/25,r,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1550,416,1134,1454.0,False
+2024/25,r,Division,39,Remediation activities and other waste management services,44,11,33,167.0,False
+2024/25,r,Section,F (41-43),Construction,3749,1532,2217,282.0,False
+2024/25,r,Division,"41,43",Construction of buildings; Specialised construction activities,3286,1354,1932,330.0,False
+2024/25,r,Division,42,Civil engineering,463,178,285,138.0,False
+2024/25,r,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,6708,1954,4754,216.0,False
+2024/25,r,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,922,282,640,283.0,False
+2024/25,r,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",963,274,689,147.0,False
+2024/25,r,Division,47,"Retail trade, except of motor vehicles and motorcycles",4823,1398,3425,227.0,False
+2024/25,r,Section,H (49-53),Transportation and storage,7742,1944,5798,653.0,False
+2024/25,r,Division,49,Land transport and transport via pipelines,990,289,701,238.0,False
+2024/25,r,Division,50,Water transport,128,42,86,275.0,False
+2024/25,r,Division,51,Air transport,526,95,431,771.0,False
+2024/25,r,Division,52,Warehousing and support activities for transportation,4487,1089,3398,1137.0,False
+2024/25,r,Division,53,Postal and courier activities,1611,429,1182,620.0,False
+2024/25,r,Section,I (55-56),Accommodation and food service activities,3823,1195,2628,251.0,False
+2024/25,r,Division,55,Accommodation,1328,415,913,485.0,False
+2024/25,r,Division,56,Food and beverage service activities,2495,780,1715,200.0,False
+2024/25,r,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2633,946,1687,41.0,True
+2024/25,r,Section,J (58-63),Information and communication,472,128,344,36.0,False
+2024/25,r,Division,58,Publishing activities,9,7,2,7.0,False
+2024/25,r,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",20,11,9,22.0,False
+2024/25,r,Division,60,Programming and broadcasting activities,18,3,15,47.0,False
+2024/25,r,Division,61,Telecommunications,363,79,284,247.0,False
+2024/25,r,Division,62,"Computer programming, consultancy and related activities",13,7,6,1.0,False
+2024/25,r,Division,63,Information service activities,49,21,28,176.0,False
+2024/25,r,Section,K (64-66),Financial and insurance activities,120,53,67,9.0,False
+2024/25,r,Division,64,"Financial service activities, except insurance and pension funding",96,41,55,18.0,False
+2024/25,r,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",17,11,6,6.0,False
+2024/25,r,Division,66,Activities auxiliary to financial services and insurance activities,7,1,6,1.0,False
+2024/25,r,Section,L (68),Real estate activities,79,41,38,24.0,False
+2024/25,r,Division,68,Real estate activities,79,41,38,24.0,False
+2024/25,r,Section,M (69-75),"Professional, scientific and technical activities",426,166,260,18.0,False
+2024/25,r,Division,69,Legal and accounting activities,36,23,13,7.0,False
+2024/25,r,Division,70,Activities of head offices; management consultancy activities,34,18,16,6.0,False
+2024/25,r,Division,71,Architectural and engineering activities; technical testing and analysis,17,9,8,3.0,False
+2024/25,r,Division,72,Scientific research and development,42,14,28,21.0,False
+2024/25,r,Division,73,Advertising and market research,17,8,9,8.0,False
+2024/25,r,Division,74,"Other professional, scientific and technical activities",71,24,47,36.0,False
+2024/25,r,Division,75,Veterinary activities,209,70,139,232.0,False
+2024/25,r,Section,N (77-82),Administrative and support service activities,1536,558,978,138.0,False
+2024/25,r,Division,77,Rental and leasing activities,70,35,35,66.0,False
+2024/25,r,Division,78,Employment activities,31,15,16,15.0,False
+2024/25,r,Division,79,"Travel agency, tour operator and other reservation service and related activities",9,4,5,10.0,False
+2024/25,r,Division,80,Security and investigation activities,214,85,129,130.0,False
+2024/25,r,Division,81,Services to buildings and landscape activities,972,301,671,233.0,False
+2024/25,r,Division,82,"Office administrative, office support and other business support activities",240,118,122,189.0,False
+2024/25,r,Section,O (84),Public administration and defence; compulsory social security,4181,1064,3117,163.0,False
+2024/25,r,Division,84,Public administration and defence; compulsory social security,4181,1064,3117,163.0,False
+2024/25,r,Section,P (85),Education,5081,2216,2865,153.0,False
+2024/25,r,Division,85,Education,5081,2216,2865,153.0,False
+2024/25,r,Section,Q (86-88),Human health and social work activities,11405,2535,8870,266.0,False
+2024/25,r,Division,86,Human health activities,7413,1204,6209,314.0,False
+2024/25,r,Division,87,Residential care activities,3267,1086,2181,329.0,False
+2024/25,r,Division,88,Social work activities without accommodation,725,245,480,77.0,False
+2024/25,r,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2742,1281,1461,202.0,True
+2024/25,r,Section,R (90-93),"Arts, entertainment and recreation",1379,723,656,202.0,False
+2024/25,r,Division,90,"Creative, arts and entertainment activities",259,140,119,305.0,False
+2024/25,r,Division,91,"Libraries, archives, museums and other cultural activities",137,59,78,110.0,False
+2024/25,r,Division,92,Gambling and betting activities,32,10,22,46.0,False
+2024/25,r,Division,93,Sports activities and amusement and recreation activities,951,514,437,236.0,False
+2024/25,r,Section,S (94-96),Other service activities,942,391,551,160.0,False
+2024/25,r,Division,94,Activities of membership organisations,137,65,72,37.0,False
+2024/25,r,Division,95,Repair of computers and personal and household goods,118,20,98,306.0,False
+2024/25,r,Division,96,Other personal service activities,687,306,381,376.0,False
+2024/25,r,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,157,69,88,565.0,False
+2024/25,r,Division,97,Activities of households as employers of domestic personnel,124,58,66,521.0,False
+2024/25,r,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,33,11,22,,False
+2024/25,r,Section,U (99),Activities of extraterritorial organisations and bodies,264,98,166,462.0,False
+2024/25,r,Division,99,Activities of extraterritorial organisations and bodies,264,98,166,462.0,False
+2025/26,p,All,All (01-99),All industries,58298,16929,41369,203.0,False
+2025/26,p,Section,A (01-03),"Agriculture, forestry and fishing",704,291,413,496.0,False
+2025/26,p,Division,01,"Crop and animal production, hunting and related service activities",594,245,349,498.0,False
+2025/26,p,Division,02,Forestry and logging,80,37,43,594.0,False
+2025/26,p,Division,03,Fishing and aquaculture,30,9,21,,False
+2025/26,p,Section,B (05-09),Mining and quarrying,99,42,57,106.0,False
+2025/26,p,Division,05,Mining of coal and lignite,3,1,2,,False
+2025/26,p,Division,06,Extraction of crude petroleum and natural gas,12,8,4,,False
+2025/26,p,Division,07,Mining of metal ores,0,0,0,0.0,False
+2025/26,p,Division,08,Other mining and quarrying,76,31,45,406.0,False
+2025/26,p,Division,09,Mining support service activities,8,2,6,11.0,False
+2025/26,p,Section,C (10-33),Manufacturing,8965,2451,6514,382.0,False
+2025/26,p,Division,10,Manufacture of food products,2271,608,1663,903.0,False
+2025/26,p,Division,11,Manufacture of beverages,192,51,141,274.0,False
+2025/26,p,Division,12,Manufacture of tobacco products,0,0,0,0.0,False
+2025/26,p,Division,13,Manufacture of textiles,132,29,103,306.0,False
+2025/26,p,Division,14,Manufacture of wearing apparel,4,2,2,16.0,False
+2025/26,p,Division,15,Manufacture of leather and related products,16,5,11,,False
+2025/26,p,Division,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",390,88,302,810.0,False
+2025/26,p,Division,17,Manufacture of paper and paper products,205,58,147,591.0,False
+2025/26,p,Division,18,Printing and reproduction of recorded media,139,38,101,186.0,False
+2025/26,p,Division,19,Manufacture of coke and refined petroleum products,21,12,9,72.0,False
+2025/26,p,Division,20,Manufacture of chemicals and chemical products,150,44,106,171.0,False
+2025/26,p,Division,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,126,30,96,92.0,False
+2025/26,p,Division,22,Manufacture of rubber and plastic products,403,112,291,435.0,False
+2025/26,p,Division,23,Manufacture of other non-metallic mineral products,359,94,265,553.0,False
+2025/26,p,Division,24,Manufacture of basic metals,508,139,369,873.0,False
+2025/26,p,Division,25,"Manufacture of fabricated metal products, except machinery and equipment",610,168,442,354.0,False
+2025/26,p,Division,26,"Manufacture of computer, electronic and optical products",47,15,32,35.0,False
+2025/26,p,Division,27,Manufacture of electrical equipment,101,32,69,141.0,False
+2025/26,p,Division,28,Manufacture of machinery and equipment n.e.c.,316,87,229,129.0,False
+2025/26,p,Division,29,"Manufacture of motor vehicles, trailers and semi-trailers",401,125,276,281.0,False
+2025/26,p,Division,30,Manufacture of other transport equipment,269,75,194,148.0,False
+2025/26,p,Division,31,Manufacture of furniture,213,60,153,349.0,False
+2025/26,p,Division,32,Other manufacturing,1585,418,1167,1479.0,False
+2025/26,p,Division,33,Repair and installation of machinery and equipment,507,161,346,258.0,False
+2025/26,p,Section,D (35),"Electricity, gas, steam and air conditioning supply",217,63,154,124.0,False
+2025/26,p,Division,35,"Electricity, gas, steam and air conditioning supply",217,63,154,124.0,False
+2025/26,p,Section,E (36-39),"Water supply; sewerage, waste management and remediation activities",1835,493,1342,760.0,False
+2025/26,p,Division,"36,37","Water collection, treatment and supply; Sewerage",246,85,161,235.0,False
+2025/26,p,Division,38,"Waste collection, treatment and disposal activities; materials recovery",1546,395,1151,1498.0,False
+2025/26,p,Division,39,Remediation activities and other waste management services,43,13,30,129.0,False
+2025/26,p,Section,F (41-43),Construction,3672,1381,2291,287.0,False
+2025/26,p,Division,"41,43",Construction of buildings; Specialised construction activities,3213,1212,2001,341.0,False
+2025/26,p,Division,42,Civil engineering,459,169,290,136.0,False
+2025/26,p,Section,G (45-47),Wholesale and retail trade; repair of motor vehicles and motorcycles,6289,1769,4520,202.0,False
+2025/26,p,Division,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,889,263,626,294.0,False
+2025/26,p,Division,46,"Wholesale trade, except of motor vehicles and motorcycles",889,268,621,137.0,False
+2025/26,p,Division,47,"Retail trade, except of motor vehicles and motorcycles",4511,1238,3273,209.0,False
+2025/26,p,Section,H (49-53),Transportation and storage,7478,1856,5622,617.0,False
+2025/26,p,Division,49,Land transport and transport via pipelines,956,301,655,223.0,False
+2025/26,p,Division,50,Water transport,117,31,86,256.0,False
+2025/26,p,Division,51,Air transport,643,93,550,1015.0,False
+2025/26,p,Division,52,Warehousing and support activities for transportation,4665,1184,3481,1103.0,False
+2025/26,p,Division,53,Postal and courier activities,1097,247,850,436.0,False
+2025/26,p,Section,I (55-56),Accommodation and food service activities,3819,1199,2620,237.0,False
+2025/26,p,Division,55,Accommodation,1349,413,936,449.0,False
+2025/26,p,Division,56,Food and beverage service activities,2470,786,1684,188.0,False
+2025/26,p,Section,J-N (58-82),"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",2484,881,1603,39.0,True
+2025/26,p,Section,J (58-63),Information and communication,425,119,306,31.0,False
+2025/26,p,Division,58,Publishing activities,7,4,3,5.0,False
+2025/26,p,Division,59,"Motion picture, video and television programme production, sound recording and music publishing activities",30,11,19,31.0,False
+2025/26,p,Division,60,Programming and broadcasting activities,14,6,8,29.0,False
+2025/26,p,Division,61,Telecommunications,312,71,241,208.0,False
+2025/26,p,Division,62,"Computer programming, consultancy and related activities",14,10,4,2.0,False
+2025/26,p,Division,63,Information service activities,48,17,31,151.0,False
+2025/26,p,Section,K (64-66),Financial and insurance activities,124,58,66,10.0,False
+2025/26,p,Division,64,"Financial service activities, except insurance and pension funding",106,46,60,20.0,False
+2025/26,p,Division,65,"Insurance, reinsurance and pension funding, except compulsory social security",16,11,5,7.0,False
+2025/26,p,Division,66,Activities auxiliary to financial services and insurance activities,2,1,1,0.0,False
+2025/26,p,Section,L (68),Real estate activities,78,33,45,24.0,False
+2025/26,p,Division,68,Real estate activities,78,33,45,24.0,False
+2025/26,p,Section,M (69-75),"Professional, scientific and technical activities",427,164,263,19.0,False
+2025/26,p,Division,69,Legal and accounting activities,38,24,14,8.0,False
+2025/26,p,Division,70,Activities of head offices; management consultancy activities,35,22,13,7.0,False
+2025/26,p,Division,71,Architectural and engineering activities; technical testing and analysis,13,5,8,2.0,False
+2025/26,p,Division,72,Scientific research and development,34,8,26,17.0,False
+2025/26,p,Division,73,Advertising and market research,16,5,11,7.0,False
+2025/26,p,Division,74,"Other professional, scientific and technical activities",82,34,48,43.0,False
+2025/26,p,Division,75,Veterinary activities,209,66,143,206.0,False
+2025/26,p,Section,N (77-82),Administrative and support service activities,1430,507,923,127.0,False
+2025/26,p,Division,77,Rental and leasing activities,56,24,32,54.0,False
+2025/26,p,Division,78,Employment activities,25,10,15,13.0,False
+2025/26,p,Division,79,"Travel agency, tour operator and other reservation service and related activities",7,5,2,7.0,False
+2025/26,p,Division,80,Security and investigation activities,231,84,147,141.0,False
+2025/26,p,Division,81,Services to buildings and landscape activities,888,274,614,203.0,False
+2025/26,p,Division,82,"Office administrative, office support and other business support activities",223,110,113,164.0,False
+2025/26,p,Section,O (84),Public administration and defence; compulsory social security,3808,988,2820,135.0,False
+2025/26,p,Division,84,Public administration and defence; compulsory social security,3808,988,2820,135.0,False
+2025/26,p,Section,P (85),Education,4741,1949,2792,143.0,False
+2025/26,p,Division,85,Education,4741,1949,2792,143.0,False
+2025/26,p,Section,Q (86-88),Human health and social work activities,11699,2457,9242,274.0,False
+2025/26,p,Division,86,Human health activities,7493,1096,6397,324.0,False
+2025/26,p,Division,87,Residential care activities,3511,1147,2364,346.0,False
+2025/26,p,Division,88,Social work activities without accommodation,695,214,481,73.0,False
+2025/26,p,Section,R-U (90-99),"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2488,1109,1379,174.0,True
+2025/26,p,Section,R (90-93),"Arts, entertainment and recreation",1321,664,657,181.0,False
+2025/26,p,Division,90,"Creative, arts and entertainment activities",255,119,136,278.0,False
+2025/26,p,Division,91,"Libraries, archives, museums and other cultural activities",145,51,94,105.0,False
+2025/26,p,Division,92,Gambling and betting activities,41,18,23,56.0,False
+2025/26,p,Division,93,Sports activities and amusement and recreation activities,880,476,404,205.0,False
+2025/26,p,Section,S (94-96),Other service activities,842,318,524,140.0,False
+2025/26,p,Division,94,Activities of membership organisations,116,64,52,32.0,False
+2025/26,p,Division,95,Repair of computers and personal and household goods,101,17,84,212.0,False
+2025/26,p,Division,96,Other personal service activities,625,237,388,327.0,False
+2025/26,p,Section,T (97-98),Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,159,72,87,559.0,False
+2025/26,p,Division,97,Activities of households as employers of domestic personnel,125,60,65,613.0,False
+2025/26,p,Division,98,Undifferentiated goods- and services-producing activities of private households for own use,34,12,22,,False
+2025/26,p,Section,U (99),Activities of extraterritorial organisations and bodies,166,55,111,227.0,False
+2025/26,p,Division,99,Activities of extraterritorial organisations and bodies,166,55,111,227.0,False

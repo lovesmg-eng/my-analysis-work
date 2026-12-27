@@ -1,0 +1,45 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+Ill health, not injury, now drives lost working time in Great Britain.
+
+The problem
+Safety reporting often leads with injury counts. I wanted to answer a different analyst question from the underlying data: where is working time actually being lost, which conditions drive it, and has the pattern really changed since before the pandemic?
+
+Data source
+Health and Safety Executive (HSE) Labour Force Survey dataset files, downloaded direct from hse.gov.uk on 25 December 2026 and published 19 November 2026: LFSWDL (working days lost summary), LFSILLTYP (ill health by type), LFSILLIND (ill health by industry) and LFSINJSUM (workplace injury summary). Period analysed: 2014/15 to 2025/26, annual estimates. There is no 2020/21 days lost estimate.
+Files: https://www.hse.gov.uk/statistics/assets/docs/lfswdl.xlsx and https://www.hse.gov.uk/statistics/assets/docs/lfsilltyp.xlsx and https://www.hse.gov.uk/statistics/assets/docs/lfsillind.xlsx and https://www.hse.gov.uk/statistics/assets/docs/lfsinjsum.xlsx
+Every figure below was calculated by me from those files in Python and SQL. I have not copied HSE published analysis or headlines as findings.
+
+Cleaning and analysis steps, explained
+1. I read only the data tables in each workbook, detecting the header row in each sheet rather than assuming a fixed position, and read the Cover, Notes and Guidance sheets for definitions.
+2. I standardised column names, stripped note markers from year labels, and converted HSE shorthand such as [U1] (sample too small for a reliable estimate) to missing values, never to zero. That is why skin and hearing problems have no 2025/26 estimate in my table.
+3. I used annual estimates only and kept the published 3 year averages out of the trend, so no year is double counted. I then built my own 3 year averages for comparison.
+4. I reconciled before charting: ill health days plus injury days equals total days lost exactly, with zero residual, in 2018/19, 2023/24, 2024/25 and 2025/26.
+5. I avoided a denominator trap. Illness type covers illness caused or made worse by current or past work (1.81 million cases in 2025/26). Industry covers only illness caused or made worse by the current or most recent job (1.42 million cases). I report the two bases separately and never divide one by the other.
+
+KPIs defined
+Working days lost: full day equivalent days lost in the last 12 months. 39.64 million in 2025/26.
+Days lost per worker: days lost divided by full time equivalent workers. 1.42 in 2025/26. This compares burden across years and industries of different sizes.
+Days lost per case: days lost divided by cases. This is a duration indicator. Ill health averaged 19.4 days per case in 2025/26, against 6.7 for workplace injury.
+Case share and days share: a condition share of all ill health cases compared with its share of ill health days lost. Where days share exceeds case share, cases last longer than average.
+Prevalence rate: cases per 100,000 workers. Counts show burden, rates show risk relative to workforce size.
+
+Findings
+1. Ill health dominates lost time. Of 39.64 million days lost in 2025/26, 35.04 million (88.4%) were ill health and 4.60 million were workplace injury. In 2014/15 ill health was 85.1% of days lost, so the balance has shifted further towards ill health.
+2. Lost time has not returned to pre pandemic levels. Total days lost rose 40.2% from 28.26 million in 2018/19 to 39.64 million in 2025/26, and days per worker rose from 1.06 to 1.42. Using my own 3 year averages to smooth survey noise, days lost averaged 37.94 million a year in 2023/24 to 2025/26 against 30.14 million in 2016/17 to 2018/19, up 25.9%.
+3. Two conditions drive most of it. Stress, depression or anxiety accounted for 891,000 cases (49.3% of ill health cases) and 18.21 million days (52.0% of ill health days), at 20.4 days per case. Musculoskeletal disorders accounted for 477,000 cases (26.4%) and 7.49 million days (21.4%), at 15.7 days per case. Together they are 73.3% of all ill health days lost.
+4. The growth is concentrated in stress, depression or anxiety. Cases rose 47.0% from 606,000 in 2018/19 to 891,000 in 2025/26, while all ill health cases rose 33.0% and musculoskeletal cases fell 4.8%. This is not a general rise across every condition.
+5. Risk is highest where people care for and teach others. On the current or most recent job base, human health and social work had the highest prevalence rate at 5,660 cases per 100,000 workers, against 4,030 across all industries, followed by education at 4,730 and transport and storage at 4,660. Health and social work also lost 6.02 million days, 1.58 days per worker.
+
+Limitations
+These are self reported Labour Force Survey estimates, based on what workers believe was caused or made worse by work, so they carry sampling uncertainty and perception bias. HSE publishes 95% confidence intervals and I kept them in the cleaned data. Where a person has more than one condition, only the most serious is counted, so comorbidity is hidden. There is no 2020/21 days lost estimate, 2019/20 collection was disrupted in early 2020, and 2021/22 was still affected by the pandemic, so I anchor comparisons on 2018/19 and on 3 year averages rather than single pandemic years. Small groups are suppressed as [U1], including several industries, so the industry ranking covers only industries with reliable estimates. Days lost per case is a mean and will be pulled up by long absences, so it should not be read as the typical case.
+
+Recommendation
+Treat mental health as an operational KPI, not a wellbeing side project. Track stress, depression and anxiety cases, days lost per case and repeat absence by team, alongside workload, staffing gaps and manager span, and review them monthly with the same discipline as injury rates. Pair that with early intervention and phased return to work, because at 20.4 days per case, shortening duration saves more time than small reductions in case numbers. Keep musculoskeletal prevention in place, since it still drives over a fifth of ill health days, and give health, social care and education settings specific plans that reflect their higher rates.
+
+What is your organisation tracking more closely: injury counts, or days lost to ill health?
+
+Source: Health and Safety Executive, Labour Force Survey dataset files LFSWDL, LFSILLTYP, LFSILLIND and LFSINJSUM, published 19 November 2026, hse.gov.uk. Analysis and dashboard by Emmanuel Chukwukereuba.
+
+#HealthAndSafety #DataAnalytics #HSE #WorkplaceWellbeing #DataVisualisation

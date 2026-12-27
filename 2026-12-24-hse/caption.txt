@@ -1,0 +1,45 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+Where does reported workplace harm actually concentrate, and does fatal risk look anything like non fatal volume?
+
+The problem
+Safety conversations often start from a single headline count. I wanted to answer a more useful analyst question from the underlying data: which accident kinds and industries drive fatal injuries, which drive reported non fatal injuries, and where would prevention effort have the most leverage?
+
+Data source
+Health and Safety Executive (HSE), RIDDOR statistics dataset files downloaded direct from hse.gov.uk on 24 December 2026 and published 19 November 2026: RIDKIND (injuries by accident kind), RIDIND (injuries by detailed industry) and RIDHIST (long run series, used as a cross check). Period analysed: 2014/15 to 2025/26. Years run 1 April to 31 March, 2025/26 is provisional and 2024/25 is revised. Index: https://www.hse.gov.uk/statistics/tables/index.htm
+Files: https://www.hse.gov.uk/statistics/assets/docs/ridkind.xlsx and https://www.hse.gov.uk/statistics/assets/docs/ridind.xlsx and https://www.hse.gov.uk/statistics/assets/docs/ridhist.xlsx
+Every figure below was calculated by me from those files in Python and SQL. I have not copied HSE published analysis or headlines as findings.
+
+Cleaning and analysis steps, explained
+1. I read only the data tables in each workbook, skipping title and guidance rows, and read the Notes sheets for definitions and limitations.
+2. I standardised column names, split year labels such as 2025/26p into year plus provisional flag, and converted HSE shorthand such as [x] and [u] to missing values, never to zero.
+3. I found and removed a double counting trap: the industry table contains J to N and R to U aggregate rows that duplicate their constituent sections. Summing every section row gives 144 fatal injuries for 2025/26. After excluding those two aggregates the sections sum exactly to the published total of 126. The same check passes for every year and for non fatal injuries.
+4. I reconciled before charting: accident kinds sum to the all kinds total every year, specified plus over 7 day injuries sum to total non fatal injuries, and RIDHIST totals match RIDKIND for all overlapping years.
+5. Because fatal counts are small and volatile, I pooled fatal accident kinds over 2021/22 to 2025/26 (651 deaths) and non fatal kinds over 2023/24 to 2025/26 (180,639 reports), then calculated shares, concentration, indexed trends and rates in SQL.
+
+KPIs defined
+Fatal injuries: reportable deaths of workers, employees and self employed combined. 126 in 2025/26 provisional.
+Reported non fatal injuries: employer reported injuries to employees only, split into specified injuries (a defined list) and over 7 day absence injuries. 58,298 in 2025/26 provisional.
+Concentration share: the percentage of pooled injuries accounted for by the top accident kinds. This shows where prevention leverage sits.
+Specified share: specified injuries as a percentage of all reported non fatal injuries. This is a mix indicator, not a severity score.
+Injury rate: injuries per 100,000 workers or employees, using HSE rates in the dataset. Counts show burden, rates show risk relative to workforce size.
+
+Findings
+1. Non fatal reports fell much faster than fatal injuries. Reported non fatal injuries fell 23.2% from 75,919 in 2014/15 to 58,298 in 2025/26, while fatal injuries fell 11.3% from 142 to 126. On a 3 year average, fatal injuries were 130.7 a year in 2023/24 to 2025/26 against 134.3 in 2017/18 to 2019/20, so recent progress on deaths is modest. The mix also shifted: specified injuries fell only 6.2% while over 7 day injuries fell 28.5%, lifting the specified share from 23.8% to 29.0%.
+2. Fatal risk is highly concentrated. Pooled over 2021/22 to 2025/26, falls from a height caused 184 deaths (28.3%), struck by a moving vehicle 110 (16.9%) and struck by a moving object 108 (16.6%). Those 3 kinds alone account for 61.8% of all fatal injuries, and the top 5 account for 81.3%.
+3. Non fatal volume has a different profile. Pooled over 2023/24 to 2025/26, slips, trips and falls on the same level were 30.0% of reports, handling, lifting or carrying 17.3%, other kind of accident 11.8%, struck by a moving object 10.4% and acts of violence 10.0%. The top 5 make 79.5%. Severity mix differs sharply by kind: 55.9% of falls from a height reports were specified injuries, against 8.5% for handling and lifting.
+4. Count is not risk. Construction had the most fatal injuries pooled over 5 years, 186 or 28.6% of the total, followed by agriculture, forestry and fishing with 113 (17.4%). But the mean annual fatal rate in agriculture, forestry and fishing was 8.08 per 100,000 workers, about four and a half times construction at 1.78. Ranking industries by count alone would misdirect attention.
+5. Violence is moving the wrong way, especially in care settings. Acts of violence reports rose 29.1% from 4,857 in 2014/15 to 6,271 in 2025/26, even as total non fatal reports fell. Human health and social work activities accounted for 11,699 non fatal reports in 2025/26, 20.1% of the national total, and 3,642 of those were acts of violence. That is 31.1% of the sector total and 58.1% of all violence reports in Great Britain. Pooled over 3 years, violence is the single largest accident kind in health and social work at 28.7% of its reports, ahead of slips and trips at 26.8%.
+
+Limitations
+RIDDOR non fatal injuries are substantially under reported. HSE estimates around half are reported, and reporting levels vary between sectors, so sector comparisons partly reflect reporting behaviour as well as risk. The Labour Force Survey remains HSE preferred source for the overall scale of non fatal injury; RIDDOR is strongest for detailed breakdowns like these. Fatal counts are small, so single year changes should not be over interpreted, which is why I pooled 5 years. Figures for 2025/26 are provisional and will be finalised in 2027. Covid affected 2020/21 and, to a lesser extent, 2021/22. The data exclude some railway, offshore and, from 2024/25, nuclear regulated workplace injuries. Rates use Annual Population Survey employment estimates, which HSE notes carry increased uncertainty in recent years. The other kind of accident category is 11.8% of non fatal reports and is too opaque to act on without further breakdown.
+
+Recommendation
+Run two prevention programmes, not one. For fatal risk, prioritise work at height, vehicle movements and falling or flying objects, with sector plans that reflect rates as well as counts, starting with agriculture and construction. For non fatal volume, prioritise slips and trips, manual handling and, urgently in health and social care, violence prevention, de escalation, staffing and lone working controls, tracked as its own KPI rather than buried in a total. Track specified share alongside total reports, because a falling total can hide a more serious mix.
+
+What would you prioritise first in your organisation: falls from height, slips and trips, or violence against staff?
+
+Source: Health and Safety Executive, RIDDOR dataset files RIDKIND, RIDIND and RIDHIST, published 19 November 2026, hse.gov.uk. Analysis and dashboard by Emmanuel Chukwukereuba.
+
+#HealthAndSafety #DataAnalytics #HSE #WorkplaceSafety #DataVisualisation

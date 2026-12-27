@@ -1,0 +1,97 @@
+{
+  "rows_raw": 356176,
+  "duplicates_removed": 0,
+  "missing_values": 175293,
+  "total_attendances": 25822265.0,
+  "duration_sum": 25822265.0,
+  "over4": 7504630.0,
+  "over4_rate": 29.062632576964102,
+  "imd_most": 3468649.0,
+  "imd_least": 1769132.0,
+  "imd_ratio": 1.9606501945586876,
+  "peak_hour": "11",
+  "peak_hour_value": 1922808.0,
+  "peak_window_08_17_share": 65.49084675569708,
+  "unknown_acuity_share": 12.705392032805799,
+  "low_acuity_share": 49.50297349980724,
+  "major_providers": 115,
+  "provider_over4_q1": 28.31645842417148,
+  "provider_over4_median": 33.2111527531815,
+  "provider_over4_q3": 38.11664188428968,
+  "corr_admission_over4": 0.41525079366088,
+  "corr_volume_over4": -0.10820578310617886,
+  "top5": [
+    {
+      "ORG_DESCRIPTION": "BLACKPOOL TEACHING HOSPITALS NHS FOUNDATION TRUST",
+      "Total Attendances": 80515.0,
+      "over4_rate": 60.92653542818108,
+      "over12_rate": 26.361547537725887,
+      "admission_rate": 29.19331801527666
+    },
+    {
+      "ORG_DESCRIPTION": "WIRRAL UNIVERSITY TEACHING HOSPITAL NHS FOUNDATION TRUST",
+      "Total Attendances": 90920.0,
+      "over4_rate": 55.02639683238011,
+      "over12_rate": 21.199956005279365,
+      "admission_rate": 22.646282446106465
+    },
+    {
+      "ORG_DESCRIPTION": "THE SHREWSBURY AND TELFORD HOSPITAL NHS TRUST",
+      "Total Attendances": 153255.0,
+      "over4_rate": 53.326155753482766,
+      "over12_rate": 19.552380020227726,
+      "admission_rate": 21.38592541842028
+    },
+    {
+      "ORG_DESCRIPTION": "HOMERTON HEALTHCARE NHS FOUNDATION TRUST",
+      "Total Attendances": 131240.0,
+      "over4_rate": 49.77141115513563,
+      "over12_rate": 5.0632429137458095,
+      "admission_rate": 10.027430661383724
+    },
+    {
+      "ORG_DESCRIPTION": "HULL UNIVERSITY TEACHING HOSPITALS NHS TRUST",
+      "Total Attendances": 127785.0,
+      "over4_rate": 49.015925186837265,
+      "over12_rate": 13.115780412411473,
+      "admission_rate": 26.098524865985834
+    }
+  ],
+  "bottom5": [
+    {
+      "ORG_DESCRIPTION": "SHEFFIELD CHILDREN'S NHS FOUNDATION TRUST",
+      "Total Attendances": 62250.0,
+      "over4_rate": 8.771084337349398,
+      "over12_rate": 0.0,
+      "admission_rate": 19.57429718875502
+    },
+    {
+      "ORG_DESCRIPTION": "MAIDSTONE AND TUNBRIDGE WELLS NHS TRUST",
+      "Total Attendances": 243095.0,
+      "over4_rate": 17.234003167485962,
+      "over12_rate": 5.69736111396779,
+      "admission_rate": 25.43244410621362
+    },
+    {
+      "ORG_DESCRIPTION": "ALDER HEY CHILDREN'S NHS FOUNDATION TRUST",
+      "Total Attendances": 69105.0,
+      "over4_rate": 17.40105636350481,
+      "over12_rate": 0.17364879531148253,
+      "admission_rate": 7.9154909196150784
+    },
+    {
+      "ORG_DESCRIPTION": "BRADFORD TEACHING HOSPITALS NHS FOUNDATION TRUST",
+      "Total Attendances": 147315.0,
+      "over4_rate": 19.09174218511353,
+      "over12_rate": 6.139904286732512,
+      "admission_rate": 8.960390998879951
+    },
+    {
+      "ORG_DESCRIPTION": "BIRMINGHAM WOMEN'S AND CHILDREN'S NHS FOUNDATION TRUST",
+      "Total Attendances": 61345.0,
+      "over4_rate": 19.765262042546254,
+      "over12_rate": 0.47273616431657023,
+      "admission_rate": 5.102290325209879
+    }
+  ]
+}

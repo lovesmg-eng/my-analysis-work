@@ -1,0 +1,19 @@
+Patching now runs on a 3 day clock.
+
+The problem I looked at: are known exploited flaws arriving faster, and how much time do teams now get to fix them?
+
+Source: I downloaded the raw CISA Known Exploited Vulnerabilities catalogue direct from cisa.gov on 25 December 2026. Catalogue version 2026.12.23, released 23 December 2026, covering additions from 3 November 2021 to 23 December 2026. This is my own analysis of that raw data. I did not copy published headline figures.
+
+Cleaning and steps: the file held 1,867 rows and reconciled exactly to the published catalogue count. I found 0 duplicate CVE records and excluded 0 rows. In Python I trimmed labels, parsed the date added and due date fields, then derived the remediation window and a CVE age proxy. I cross checked the yearly totals in SQL.
+
+KPIs I defined: additions means CVEs counted by date added. Remediation window means due date minus date added, in days. Vendor share means that vendor's additions divided by all 383 additions in 2026. Age proxy means year added minus the year inside the CVE identifier.
+
+Findings: 383 flaws were added in 2026 up to 23 December, against 244 in the same period of 2025. That is 57% higher on a like for like basis. The median remediation window fell from 21 days in 2025 to 3 days in 2026, and 60.6% of 2026 additions were due within 3 days. Risk is also spreading. Some 137 vendors appeared in 2026 additions, up from 99 in 2025. Microsoft still led with 46 additions, which is 12.0% of the 2026 total, but the top five vendors together held only 27.9%, down from 40.9% across the full catalogue. Old flaws have not gone away either. In 2026, 7.6% of additions carried a CVE year at least five years old. The most common weakness types were OS command injection, improper authentication and code injection.
+
+Limitations: this catalogue lists flaws CISA knows are exploited. It is not every vulnerability, and absence from the list is not proof of safety. The due date is a United States federal remediation deadline. It does not prove how fast any organisation actually patched, and the shorter window may reflect policy change as much as attacker speed. Known ransomware use is 19.6% across the full catalogue but only 1.4% in the last 90 days. Unknown does not mean no, so that fall most likely reflects reporting lag rather than ransomware disappearing. The CVE year is only a rough age proxy, not a disclosure date.
+
+Recommendation: build the 72 hour path before you need it. Know your assets, name an owner for each product, agree an emergency change route, and test a mitigation option for anything you cannot patch within three days.
+
+What would break first in your organisation if a critical exploited flaw landed today with a three day deadline?
+
+#CyberSecurity #VulnerabilityManagement #DataAnalysis #PatchManagement #InfoSec

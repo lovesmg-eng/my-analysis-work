@@ -1,0 +1,232 @@
+{
+  "catalogue_version": "2026.12.23",
+  "catalogue_released": "2026-12-23T17:48:01.4745Z",
+  "published_count": 1867,
+  "downloaded": "2026-12-26",
+  "raw_rows": 1867,
+  "clean_rows": 1867,
+  "duplicate_cve_ids": 0,
+  "excluded_rows": 0,
+  "period_added": [
+    "2021-11-03",
+    "2026-12-23"
+  ],
+  "additions_2026": 383,
+  "forensic_yes_2026": 162,
+  "forensic_share_2026_pct": 42.3,
+  "first_forensic_yes": "2026-06-25",
+  "jul_dec_additions": 237,
+  "jul_dec_forensic_yes": 161,
+  "jul_dec_forensic_share_pct": 67.9,
+  "dec_additions": 57,
+  "dec_forensic_share_pct": 66.7,
+  "forensic_window_days_all": [
+    3
+  ],
+  "non_forensic_2026_median_window": 14.0,
+  "forensic_vendors_2026": 81,
+  "top_forensic_vendors": [
+    {
+      "vendor": "Microsoft",
+      "forensic_yes": 12,
+      "share_of_162_pct": 7.4
+    },
+    {
+      "vendor": "Cisco",
+      "forensic_yes": 9,
+      "share_of_162_pct": 5.6
+    },
+    {
+      "vendor": "Mitel",
+      "forensic_yes": 9,
+      "share_of_162_pct": 5.6
+    },
+    {
+      "vendor": "Linux",
+      "forensic_yes": 7,
+      "share_of_162_pct": 4.3
+    },
+    {
+      "vendor": "Fortinet",
+      "forensic_yes": 7,
+      "share_of_162_pct": 4.3
+    },
+    {
+      "vendor": "Apache",
+      "forensic_yes": 4,
+      "share_of_162_pct": 2.5
+    }
+  ],
+  "family_shares": [
+    {
+      "period": "2021-22",
+      "family": "Memory safety",
+      "cves": 243,
+      "denominator": 866,
+      "share_pct": 28.1
+    },
+    {
+      "period": "2021-22",
+      "family": "Injection and code",
+      "cves": 118,
+      "denominator": 866,
+      "share_pct": 13.6
+    },
+    {
+      "period": "2021-22",
+      "family": "Identity and access",
+      "cves": 55,
+      "denominator": 866,
+      "share_pct": 6.4
+    },
+    {
+      "period": "2021-22",
+      "family": "Deserialisation",
+      "cves": 24,
+      "denominator": 866,
+      "share_pct": 2.8
+    },
+    {
+      "period": "2021-22",
+      "family": "Path traversal",
+      "cves": 42,
+      "denominator": 866,
+      "share_pct": 4.8
+    },
+    {
+      "period": "2021-22",
+      "family": "SSRF",
+      "cves": 8,
+      "denominator": 866,
+      "share_pct": 0.9
+    },
+    {
+      "period": "2021-22",
+      "family": "Unrestricted upload",
+      "cves": 10,
+      "denominator": 866,
+      "share_pct": 1.2
+    },
+    {
+      "period": "2021-22",
+      "family": "No CWE recorded",
+      "cves": 111,
+      "denominator": 866,
+      "share_pct": 12.8
+    },
+    {
+      "period": "2023-25",
+      "family": "Memory safety",
+      "cves": 125,
+      "denominator": 618,
+      "share_pct": 20.2
+    },
+    {
+      "period": "2023-25",
+      "family": "Injection and code",
+      "cves": 120,
+      "denominator": 618,
+      "share_pct": 19.4
+    },
+    {
+      "period": "2023-25",
+      "family": "Identity and access",
+      "cves": 86,
+      "denominator": 618,
+      "share_pct": 13.9
+    },
+    {
+      "period": "2023-25",
+      "family": "Deserialisation",
+      "cves": 34,
+      "denominator": 618,
+      "share_pct": 5.5
+    },
+    {
+      "period": "2023-25",
+      "family": "Path traversal",
+      "cves": 31,
+      "denominator": 618,
+      "share_pct": 5.0
+    },
+    {
+      "period": "2023-25",
+      "family": "SSRF",
+      "cves": 5,
+      "denominator": 618,
+      "share_pct": 0.8
+    },
+    {
+      "period": "2023-25",
+      "family": "Unrestricted upload",
+      "cves": 6,
+      "denominator": 618,
+      "share_pct": 1.0
+    },
+    {
+      "period": "2023-25",
+      "family": "No CWE recorded",
+      "cves": 55,
+      "denominator": 618,
+      "share_pct": 8.9
+    },
+    {
+      "period": "2026",
+      "family": "Memory safety",
+      "cves": 50,
+      "denominator": 383,
+      "share_pct": 13.1
+    },
+    {
+      "period": "2026",
+      "family": "Injection and code",
+      "cves": 77,
+      "denominator": 383,
+      "share_pct": 20.1
+    },
+    {
+      "period": "2026",
+      "family": "Identity and access",
+      "cves": 71,
+      "denominator": 383,
+      "share_pct": 18.5
+    },
+    {
+      "period": "2026",
+      "family": "Deserialisation",
+      "cves": 17,
+      "denominator": 383,
+      "share_pct": 4.4
+    },
+    {
+      "period": "2026",
+      "family": "Path traversal",
+      "cves": 20,
+      "denominator": 383,
+      "share_pct": 5.2
+    },
+    {
+      "period": "2026",
+      "family": "SSRF",
+      "cves": 15,
+      "denominator": 383,
+      "share_pct": 3.9
+    },
+    {
+      "period": "2026",
+      "family": "Unrestricted upload",
+      "cves": 10,
+      "denominator": 383,
+      "share_pct": 2.6
+    },
+    {
+      "period": "2026",
+      "family": "No CWE recorded",
+      "cves": 9,
+      "denominator": 383,
+      "share_pct": 2.3
+    }
+  ],
+  "ransomware_known_forensic_pct": 5.6,
+  "ransomware_known_nonforensic_2026_pct": 9.5
+}

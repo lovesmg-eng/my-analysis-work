@@ -1,0 +1,17 @@
+Is ambulance delay a demand problem, a response problem, or a handover problem? 
+
+Problem: November is when winter pressure usually shows. I wanted to test how much was extra demand, how far response times were from standard, and how much crew time was lost at handover.
+
+Data source: NHS England, Ambulance Quality Indicators (AmbSYS), November 2026, published 10 December 2026. I downloaded the raw CSV, AmbSYS November 2018 to November 2026, plus the indicator list, from NHS England direct. Source: https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/
+
+My cleaning steps: the raw file has 2,128 rows and 153 columns, with 0 duplicates. I converted the NHS '.' missing codes to null and all times from seconds to minutes. I recomputed every mean myself as total time divided by incidents, rather than copying the published mean, and reconciled the 11 ambulance services to the England total exactly: 957,582 calls and 894,930 incidents. For the 12-month view I used incident-weighted means, total time over total incidents, so busy months count more.
+
+KPIs I calculated: calls and incidents per day and year on year, mean and 90th centile response by category against the NHS standard, category mix, handovers over 15, 30 and 60 minutes, crew hours lost beyond 30 minutes, and the spread between services.
+
+Findings: demand surged. 957,582 calls were answered in November, up 10.0% on November 2025, which is 31,919 a day. Incidents rose 11.5% to 894,930. Category 2, the emergency group including heart attack and stroke and 65.0% of categorised incidents, averaged 36.8 minutes against an 18 minute standard, so 2.05 times the standard, with a 90th centile of 76.6 minutes. That was the worst month of 2026 and the fifth worst of the 35 months since January 2024. Category 1 averaged 8.2 minutes against 7, though its 90th centile, 14.8 minutes, stayed inside the 15 minute standard. Category 3 and 4 90th centiles were 336.8 and 469.3 minutes, 2.81 and 2.61 times their standards. Handover is the hidden capacity loss: 31.7% of handovers took over 30 minutes and 10.5% over 60, adding up to 97,174 crew hours beyond the 30 minute point, up 36.9% year on year. No service met the Category 2 standard. North East was fastest at 22.0 minutes and East Midlands slowest at 50.3, a 2.29 times spread. West Midlands is the clearest system story: its Category 2 mean, 29.4 minutes, beats England, but its mean handover, 64.5 minutes, is the worst in England, and it holds 31.9% of England's time beyond 30 minutes on 11.1% of calls. One honest counterpoint: the 12-month Category 2 mean still improved, 30.8 minutes against 31.8 in the prior 12 months, so November was a sharp deterioration inside a slowly improving year.
+
+Limitations: these are monthly aggregates, not patient-level records, so I cannot adjust for acuity, rurality, hospital case mix or staffing. 17,586 handovers had unknown time and are excluded from handover percentages. A new AmbSYS specification took effect in January 2026, so long comparisons need care. The link between handover delay and response time is descriptive, not proof of causation on its own.
+
+Recommendation: manage response and handover as one system. Track Category 2 response and crew hours beyond 30 minutes together, weekly, by service and receiving hospital, and target handover recovery in the Midlands and East first, where long waits and lost crew hours combine.
+
+#NHSInformatics #DataAnalytics #HealthcareData #SeniorDataAnalyst #AmbulanceServices

@@ -1,0 +1,17 @@
+One in five patients waiting for an NHS diagnostic test in England has already waited 6 weeks or more. Is that a capacity problem, or a concentration problem?
+
+Problem: diagnostics sit in front of treatment. A long wait for a scan or test delays everything after it, so the question is where the long waits actually sit, and whether extra activity is closing the gap.
+
+Data source: NHS England Monthly Diagnostics (DM01) dataset, England, October 2026, published 10 December 2026. Provider level file and time series file, covering 15 key diagnostic tests. Source: https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2026-27/
+
+Data checks: 2,750 provider and test records across 433 providers, with the per provider total rows removed to avoid double counting. Provider records reconcile exactly to the England totals for the waiting list, 6+ week waits and 13+ week waits. Activity was adjusted for weekdays, because October 2026 had 22 weekdays against 23 in October 2025.
+
+KPIs: waiting list size, share waiting 6+ weeks against the standard of under 1%, share waiting 13+ weeks, median and 90th percentile wait so far, activity per weekday, and the spread by test, region and provider.
+
+Findings: 1,870,606 patients were waiting at the end of October, up 4.6% (82,145) on October 2025. Of those, 381,746 (20.4%) had waited 6 weeks or more, around 20 times the standard, and 135,182 (7.2%) had waited 13 weeks or more. The median wait so far is 2.8 weeks, but the 90th percentile is 10.5 weeks, so the problem is a long tail, not the typical patient. Every one of the 15 tests sits well above the standard. Urodynamics is highest at 44.3% waiting 6+ weeks and audiology is 36.8%, while CT is lowest at 8.7%. Volume tells a different story from rates: ultrasound, MRI and audiology together hold 59.1% of all 6+ week waits. Regionally, the East of England is highest at 28.1% and the Midlands second at 25.2%, against 12.9% in the North West. There is progress underneath: total activity reached 2,745,465 tests, up 8.9% per weekday year on year, and the 6+ week share fell 0.9 percentage points. The list still grew, because demand grew faster.
+
+Limitations: this is a month end snapshot of waits so far, not completed waits, so it cannot show how long patients eventually waited. A patient needing two tests can appear on two lists. Provider comparisons are not adjusted for case mix, test mix or local demand, and small providers can look extreme, which is why provider rates were only compared above 5,000 waiting.
+
+Recommendation: target capacity where the long wait volume concentrates, ultrasound, MRI and audiology first, and track the 6+ week share weekly by test and region. Chasing the England average alone will miss the Midlands and East of England, where one in four patients is already past 6 weeks.
+
+#NHSInformatics #DataAnalytics #HealthcareData #Diagnostics #SeniorDataAnalyst

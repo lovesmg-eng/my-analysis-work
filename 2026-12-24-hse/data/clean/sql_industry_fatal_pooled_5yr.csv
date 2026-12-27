@@ -1,0 +1,23 @@
+industry,fatal_5yr,mean_annual_rate_per_100k,share_pct
+Construction,186,1.78,28.6
+"Agriculture, forestry and fishing",113,8.08,17.4
+Manufacturing,82,0.63,12.6
+Transportation and storage,73,0.94,11.2
+Administrative and support service activities,53,0.72,8.1
+Wholesale and retail trade; repair of motor vehicles and motorcycles,50,0.28,7.7
+"Water supply; sewerage, waste management and remediation activities",24,1.95,3.7
+"Arts, entertainment and recreation",17,0.35,2.6
+Accommodation and food service activities,11,0.13,1.7
+Public administration and defence; compulsory social security,9,0.07,1.4
+Mining and quarrying,7,1.28,1.1
+Human health and social work activities,5,0.02,0.8
+Real estate activities,4,0.18,0.6
+"Professional, scientific and technical activities",4,0.03,0.6
+Other service activities,4,0.09,0.6
+"Electricity, gas, steam and air conditioning supply",4,0.44,0.6
+Education,4,0.02,0.6
+Missing Industry,1,,0.2
+Information and communication,0,0.0,0.0
+Financial and insurance activities,0,0.0,0.0
+Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,0,0.0,0.0
+Activities of extraterritorial organisations and bodies,0,0.0,0.0

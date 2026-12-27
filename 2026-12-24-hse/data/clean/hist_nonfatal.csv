@@ -1,0 +1,679 @@
+employment_status,year,industry,nonfatal
+Employee,1974,All industries,336722
+Employee,1975,All industries,327757
+Employee,1976,All industries,323465
+Employee,1977,All industries,326785
+Employee,1978,All industries,328001
+Employee,1979,All industries,299209
+Employee,1980,All industries,253266
+Employee,1981,All industries,12316
+Employee,1982,All industries,12286
+Employee,1983,All industries,12453
+Employee,1984,All industries,12494
+Employee,1985,All industries,13175
+Employee,1986/87,All industries,179706
+Employee,1987/88,All industries,179909
+Employee,1988/89,All industries,183063
+Employee,1989/90,All industries,185640
+Employee,1990/91,All industries,180707
+Employee,1991/92,All industries,170103
+Employee,1992/93,All industries,158085
+Employee,1993/94,All industries,151633
+Employee,1994/95,All industries,156390
+Employee,1995/96,All industries,147150
+Employee,1996/97,All industries,155250
+Employee,1997/98,All industries,163976
+Employee,1998/99,All industries,160663
+Employee,1999/00,All industries,164033
+Employee,2000/01,All industries,161629
+Employee,2001/02,All industries,157666
+Employee,2002/03,All industries,156297
+Employee,2003/04,All industries,161706
+Employee,2004/05,All industries,152230
+Employee,2005/06,All industries,147959
+Employee,2006/07,All industries,143197
+Employee,2007/08,All industries,138253
+Employee,2008/09,All industries,133155
+Employee,2009/10,All industries,122695
+Employee,2010/11,All industries,116686
+Employee,2011/12,All industries,111299
+Employee,2012/13,All industries,79166
+Employee,2013/14,All industries,77546
+Employee,2014/15,All industries,75919
+Employee,2015/16,All industries,72029
+Employee,2016/17,All industries,69912
+Employee,2017/18,All industries,70452
+Employee,2018/19,All industries,69306
+Employee,2019/20,All industries,65543
+Employee,2020/21,All industries,51229
+Employee,2021/22,All industries,62481
+Employee,2022/23,All industries,61406
+Employee,2023/24,All industries,62410
+Employee,2024/25,All industries,59931
+Employee,2025/26,All industries,58298
+Employee,1974,Agriculture,5709
+Employee,1975,Agriculture,5196
+Employee,1976,Agriculture,5206
+Employee,1977,Agriculture,4786
+Employee,1978,Agriculture,4575
+Employee,1979,Agriculture,4066
+Employee,1980,Agriculture,4176
+Employee,1981,"Agriculture, forestry and fishing",165
+Employee,1982,"Agriculture, forestry and fishing",147
+Employee,1983,"Agriculture, forestry and fishing",200
+Employee,1984,"Agriculture, forestry and fishing",272
+Employee,1985,"Agriculture, forestry and fishing",233
+Employee,1986/87,"Agriculture, forestry and fishing",1472
+Employee,1987/88,"Agriculture, forestry and fishing",1847
+Employee,1988/89,"Agriculture, forestry and fishing",1924
+Employee,1989/90,"Agriculture, forestry and fishing",1899
+Employee,1990/91,"Agriculture, forestry and fishing",1761
+Employee,1991/92,"Agriculture, forestry and fishing",1827
+Employee,1992/93,"Agriculture, forestry and fishing",1844
+Employee,1993/94,"Agriculture, forestry and fishing",1760
+Employee,1994/95,"Agriculture, forestry and fishing",1721
+Employee,1995/96,"Agriculture, forestry and fishing",1687
+Employee,1996/97,"Agriculture, forestry and fishing",2135
+Employee,1997/98,"Agriculture, forestry and fishing",2005
+Employee,1998/99,"Agriculture, forestry and fishing",1863
+Employee,1999/00,"Agriculture, forestry and fishing",2067
+Employee,2000/01,"Agriculture, forestry and fishing",1967
+Employee,2001/02,"Agriculture, forestry and fishing",2066
+Employee,2002/03,"Agriculture, forestry and fishing",1680
+Employee,2003/04,"Agriculture, forestry and fishing",1175
+Employee,2004/05,"Agriculture, forestry and fishing",1147
+Employee,2005/06,"Agriculture, forestry and fishing",1058
+Employee,2006/07,"Agriculture, forestry and fishing",986
+Employee,2007/08,"Agriculture, forestry and fishing",1117
+Employee,2008/09,"Agriculture, forestry and fishing",1143
+Employee,2009/10,"Agriculture, forestry and fishing",1183
+Employee,2010/11,"Agriculture, forestry and fishing",948
+Employee,2011/12,"Agriculture, forestry and fishing",1110
+Employee,2012/13,"Agriculture, forestry and fishing",858
+Employee,2013/14,"Agriculture, forestry and fishing",830
+Employee,2014/15,"Agriculture, forestry and fishing",911
+Employee,2015/16,"Agriculture, forestry and fishing",892
+Employee,2016/17,"Agriculture, forestry and fishing",836
+Employee,2017/18,"Agriculture, forestry and fishing",796
+Employee,2018/19,"Agriculture, forestry and fishing",809
+Employee,2019/20,"Agriculture, forestry and fishing",818
+Employee,2020/21,"Agriculture, forestry and fishing",735
+Employee,2021/22,"Agriculture, forestry and fishing",696
+Employee,2022/23,"Agriculture, forestry and fishing",696
+Employee,2023/24,"Agriculture, forestry and fishing",700
+Employee,2024/25,"Agriculture, forestry and fishing",735
+Employee,2025/26,"Agriculture, forestry and fishing",704
+Employee,1974,Manufacturing,198857
+Employee,1975,Manufacturing,184155
+Employee,1976,Manufacturing,180937
+Employee,1977,Manufacturing,187132
+Employee,1978,Manufacturing,186541
+Employee,1979,Manufacturing,168352
+Employee,1980,Manufacturing,133176
+Employee,1981,Manufacturing,4184
+Employee,1982,Manufacturing,4133
+Employee,1983,Manufacturing,4308
+Employee,1984,Manufacturing,4758
+Employee,1985,Manufacturing,4866
+Employee,1986/87,Manufacturing,61424
+Employee,1987/88,Manufacturing,59967
+Employee,1988/89,Manufacturing,63521
+Employee,1989/90,Manufacturing,67371
+Employee,1990/91,Manufacturing,63197
+Employee,1991/92,Manufacturing,57784
+Employee,1992/93,Manufacturing,52650
+Employee,1993/94,Manufacturing,49407
+Employee,1994/95,Manufacturing,50898
+Employee,1995/96,Manufacturing,47243
+Employee,1996/97,Manufacturing,48240
+Employee,1997/98,Manufacturing,50418
+Employee,1998/99,Manufacturing,47305
+Employee,1999/00,Manufacturing,47343
+Employee,2000/01,Manufacturing,45513
+Employee,2001/02,Manufacturing,41695
+Employee,2002/03,Manufacturing,39381
+Employee,2003/04,Manufacturing,35781
+Employee,2004/05,Manufacturing,31837
+Employee,2005/06,Manufacturing,28933
+Employee,2006/07,Manufacturing,26346
+Employee,2007/08,Manufacturing,25184
+Employee,2008/09,Manufacturing,21702
+Employee,2009/10,Manufacturing,18590
+Employee,2010/11,Manufacturing,17520
+Employee,2011/12,Manufacturing,18147
+Employee,2012/13,Manufacturing,14158
+Employee,2013/14,Manufacturing,14009
+Employee,2014/15,Manufacturing,13479
+Employee,2015/16,Manufacturing,12753
+Employee,2016/17,Manufacturing,12610
+Employee,2017/18,Manufacturing,12513
+Employee,2018/19,Manufacturing,12432
+Employee,2019/20,Manufacturing,11523
+Employee,2020/21,Manufacturing,8873
+Employee,2021/22,Manufacturing,10766
+Employee,2022/23,Manufacturing,10457
+Employee,2023/24,Manufacturing,9922
+Employee,2024/25,Manufacturing,8927
+Employee,2025/26,Manufacturing,8965
+Employee,1974,Construction,34432
+Employee,1975,Construction,35397
+Employee,1976,Construction,35983
+Employee,1977,Construction,32685
+Employee,1978,Construction,33679
+Employee,1979,Construction,31681
+Employee,1980,Construction,29372
+Employee,1981,Construction,1690
+Employee,1982,Construction,1950
+Employee,1983,Construction,2178
+Employee,1984,Construction,2288
+Employee,1985,Construction,2239
+Employee,1986/87,Construction,19204
+Employee,1987/88,Construction,19389
+Employee,1988/89,Construction,19504
+Employee,1989/90,Construction,20357
+Employee,1990/91,Construction,19596
+Employee,1991/92,Construction,17581
+Employee,1992/93,Construction,13489
+Employee,1993/94,Construction,11303
+Employee,1994/95,Construction,11514
+Employee,1995/96,Construction,10111
+Employee,1996/97,Construction,11864
+Employee,1997/98,Construction,13616
+Employee,1998/99,Construction,13484
+Employee,1999/00,Construction,14545
+Employee,2000/01,Construction,13670
+Employee,2001/02,Construction,13209
+Employee,2002/03,Construction,13032
+Employee,2003/04,Construction,12319
+Employee,2004/05,Construction,11429
+Employee,2005/06,Construction,11350
+Employee,2006/07,Construction,10961
+Employee,2007/08,Construction,11260
+Employee,2008/09,Construction,10178
+Employee,2009/10,Construction,8313
+Employee,2010/11,Construction,7120
+Employee,2011/12,Construction,7138
+Employee,2012/13,Construction,4809
+Employee,2013/14,Construction,4905
+Employee,2014/15,Construction,5150
+Employee,2015/16,Construction,4990
+Employee,2016/17,Construction,4810
+Employee,2017/18,Construction,4630
+Employee,2018/19,Construction,4634
+Employee,2019/20,Construction,4305
+Employee,2020/21,Construction,3339
+Employee,2021/22,Construction,4223
+Employee,2022/23,Construction,4075
+Employee,2023/24,Construction,4067
+Employee,2024/25,Construction,3749
+Employee,2025/26,Construction,3672
+Employee,1974,Service industries,22203
+Employee,1975,Service industries,22917
+Employee,1976,Service industries,23913
+Employee,1977,Service industries,25091
+Employee,1978,Service industries,26736
+Employee,1979,Service industries,26029
+Employee,1980,Service industries,23752
+Employee,1981,Service industries,4687
+Employee,1982,Service industries,4488
+Employee,1983,Service industries,4275
+Employee,1984,Service industries,4185
+Employee,1985,Service industries,4458
+Employee,1986/87,Service industries,74015
+Employee,1987/88,Service industries,77021
+Employee,1988/89,Service industries,79078
+Employee,1989/90,Service industries,82594
+Employee,1990/91,Service industries,83858
+Employee,1991/92,Service industries,81922
+Employee,1992/93,Service industries,80614
+Employee,1993/94,Service industries,81054
+Employee,1994/95,Service industries,85238
+Employee,1995/96,Service industries,80575
+Employee,1996/97,Service industries,89309
+Employee,1997/98,Service industries,94141
+Employee,1998/99,Service industries,94645
+Employee,1999/00,Service industries,97210
+Employee,2000/01,Service industries,97643
+Employee,2001/02,Service industries,96137
+Employee,2002/03,Service industries,97958
+Employee,2003/04,Service industries,108330
+Employee,2004/05,Service industries,103981
+Employee,2005/06,Service industries,103019
+Employee,2006/07,Service industries,101237
+Employee,2007/08,Service industries,96203
+Employee,2008/09,Service industries,95839
+Employee,2009/10,Service industries,90646
+Employee,2010/11,Service industries,86999
+Employee,2011/12,Service industries,80784
+Employee,2012/13,Service industries,56059
+Employee,2013/14,Service industries,54883
+Employee,2014/15,Service industries,53594
+Employee,2015/16,Service industries,50784
+Employee,2016/17,Service industries,49065
+Employee,2017/18,Service industries,49991
+Employee,2018/19,Service industries,48998
+Employee,2019/20,Service industries,46569
+Employee,2020/21,Service industries,36166
+Employee,2021/22,Service industries,44512
+Employee,2022/23,Service industries,43839
+Employee,2023/24,Service industries,45565
+Employee,2024/25,Service industries,44315
+Employee,2025/26,Service industries,42806
+Employee,1974,Extractive and utility supply industries,52338
+Employee,1975,Extractive and utility supply industries,56904
+Employee,1976,Extractive and utility supply industries,52996
+Employee,1977,Extractive and utility supply industries,52816
+Employee,1978,Extractive and utility supply industries,50412
+Employee,1979,Extractive and utility supply industries,44130
+Employee,1980,Extractive and utility supply industries,39633
+Employee,1981,Extractive and utility supply industries,1129
+Employee,1982,Extractive and utility supply industries,1157
+Employee,1983,Extractive and utility supply industries,1102
+Employee,1984,Extractive and utility supply industries,562
+Employee,1985,Extractive and utility supply industries,997
+Employee,1986/87,Extractive and utility supply industries,21339
+Employee,1987/88,Extractive and utility supply industries,17195
+Employee,1988/89,Extractive and utility supply industries,14990
+Employee,1989/90,Extractive and utility supply industries,12824
+Employee,1990/91,Extractive and utility supply industries,11317
+Employee,1991/92,Extractive and utility supply industries,9545
+Employee,1992/93,Extractive and utility supply industries,7497
+Employee,1993/94,Extractive and utility supply industries,5589
+Employee,1994/95,Extractive and utility supply industries,4404
+Employee,1995/96,Extractive and utility supply industries,3681
+Employee,1996/97,Extractive and utility supply industries,3702
+Employee,1997/98,Extractive and utility supply industries,3796
+Employee,1998/99,Extractive and utility supply industries,3366
+Employee,1999/00,Extractive and utility supply industries,2868
+Employee,2000/01,Extractive and utility supply industries,2836
+Employee,2001/02,Mining and Quarrying,1684
+Employee,2002/03,Mining and Quarrying,1341
+Employee,2003/04,Mining and Quarrying,1132
+Employee,2004/05,Mining and Quarrying,941
+Employee,2005/06,Mining and Quarrying,781
+Employee,2006/07,Mining and Quarrying,794
+Employee,2007/08,Mining and Quarrying,814
+Employee,2008/09,Mining and Quarrying,699
+Employee,2009/10,Mining and Quarrying,596
+Employee,2010/11,Mining and Quarrying,536
+Employee,2011/12,Mining and Quarrying,440
+Employee,2012/13,Mining and Quarrying,317
+Employee,2013/14,Mining and Quarrying,231
+Employee,2014/15,Mining and Quarrying,223
+Employee,2015/16,Mining and Quarrying,154
+Employee,2016/17,Mining and Quarrying,157
+Employee,2017/18,Mining and Quarrying,121
+Employee,2018/19,Mining and Quarrying,125
+Employee,2019/20,Mining and Quarrying,102
+Employee,2020/21,Mining and Quarrying,85
+Employee,2021/22,Mining and Quarrying,99
+Employee,2022/23,Mining and Quarrying,104
+Employee,2023/24,Mining and Quarrying,97
+Employee,2024/25,Mining and Quarrying,90
+Employee,2025/26,Mining and Quarrying,99
+Employee,2001/02,"Gas, electricity and water supply; sewerage, waste and recycling",2875
+Employee,2002/03,"Gas, electricity and water supply; sewerage, waste and recycling",2905
+Employee,2003/04,"Gas, electricity and water supply; sewerage, waste and recycling",2969
+Employee,2004/05,"Gas, electricity and water supply; sewerage, waste and recycling",2895
+Employee,2005/06,"Gas, electricity and water supply; sewerage, waste and recycling",2818
+Employee,2006/07,"Gas, electricity and water supply; sewerage, waste and recycling",2873
+Employee,2007/08,"Gas, electricity and water supply; sewerage, waste and recycling",3675
+Employee,2008/09,"Gas, electricity and water supply; sewerage, waste and recycling",3594
+Employee,2009/10,"Gas, electricity and water supply; sewerage, waste and recycling",3367
+Employee,2010/11,"Gas, electricity and water supply; sewerage, waste and recycling",3563
+Employee,2011/12,"Gas, electricity and water supply; sewerage, waste and recycling",3680
+Employee,2012/13,"Gas, electricity and water supply; sewerage, waste and recycling",2965
+Employee,2013/14,"Gas, electricity and water supply; sewerage, waste and recycling",2688
+Employee,2014/15,"Gas, electricity and water supply; sewerage, waste and recycling",2562
+Employee,2015/16,"Gas, electricity and water supply; sewerage, waste and recycling",2456
+Employee,2016/17,"Gas, electricity and water supply; sewerage, waste and recycling",2434
+Employee,2017/18,"Gas, electricity and water supply; sewerage, waste and recycling",2401
+Employee,2018/19,"Gas, electricity and water supply; sewerage, waste and recycling",2308
+Employee,2019/20,"Gas, electricity and water supply; sewerage, waste and recycling",2226
+Employee,2020/21,"Gas, electricity and water supply; sewerage, waste and recycling",2031
+Employee,2021/22,"Gas, electricity and water supply; sewerage, waste and recycling",2185
+Employee,2022/23,"Gas, electricity and water supply; sewerage, waste and recycling",2235
+Employee,2023/24,"Gas, electricity and water supply; sewerage, waste and recycling",2059
+Employee,2024/25,"Gas, electricity and water supply; sewerage, waste and recycling",2115
+Employee,2025/26,"Gas, electricity and water supply; sewerage, waste and recycling",2052
+Employee,1974,Unclassified,23183
+Employee,1975,Unclassified,23188
+Employee,1976,Unclassified,24430
+Employee,1977,Unclassified,24275
+Employee,1978,Unclassified,26058
+Employee,1979,Unclassified,24951
+Employee,1980,Unclassified,23157
+Employee,1981,Unclassified,461
+Employee,1982,Unclassified,411
+Employee,1983,Unclassified,390
+Employee,1984,Unclassified,429
+Employee,1985,Unclassified,382
+Employee,1986/87,Unclassified,2252
+Employee,1987/88,Unclassified,4490
+Employee,1988/89,Unclassified,4046
+Employee,1989/90,Unclassified,595
+Employee,1990/91,Unclassified,978
+Employee,1991/92,Unclassified,1444
+Employee,1992/93,Unclassified,1991
+Employee,1993/94,Unclassified,2520
+Employee,1994/95,Unclassified,2615
+Employee,1995/96,Unclassified,3853
+Self-employed,1981,All industries,91
+Self-employed,1982,All industries,127
+Self-employed,1983,All industries,114
+Self-employed,1984,All industries,144
+Self-employed,1985,All industries,206
+Self-employed,1986/87,All industries,1719
+Self-employed,1987/88,All industries,2036
+Self-employed,1988/89,All industries,2655
+Self-employed,1989/90,All industries,3175
+Self-employed,1990/91,All industries,3403
+Self-employed,1991/92,All industries,2933
+Self-employed,1992/93,All industries,3251
+Self-employed,1993/94,All industries,3805
+Self-employed,1994/95,All industries,4182
+Self-employed,1995/96,All industries,3560
+Self-employed,1996/97,All industries,3638
+Self-employed,1997/98,All industries,1799
+Self-employed,1998/99,All industries,1534
+Self-employed,1999/00,All industries,1395
+Self-employed,2000/01,All industries,1345
+Self-employed,2001/02,All industries,1846
+Self-employed,2002/03,All industries,2030
+Self-employed,2003/04,All industries,2397
+Self-employed,2004/05,All industries,2394
+Self-employed,2005/06,All industries,2526
+Self-employed,2006/07,All industries,2340
+Self-employed,2007/08,All industries,2311
+Self-employed,2008/09,All industries,2037
+Self-employed,2009/10,All industries,1959
+Self-employed,2010/11,All industries,2106
+Self-employed,2011/12,All industries,2236
+Self-employed,2012/13,All industries,1729
+Self-employed,2013/14,All industries,2000
+Self-employed,2014/15,All industries,2033
+Self-employed,2015/16,All industries,2060
+Self-employed,2016/17,All industries,2095
+Self-employed,2017/18,All industries,2149
+Self-employed,2018/19,All industries,2111
+Self-employed,2019/20,All industries,2127
+Self-employed,2020/21,All industries,1825
+Self-employed,2021/22,All industries,2138
+Self-employed,2022/23,All industries,1993
+Self-employed,2023/24,All industries,1952
+Self-employed,2024/25,All industries,1631
+Self-employed,2025/26,All industries,1746
+Self-employed,1981,"Agriculture, forestry and fishing",21
+Self-employed,1982,"Agriculture, forestry and fishing",30
+Self-employed,1983,"Agriculture, forestry and fishing",25
+Self-employed,1984,"Agriculture, forestry and fishing",30
+Self-employed,1985,"Agriculture, forestry and fishing",43
+Self-employed,1986/87,"Agriculture, forestry and fishing",180
+Self-employed,1987/88,"Agriculture, forestry and fishing",208
+Self-employed,1988/89,"Agriculture, forestry and fishing",274
+Self-employed,1989/90,"Agriculture, forestry and fishing",232
+Self-employed,1990/91,"Agriculture, forestry and fishing",219
+Self-employed,1991/92,"Agriculture, forestry and fishing",195
+Self-employed,1992/93,"Agriculture, forestry and fishing",236
+Self-employed,1993/94,"Agriculture, forestry and fishing",222
+Self-employed,1994/95,"Agriculture, forestry and fishing",194
+Self-employed,1995/96,"Agriculture, forestry and fishing",162
+Self-employed,1996/97,"Agriculture, forestry and fishing",157
+Self-employed,1997/98,"Agriculture, forestry and fishing",122
+Self-employed,1998/99,"Agriculture, forestry and fishing",114
+Self-employed,1999/00,"Agriculture, forestry and fishing",115
+Self-employed,2000/01,"Agriculture, forestry and fishing",86
+Self-employed,2001/02,"Agriculture, forestry and fishing",129
+Self-employed,2002/03,"Agriculture, forestry and fishing",88
+Self-employed,2003/04,"Agriculture, forestry and fishing",100
+Self-employed,2004/05,"Agriculture, forestry and fishing",94
+Self-employed,2005/06,"Agriculture, forestry and fishing",87
+Self-employed,2006/07,"Agriculture, forestry and fishing",62
+Self-employed,2007/08,"Agriculture, forestry and fishing",86
+Self-employed,2008/09,"Agriculture, forestry and fishing",87
+Self-employed,2009/10,"Agriculture, forestry and fishing",104
+Self-employed,2010/11,"Agriculture, forestry and fishing",87
+Self-employed,2011/12,"Agriculture, forestry and fishing",77
+Self-employed,2012/13,"Agriculture, forestry and fishing",82
+Self-employed,2013/14,"Agriculture, forestry and fishing",89
+Self-employed,2014/15,"Agriculture, forestry and fishing",100
+Self-employed,2015/16,"Agriculture, forestry and fishing",96
+Self-employed,2016/17,"Agriculture, forestry and fishing",90
+Self-employed,2017/18,"Agriculture, forestry and fishing",94
+Self-employed,2018/19,"Agriculture, forestry and fishing",68
+Self-employed,2019/20,"Agriculture, forestry and fishing",91
+Self-employed,2020/21,"Agriculture, forestry and fishing",63
+Self-employed,2021/22,"Agriculture, forestry and fishing",67
+Self-employed,2022/23,"Agriculture, forestry and fishing",82
+Self-employed,2023/24,"Agriculture, forestry and fishing",98
+Self-employed,2024/25,"Agriculture, forestry and fishing",57
+Self-employed,2025/26,"Agriculture, forestry and fishing",51
+Self-employed,1981,Manufacturing,8
+Self-employed,1982,Manufacturing,21
+Self-employed,1983,Manufacturing,18
+Self-employed,1984,Manufacturing,31
+Self-employed,1985,Manufacturing,17
+Self-employed,1986/87,Manufacturing,188
+Self-employed,1987/88,Manufacturing,222
+Self-employed,1988/89,Manufacturing,262
+Self-employed,1989/90,Manufacturing,280
+Self-employed,1990/91,Manufacturing,275
+Self-employed,1991/92,Manufacturing,259
+Self-employed,1992/93,Manufacturing,285
+Self-employed,1993/94,Manufacturing,290
+Self-employed,1994/95,Manufacturing,355
+Self-employed,1995/96,Manufacturing,339
+Self-employed,1996/97,Manufacturing,265
+Self-employed,1997/98,Manufacturing,188
+Self-employed,1998/99,Manufacturing,192
+Self-employed,1999/00,Manufacturing,155
+Self-employed,2000/01,Manufacturing,133
+Self-employed,2001/02,Manufacturing,163
+Self-employed,2002/03,Manufacturing,189
+Self-employed,2003/04,Manufacturing,203
+Self-employed,2004/05,Manufacturing,202
+Self-employed,2005/06,Manufacturing,200
+Self-employed,2006/07,Manufacturing,177
+Self-employed,2007/08,Manufacturing,171
+Self-employed,2008/09,Manufacturing,139
+Self-employed,2009/10,Manufacturing,138
+Self-employed,2010/11,Manufacturing,161
+Self-employed,2011/12,Manufacturing,178
+Self-employed,2012/13,Manufacturing,128
+Self-employed,2013/14,Manufacturing,135
+Self-employed,2014/15,Manufacturing,147
+Self-employed,2015/16,Manufacturing,138
+Self-employed,2016/17,Manufacturing,125
+Self-employed,2017/18,Manufacturing,149
+Self-employed,2018/19,Manufacturing,125
+Self-employed,2019/20,Manufacturing,118
+Self-employed,2020/21,Manufacturing,98
+Self-employed,2021/22,Manufacturing,111
+Self-employed,2022/23,Manufacturing,92
+Self-employed,2023/24,Manufacturing,96
+Self-employed,2024/25,Manufacturing,76
+Self-employed,2025/26,Manufacturing,89
+Self-employed,1981,Construction,40
+Self-employed,1982,Construction,51
+Self-employed,1983,Construction,57
+Self-employed,1984,Construction,70
+Self-employed,1985,Construction,113
+Self-employed,1986/87,Construction,1147
+Self-employed,1987/88,Construction,1324
+Self-employed,1988/89,Construction,1722
+Self-employed,1989/90,Construction,2237
+Self-employed,1990/91,Construction,2485
+Self-employed,1991/92,Construction,1960
+Self-employed,1992/93,Construction,1975
+Self-employed,1993/94,Construction,2344
+Self-employed,1994/95,Construction,2287
+Self-employed,1995/96,Construction,2061
+Self-employed,1996/97,Construction,1856
+Self-employed,1997/98,Construction,975
+Self-employed,1998/99,Construction,748
+Self-employed,1999/00,Construction,708
+Self-employed,2000/01,Construction,834
+Self-employed,2001/02,Construction,1137
+Self-employed,2002/03,Construction,1324
+Self-employed,2003/04,Construction,1495
+Self-employed,2004/05,Construction,1485
+Self-employed,2005/06,Construction,1607
+Self-employed,2006/07,Construction,1487
+Self-employed,2007/08,Construction,1421
+Self-employed,2008/09,Construction,1201
+Self-employed,2009/10,Construction,1071
+Self-employed,2010/11,Construction,1108
+Self-employed,2011/12,Construction,1378
+Self-employed,2012/13,Construction,1049
+Self-employed,2013/14,Construction,1282
+Self-employed,2014/15,Construction,1309
+Self-employed,2015/16,Construction,1337
+Self-employed,2016/17,Construction,1387
+Self-employed,2017/18,Construction,1355
+Self-employed,2018/19,Construction,1410
+Self-employed,2019/20,Construction,1372
+Self-employed,2020/21,Construction,1174
+Self-employed,2021/22,Construction,1366
+Self-employed,2022/23,Construction,1273
+Self-employed,2023/24,Construction,1198
+Self-employed,2024/25,Construction,1026
+Self-employed,2025/26,Construction,1141
+Self-employed,1981,Service industries,22
+Self-employed,1982,Service industries,25
+Self-employed,1983,Service industries,13
+Self-employed,1984,Service industries,12
+Self-employed,1985,Service industries,33
+Self-employed,1986/87,Service industries,184
+Self-employed,1987/88,Service industries,261
+Self-employed,1988/89,Service industries,369
+Self-employed,1989/90,Service industries,389
+Self-employed,1990/91,Service industries,345
+Self-employed,1991/92,Service industries,358
+Self-employed,1992/93,Service industries,613
+Self-employed,1993/94,Service industries,775
+Self-employed,1994/95,Service industries,1069
+Self-employed,1995/96,Service industries,663
+Self-employed,1996/97,Service industries,1329
+Self-employed,1997/98,Service industries,287
+Self-employed,1998/99,Service industries,317
+Self-employed,1999/00,Service industries,268
+Self-employed,2000/01,Service industries,281
+Self-employed,2001/02,Service industries,392
+Self-employed,2002/03,Service industries,408
+Self-employed,2003/04,Service industries,578
+Self-employed,2004/05,Service industries,581
+Self-employed,2005/06,Service industries,591
+Self-employed,2006/07,Service industries,591
+Self-employed,2007/08,Service industries,599
+Self-employed,2008/09,Service industries,586
+Self-employed,2009/10,Service industries,621
+Self-employed,2010/11,Service industries,665
+Self-employed,2011/12,Service industries,552
+Self-employed,2012/13,Service industries,434
+Self-employed,2013/14,Service industries,447
+Self-employed,2014/15,Service industries,435
+Self-employed,2015/16,Service industries,446
+Self-employed,2016/17,Service industries,443
+Self-employed,2017/18,Service industries,501
+Self-employed,2018/19,Service industries,460
+Self-employed,2019/20,Service industries,519
+Self-employed,2020/21,Service industries,458
+Self-employed,2021/22,Service industries,556
+Self-employed,2022/23,Service industries,511
+Self-employed,2023/24,Service industries,510
+Self-employed,2024/25,Service industries,434
+Self-employed,2025/26,Service industries,429
+Self-employed,1981,Extractive and utility supply industries,0
+Self-employed,1982,Extractive and utility supply industries,0
+Self-employed,1983,Extractive and utility supply industries,1
+Self-employed,1984,Extractive and utility supply industries,1
+Self-employed,1985,Extractive and utility supply industries,0
+Self-employed,1986/87,Extractive and utility supply industries,13
+Self-employed,1987/88,Extractive and utility supply industries,16
+Self-employed,1988/89,Extractive and utility supply industries,15
+Self-employed,1989/90,Extractive and utility supply industries,27
+Self-employed,1990/91,Extractive and utility supply industries,33
+Self-employed,1991/92,Extractive and utility supply industries,85
+Self-employed,1992/93,Extractive and utility supply industries,54
+Self-employed,1993/94,Extractive and utility supply industries,36
+Self-employed,1994/95,Extractive and utility supply industries,39
+Self-employed,1995/96,Extractive and utility supply industries,31
+Self-employed,1996/97,Extractive and utility supply industries,31
+Self-employed,1997/98,Extractive and utility supply industries,227
+Self-employed,1998/99,Extractive and utility supply industries,163
+Self-employed,1999/00,Extractive and utility supply industries,149
+Self-employed,2000/01,Extractive and utility supply industries,11
+Self-employed,2001/02,Mining and Quarrying,10
+Self-employed,2002/03,Mining and Quarrying,15
+Self-employed,2003/04,Mining and Quarrying,12
+Self-employed,2004/05,Mining and Quarrying,13
+Self-employed,2005/06,Mining and Quarrying,21
+Self-employed,2006/07,Mining and Quarrying,10
+Self-employed,2007/08,Mining and Quarrying,7
+Self-employed,2008/09,Mining and Quarrying,2
+Self-employed,2009/10,Mining and Quarrying,6
+Self-employed,2010/11,Mining and Quarrying,7
+Self-employed,2011/12,Mining and Quarrying,5
+Self-employed,2012/13,Mining and Quarrying,2
+Self-employed,2013/14,Mining and Quarrying,1
+Self-employed,2014/15,Mining and Quarrying,2
+Self-employed,2015/16,Mining and Quarrying,2
+Self-employed,2016/17,Mining and Quarrying,1
+Self-employed,2017/18,Mining and Quarrying,3
+Self-employed,2018/19,Mining and Quarrying,3
+Self-employed,2019/20,Mining and Quarrying,2
+Self-employed,2020/21,Mining and Quarrying,3
+Self-employed,2021/22,Mining and Quarrying,2
+Self-employed,2022/23,Mining and Quarrying,1
+Self-employed,2023/24,Mining and Quarrying,2
+Self-employed,2024/25,Mining and Quarrying,0
+Self-employed,2025/26,Mining and Quarrying,2
+Self-employed,2001/02,"Gas, electricity and water supply; sewerage, waste and recycling",15
+Self-employed,2002/03,"Gas, electricity and water supply; sewerage, waste and recycling",6
+Self-employed,2003/04,"Gas, electricity and water supply; sewerage, waste and recycling",9
+Self-employed,2004/05,"Gas, electricity and water supply; sewerage, waste and recycling",19
+Self-employed,2005/06,"Gas, electricity and water supply; sewerage, waste and recycling",20
+Self-employed,2006/07,"Gas, electricity and water supply; sewerage, waste and recycling",13
+Self-employed,2007/08,"Gas, electricity and water supply; sewerage, waste and recycling",27
+Self-employed,2008/09,"Gas, electricity and water supply; sewerage, waste and recycling",22
+Self-employed,2009/10,"Gas, electricity and water supply; sewerage, waste and recycling",19
+Self-employed,2010/11,"Gas, electricity and water supply; sewerage, waste and recycling",78
+Self-employed,2011/12,"Gas, electricity and water supply; sewerage, waste and recycling",46
+Self-employed,2012/13,"Gas, electricity and water supply; sewerage, waste and recycling",34
+Self-employed,2013/14,"Gas, electricity and water supply; sewerage, waste and recycling",46
+Self-employed,2014/15,"Gas, electricity and water supply; sewerage, waste and recycling",40
+Self-employed,2015/16,"Gas, electricity and water supply; sewerage, waste and recycling",41
+Self-employed,2016/17,"Gas, electricity and water supply; sewerage, waste and recycling",49
+Self-employed,2017/18,"Gas, electricity and water supply; sewerage, waste and recycling",47
+Self-employed,2018/19,"Gas, electricity and water supply; sewerage, waste and recycling",45
+Self-employed,2019/20,"Gas, electricity and water supply; sewerage, waste and recycling",25
+Self-employed,2020/21,"Gas, electricity and water supply; sewerage, waste and recycling",29
+Self-employed,2021/22,"Gas, electricity and water supply; sewerage, waste and recycling",36
+Self-employed,2022/23,"Gas, electricity and water supply; sewerage, waste and recycling",34
+Self-employed,2023/24,"Gas, electricity and water supply; sewerage, waste and recycling",48
+Self-employed,2024/25,"Gas, electricity and water supply; sewerage, waste and recycling",38
+Self-employed,2025/26,"Gas, electricity and water supply; sewerage, waste and recycling",34
+Self-employed,1986/87,Unclassified,7
+Self-employed,1987/88,Unclassified,5
+Self-employed,1988/89,Unclassified,13
+Self-employed,1989/90,Unclassified,10
+Self-employed,1990/91,Unclassified,46
+Self-employed,1991/92,Unclassified,76
+Self-employed,1992/93,Unclassified,88
+Self-employed,1993/94,Unclassified,138
+Self-employed,1994/95,Unclassified,238
+Self-employed,1995/96,Unclassified,304
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0
+nan,nan,nan,0

@@ -1,0 +1,17 @@
+Is the NHS waiting list a demand problem, a throughput problem, or a specialty problem? 
+
+Problem: the waiting list is usually discussed as one big number. I wanted to test the flow behind it, where the list concentrates, and where waits are longest.
+
+Data source: NHS England, Consultant-led Referral to Treatment Waiting Times, October 2026. I downloaded the Full CSV data file Oct26 from the NHS England statistics site and saved the raw file. Period: pathways incomplete at 31 October 2026, plus pathways started and completed during October 2026, England. Source: https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/
+
+My cleaning steps: the raw file has 182,776 rows and 121 columns, with 0 duplicates. I converted the 105 weekly wait bands to numeric, summed them myself and reconciled the band total to the reported incomplete total, 7,080,417. I excluded 30,302 incomplete pathways commissioned outside England, coded NONC. I used Total specialty rows only for national totals and individual specialty rows only for specialty cuts, so nothing is double counted. For provider comparison I kept 143 providers with at least 5,000 incomplete pathways.
+
+KPIs I calculated: percentage waiting up to 18 weeks, over 52, 65, 78 and 104 weeks, median and 92nd percentile wait interpolated from the grouped weekly bands, specialty share of the list and of long waits, new pathways per 100 completed, net inflow, decision to admit share, and provider median and interquartile range.
+
+Findings: 65.8% had waited up to 18 weeks, so 2.42 million had waited longer. The median wait was 12.1 weeks and the 92nd percentile was 37.9 weeks. 114,120 pathways had waited over 52 weeks, 13,477 over 65 weeks and 269 over 104 weeks. Flow is the warning sign: 1.89 million new pathways started in October against 1.60 million completed, which is 118 new for every 100 completed and a net inflow of about 285,000 in one month. Five specialties hold 45.4% of the list. Trauma and orthopaedics is largest at 832,000 and accounts for 17.8% of all over 52 week waits. Among large specialties, oral surgery at 54.9%, ENT at 57.1% and gynaecology at 59.6% have the weakest 18 week position. Provider performance is spread wide, median 66.0% within 18 weeks, interquartile range 62.2% to 70.4%. And 16.8% of the list already has a decision to admit, so this is not only a first appointment problem.
+
+Limitations: pathways are not unique patients, because one patient can be on more than one pathway. Some trusts did not report, so England including missing trust estimates is about 7.40 million, roughly 316,000 above the reported figure I analysed. Provider and specialty case mix differ, so the provider spread is a prompt for review, not a league table. Net inflow is clock starts minus completions, not a pure stock change, because validation and removals also move the list.
+
+Recommendation: manage RTT as flow, not stock. Track new pathways per 100 completed weekly by specialty, protect theatre and admitted capacity for the decision to admit cohort, and target oral surgery, ENT, gynaecology and trauma and orthopaedics first, because that is where volume and long waits combine.
+
+#NHSInformatics #DataAnalytics #HealthcareData #SeniorDataAnalyst #ElectiveRecovery

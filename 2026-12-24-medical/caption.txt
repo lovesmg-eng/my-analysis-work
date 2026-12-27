@@ -1,0 +1,17 @@
+Is A&E long waiting about volume, admission pressure, or inequality? 
+
+Problem: A&E performance is often reduced to one headline. I wanted to test what sits behind long waits.
+
+Data source: NHS England Digital, Hospital Accident & Emergency Activity 2024-25, Emergency Care Data Set Provider Level Analysis CSV. Period 1 April 2024 to 31 March 2025, England. I downloaded the raw CSV, 356,176 rows.
+
+My cleaning steps: I fixed latin1 encoding, trimmed measure labels, converted values to numeric, checked duplicates, and reconciled national duration bands to total attendances, 25,822,265. For provider comparison I filtered to 115 major providers with at least 50,000 attendances and at least 50% Type 1 major A&E activity, so minor injury units do not distort the result.
+
+KPIs I calculated: over 4 hours rate, provider median and interquartile range, admission rate, correlation between admission rate and over 4 hours, deprivation attendance ratio, and arrival hour concentration.
+
+Findings: 29.1% spent over 4 hours. Provider median was 33.2%, IQR 28.3% to 38.1%, so variation is wide. Admission rate correlated with over 4 hours at r=0.42, while attendance volume alone was r=-0.11. That suggests flow and admission pressure matter more than size alone. The most deprived decile had 1.96 times the attendances of the least deprived decile. 65.5% arrived between 08:00 and 17:59, peak 11:00. Acuity was not known for 12.7%, a data quality warning.
+
+Limitations: ECDS coverage differs from MSitAE. Deprivation figures are attendance counts, not population rates. Provider case mix and recording vary. Correlation is not causation.
+
+Recommendation: manage A&E as a flow system. Track admission rate, discharge timing, daytime arrival surge and deprivation together by provider, weekly. Do not judge a trust on volume or one waiting KPI alone.
+
+#NHSInformatics #DataAnalytics #HealthcareData #SeniorDataAnalyst #PowerBI

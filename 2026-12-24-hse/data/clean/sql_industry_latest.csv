@@ -1,0 +1,23 @@
+industry,fatal_workers,fatal_rate_per_100k,nonfatal_employees,nonfatal_rate_per_100k
+Construction,25,1.23,3672.0,287.0
+"Agriculture, forestry and fishing",22,8.09,704.0,496.0
+Manufacturing,18,0.7,8965.0,382.0
+Transportation and storage,15,0.94,7478.0,617.0
+Administrative and support service activities,9,0.6,1430.0,127.0
+Wholesale and retail trade; repair of motor vehicles and motorcycles,7,0.2,6289.0,202.0
+"Water supply; sewerage, waste management and remediation activities",6,2.37,1835.0,760.0
+Accommodation and food service activities,4,0.22,3819.0,237.0
+Public administration and defence; compulsory social security,4,0.14,3808.0,135.0
+"Arts, entertainment and recreation",4,0.38,1321.0,181.0
+Real estate activities,3,0.68,78.0,24.0
+Education,3,0.08,4741.0,143.0
+Mining and quarrying,2,1.86,99.0,106.0
+Other service activities,2,0.21,842.0,140.0
+"Electricity, gas, steam and air conditioning supply",1,0.54,217.0,124.0
+Missing Industry,1,,,
+Information and communication,0,0.0,425.0,31.0
+Financial and insurance activities,0,0.0,124.0,10.0
+"Professional, scientific and technical activities",0,0.0,427.0,19.0
+Human health and social work activities,0,0.0,11699.0,274.0
+Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,0,0.0,159.0,559.0
+Activities of extraterritorial organisations and bodies,0,0.0,166.0,227.0

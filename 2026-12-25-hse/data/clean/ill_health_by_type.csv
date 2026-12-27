@@ -1,0 +1,300 @@
+year,Level,Type of illness,cases_k,rate,days_k,per_case
+2001/02,All,All illness,1400.0,4870.0,31283.0,22.3
+2003/04,All,All illness,1362.0,4630.0,29032.0,21.3
+2004/05,All,All illness,1247.0,4210.0,28006.0,22.5
+2005/06,All,All illness,1163.0,3910.0,23977.0,20.6
+2006/07,All,All illness,1416.0,4710.0,29501.0,20.8
+2007/08,All,All illness,1267.0,4170.0,27188.0,21.5
+2008/09,All,All illness,1187.0,3890.0,24165.0,20.4
+2009/10,All,All illness,1272.0,4230.0,22981.0,18.1
+2010/11,All,All illness,1162.0,3830.0,21447.0,18.5
+2011/12,All,All illness,1079.0,3550.0,22253.0,20.6
+2013/14,All,All illness,1246.0,3990.0,23665.0,19.0
+2014/15,All,All illness,1247.0,3910.0,23363.0,18.7
+2015/16,All,All illness,1311.0,4050.0,25944.0,19.8
+2016/17,All,All illness,1299.0,3970.0,25752.0,19.8
+2017/18,All,All illness,1359.0,4120.0,26929.0,19.8
+2018/19,All,All illness,1360.0,4060.0,23601.0,17.4
+2019/20,All,All illness,1657.0,4900.0,32476.0,19.6
+2020/21,All,All illness,1690.0,5070.0,,
+2021/22,All,All illness,1837.0,5490.0,31816.0,17.3
+2022/23,All,All illness,1816.0,5330.0,32806.0,18.1
+2023/24,All,All illness,1690.0,4940.0,29775.0,17.6
+2024/25,All,All illness,1867.0,5360.0,35719.0,19.1
+2025/26,All,All illness,1809.0,5140.0,35036.0,19.4
+2001/02,Main,Musculoskeletal disorders,615.0,2140.0,11895.0,19.3
+2003/04,Main,Musculoskeletal disorders,621.0,2120.0,11512.0,18.5
+2004/05,Main,Musculoskeletal disorders,575.0,1950.0,11253.0,19.6
+2005/06,Main,Musculoskeletal disorders,554.0,1860.0,9232.0,16.7
+2006/07,Main,Musculoskeletal disorders,656.0,2190.0,10724.0,16.3
+2007/08,Main,Musculoskeletal disorders,542.0,1780.0,8868.0,16.4
+2008/09,Main,Musculoskeletal disorders,540.0,1770.0,9192.0,17.0
+2009/10,Main,Musculoskeletal disorders,570.0,1890.0,9145.0,16.1
+2010/11,Main,Musculoskeletal disorders,515.0,1700.0,7321.0,14.2
+2011/12,Main,Musculoskeletal disorders,443.0,1460.0,7199.0,16.3
+2013/14,Main,Musculoskeletal disorders,527.0,1690.0,8388.0,15.9
+2014/15,Main,Musculoskeletal disorders,553.0,1730.0,9483.0,17.1
+2015/16,Main,Musculoskeletal disorders,539.0,1670.0,8802.0,16.3
+2016/17,Main,Musculoskeletal disorders,507.0,1550.0,8925.0,17.6
+2017/18,Main,Musculoskeletal disorders,470.0,1420.0,6579.0,14.0
+2018/19,Main,Musculoskeletal disorders,501.0,1490.0,6938.0,13.9
+2019/20,Main,Musculoskeletal disorders,496.0,1470.0,9125.0,18.4
+2020/21,Main,Musculoskeletal disorders,482.0,1450.0,,
+2021/22,Main,Musculoskeletal disorders,486.0,1450.0,7315.0,15.0
+2022/23,Main,Musculoskeletal disorders,478.0,1400.0,6557.0,13.7
+2023/24,Main,Musculoskeletal disorders,547.0,1600.0,7843.0,14.3
+2024/25,Main,Musculoskeletal disorders,511.0,1470.0,7133.0,14.0
+2025/26,Main,Musculoskeletal disorders,477.0,1360.0,7486.0,15.7
+2001/02,Detail,mainly affecting the upper limbs or neck,223.0,780.0,4057.0,18.2
+2003/04,Detail,mainly affecting the upper limbs or neck,265.0,900.0,4515.0,17.0
+2004/05,Detail,mainly affecting the upper limbs or neck,220.0,740.0,4619.0,21.0
+2005/06,Detail,mainly affecting the upper limbs or neck,216.0,720.0,3542.0,16.4
+2006/07,Detail,mainly affecting the upper limbs or neck,267.0,890.0,3356.0,12.6
+2007/08,Detail,mainly affecting the upper limbs or neck,214.0,700.0,2873.0,13.4
+2008/09,Detail,mainly affecting the upper limbs or neck,216.0,710.0,3776.0,17.5
+2009/10,Detail,mainly affecting the upper limbs or neck,229.0,760.0,3535.0,15.5
+2010/11,Detail,mainly affecting the upper limbs or neck,201.0,660.0,2886.0,14.4
+2011/12,Detail,mainly affecting the upper limbs or neck,179.0,590.0,2642.0,14.8
+2013/14,Detail,mainly affecting the upper limbs or neck,204.0,650.0,3195.0,15.7
+2014/15,Detail,mainly affecting the upper limbs or neck,233.0,730.0,4120.0,17.7
+2015/16,Detail,mainly affecting the upper limbs or neck,222.0,690.0,3142.0,14.1
+2016/17,Detail,mainly affecting the upper limbs or neck,229.0,700.0,3939.0,17.2
+2017/18,Detail,mainly affecting the upper limbs or neck,198.0,600.0,2623.0,13.3
+2018/19,Detail,mainly affecting the upper limbs or neck,204.0,610.0,2592.0,12.7
+2019/20,Detail,mainly affecting the upper limbs or neck,219.0,650.0,4510.0,20.6
+2020/21,Detail,mainly affecting the upper limbs or neck,216.0,650.0,,
+2021/22,Detail,mainly affecting the upper limbs or neck,179.0,530.0,2596.0,14.5
+2022/23,Detail,mainly affecting the upper limbs or neck,199.0,580.0,1792.0,9.0
+2023/24,Detail,mainly affecting the upper limbs or neck,204.0,600.0,3826.0,18.8
+2024/25,Detail,mainly affecting the upper limbs or neck,211.0,610.0,2413.0,11.4
+2025/26,Detail,mainly affecting the upper limbs or neck,177.0,500.0,2314.0,13.1
+2001/02,Detail,mainly affecting the lower limbs,97.0,340.0,2384.0,24.5
+2003/04,Detail,mainly affecting the lower limbs,92.0,310.0,2110.0,23.0
+2004/05,Detail,mainly affecting the lower limbs,91.0,310.0,2305.0,25.3
+2005/06,Detail,mainly affecting the lower limbs,95.0,320.0,1932.0,20.4
+2006/07,Detail,mainly affecting the lower limbs,102.0,340.0,2491.0,24.4
+2007/08,Detail,mainly affecting the lower limbs,86.0,280.0,1771.0,20.6
+2008/09,Detail,mainly affecting the lower limbs,96.0,310.0,1998.0,20.9
+2009/10,Detail,mainly affecting the lower limbs,92.0,300.0,2267.0,24.7
+2010/11,Detail,mainly affecting the lower limbs,104.0,340.0,2023.0,19.4
+2011/12,Detail,mainly affecting the lower limbs,87.0,290.0,2235.0,25.8
+2013/14,Detail,mainly affecting the lower limbs,97.0,310.0,2223.0,23.0
+2014/15,Detail,mainly affecting the lower limbs,97.0,310.0,2398.0,24.6
+2015/16,Detail,mainly affecting the lower limbs,103.0,320.0,2236.0,21.7
+2016/17,Detail,mainly affecting the lower limbs,84.0,260.0,1771.0,21.0
+2017/18,Detail,mainly affecting the lower limbs,86.0,260.0,1739.0,20.1
+2018/19,Detail,mainly affecting the lower limbs,96.0,290.0,1494.0,15.6
+2019/20,Detail,mainly affecting the lower limbs,100.0,300.0,2646.0,26.4
+2020/21,Detail,mainly affecting the lower limbs,79.0,240.0,,
+2021/22,Detail,mainly affecting the lower limbs,102.0,300.0,1821.0,17.9
+2022/23,Detail,mainly affecting the lower limbs,82.0,240.0,1817.0,22.1
+2023/24,Detail,mainly affecting the lower limbs,110.0,320.0,1428.0,13.0
+2024/25,Detail,mainly affecting the lower limbs,78.0,220.0,1798.0,23.0
+2025/26,Detail,mainly affecting the lower limbs,119.0,340.0,2503.0,21.0
+2001/02,Detail,mainly affecting the back,294.0,1020.0,5454.0,18.5
+2003/04,Detail,mainly affecting the back,265.0,900.0,4887.0,18.4
+2004/05,Detail,mainly affecting the back,264.0,890.0,4329.0,16.4
+2005/06,Detail,mainly affecting the back,243.0,820.0,3758.0,15.4
+2006/07,Detail,mainly affecting the back,287.0,960.0,4877.0,17.0
+2007/08,Detail,mainly affecting the back,243.0,800.0,4223.0,17.4
+2008/09,Detail,mainly affecting the back,228.0,750.0,3418.0,15.0
+2009/10,Detail,mainly affecting the back,249.0,830.0,3343.0,13.4
+2010/11,Detail,mainly affecting the back,210.0,690.0,2413.0,11.5
+2011/12,Detail,mainly affecting the back,177.0,580.0,2322.0,13.1
+2013/14,Detail,mainly affecting the back,227.0,730.0,2970.0,13.1
+2014/15,Detail,mainly affecting the back,223.0,700.0,2965.0,13.3
+2015/16,Detail,mainly affecting the back,214.0,660.0,3424.0,16.0
+2016/17,Detail,mainly affecting the back,194.0,590.0,3215.0,16.6
+2017/18,Detail,mainly affecting the back,186.0,560.0,2217.0,11.9
+2018/19,Detail,mainly affecting the back,201.0,600.0,2852.0,14.2
+2019/20,Detail,mainly affecting the back,176.0,520.0,1969.0,11.2
+2020/21,Detail,mainly affecting the back,187.0,560.0,,
+2021/22,Detail,mainly affecting the back,206.0,620.0,2899.0,14.1
+2022/23,Detail,mainly affecting the back,196.0,580.0,2948.0,15.0
+2023/24,Detail,mainly affecting the back,233.0,680.0,2589.0,11.1
+2024/25,Detail,mainly affecting the back,221.0,640.0,2922.0,13.2
+2025/26,Detail,mainly affecting the back,182.0,520.0,2668.0,14.7
+2001/02,Main,Breathing or lung problems,56.0,200.0,1070.0,19.0
+2003/04,Main,Breathing or lung problems,58.0,200.0,731.0,12.5
+2004/05,Main,Breathing or lung problems,43.0,150.0,762.0,17.5
+2005/06,Main,Breathing or lung problems,46.0,150.0,820.0,17.9
+2006/07,Main,Breathing or lung problems,46.0,150.0,818.0,17.8
+2007/08,Main,Breathing or lung problems,36.0,120.0,730.0,20.0
+2008/09,Main,Breathing or lung problems,39.0,130.0,613.0,15.6
+2009/10,Main,Breathing or lung problems,38.0,130.0,832.0,21.7
+2010/11,Main,Breathing or lung problems,32.0,100.0,555.0,17.4
+2011/12,Main,Breathing or lung problems,35.0,110.0,635.0,18.2
+2013/14,Main,Breathing or lung problems,28.0,91.0,406.0,14.3
+2014/15,Main,Breathing or lung problems,37.0,120.0,467.0,12.5
+2015/16,Main,Breathing or lung problems,44.0,140.0,830.0,19.0
+2016/17,Main,Breathing or lung problems,42.0,130.0,651.0,15.6
+2017/18,Main,Breathing or lung problems,44.0,130.0,645.0,14.6
+2018/19,Main,Breathing or lung problems,42.0,130.0,370.0,8.8
+2019/20,Main,Breathing or lung problems,55.0,160.0,1796.0,32.7
+2020/21,Main,Breathing or lung problems,43.0,130.0,,
+2021/22,Main,Breathing or lung problems,52.0,160.0,1118.0,21.4
+2022/23,Main,Breathing or lung problems,40.0,120.0,,
+2023/24,Main,Breathing or lung problems,54.0,160.0,,
+2024/25,Main,Breathing or lung problems,53.0,150.0,401.0,7.6
+2025/26,Main,Breathing or lung problems,58.0,170.0,1613.0,27.6
+2001/02,Main,Skin problems,28.0,99.0,256.0,9.0
+2003/04,Main,Skin problems,21.0,72.0,,
+2004/05,Main,Skin problems,23.0,78.0,,
+2005/06,Main,Skin problems,21.0,72.0,,
+2006/07,Main,Skin problems,23.0,78.0,,
+2007/08,Main,Skin problems,20.0,65.0,,
+2008/09,Main,Skin problems,16.0,54.0,,
+2009/10,Main,Skin problems,22.0,75.0,,
+2010/11,Main,Skin problems,,,,
+2011/12,Main,Skin problems,15.0,50.0,,
+2013/14,Main,Skin problems,,,,
+2014/15,Main,Skin problems,20.0,61.0,,
+2015/16,Main,Skin problems,18.0,54.0,,
+2016/17,Main,Skin problems,,,,
+2017/18,Main,Skin problems,24.0,73.0,,
+2018/19,Main,Skin problems,,,,
+2019/20,Main,Skin problems,,,,
+2020/21,Main,Skin problems,,,,
+2021/22,Main,Skin problems,,,,
+2022/23,Main,Skin problems,,,,
+2023/24,Main,Skin problems,,,,
+2024/25,Main,Skin problems,,,,
+2025/26,Main,Skin problems,,,,
+2001/02,Main,Hearing problems,20.0,71.0,,
+2003/04,Main,Hearing problems,22.0,75.0,,
+2004/05,Main,Hearing problems,18.0,60.0,,
+2005/06,Main,Hearing problems,21.0,71.0,,
+2006/07,Main,Hearing problems,26.0,87.0,,
+2007/08,Main,Hearing problems,21.0,70.0,,
+2008/09,Main,Hearing problems,17.0,56.0,,
+2009/10,Main,Hearing problems,21.0,70.0,,
+2010/11,Main,Hearing problems,22.0,72.0,,
+2011/12,Main,Hearing problems,14.0,47.0,,
+2013/14,Main,Hearing problems,17.0,54.0,,
+2014/15,Main,Hearing problems,13.0,42.0,,
+2015/16,Main,Hearing problems,29.0,88.0,,
+2016/17,Main,Hearing problems,19.0,57.0,,
+2017/18,Main,Hearing problems,21.0,62.0,,
+2018/19,Main,Hearing problems,22.0,67.0,,
+2019/20,Main,Hearing problems,,,,
+2020/21,Main,Hearing problems,,,,
+2021/22,Main,Hearing problems,,,,
+2022/23,Main,Hearing problems,,,,
+2023/24,Main,Hearing problems,,,,
+2024/25,Main,Hearing problems,,,,
+2025/26,Main,Hearing problems,,,,
+2001/02,Main,"Stress, depression or anxiety",448.0,1560.0,12555.0,28.0
+2003/04,Main,"Stress, depression or anxiety",457.0,1550.0,12497.0,27.4
+2004/05,Main,"Stress, depression or anxiety",421.0,1420.0,12692.0,30.2
+2005/06,Main,"Stress, depression or anxiety",354.0,1190.0,10212.0,28.8
+2006/07,Main,"Stress, depression or anxiety",467.0,1550.0,13498.0,28.9
+2007/08,Main,"Stress, depression or anxiety",444.0,1460.0,13249.0,29.8
+2008/09,Main,"Stress, depression or anxiety",418.0,1370.0,11217.0,26.8
+2009/10,Main,"Stress, depression or anxiety",441.0,1460.0,9641.0,21.9
+2010/11,Main,"Stress, depression or anxiety",402.0,1330.0,10529.0,26.2
+2011/12,Main,"Stress, depression or anxiety",430.0,1420.0,10474.0,24.4
+2013/14,Main,"Stress, depression or anxiety",488.0,1560.0,11245.0,23.0
+2014/15,Main,"Stress, depression or anxiety",442.0,1390.0,9986.0,22.6
+2015/16,Main,"Stress, depression or anxiety",488.0,1510.0,11682.0,23.9
+2016/17,Main,"Stress, depression or anxiety",526.0,1610.0,12565.0,23.9
+2017/18,Main,"Stress, depression or anxiety",596.0,1800.0,15427.0,25.9
+2018/19,Main,"Stress, depression or anxiety",606.0,1810.0,12800.0,21.1
+2019/20,Main,"Stress, depression or anxiety",838.0,2480.0,17532.0,20.9
+2020/21,Main,"Stress, depression or anxiety",839.0,2520.0,,
+2021/22,Main,"Stress, depression or anxiety",936.0,2800.0,17535.0,18.7
+2022/23,Main,"Stress, depression or anxiety",911.0,2670.0,18176.0,19.9
+2023/24,Main,"Stress, depression or anxiety",784.0,2290.0,16417.0,20.9
+2024/25,Main,"Stress, depression or anxiety",964.0,2770.0,22100.0,22.9
+2025/26,Main,"Stress, depression or anxiety",891.0,2530.0,18207.0,20.4
+2001/02,Main,Headache and/or eyestrain,48.0,170.0,171.0,3.6
+2003/04,Main,Headache and/or eyestrain,35.0,120.0,162.0,4.6
+2004/05,Main,Headache and/or eyestrain,28.0,93.0,169.0,6.1
+2005/06,Main,Headache and/or eyestrain,26.0,89.0,233.0,8.8
+2006/07,Main,Headache and/or eyestrain,28.0,93.0,340.0,12.1
+2007/08,Main,Headache and/or eyestrain,26.0,86.0,236.0,9.0
+2008/09,Main,Headache and/or eyestrain,24.0,77.0,,
+2009/10,Main,Headache and/or eyestrain,25.0,82.0,155.0,6.3
+2010/11,Main,Headache and/or eyestrain,28.0,93.0,,
+2011/12,Main,Headache and/or eyestrain,20.0,65.0,,
+2013/14,Main,Headache and/or eyestrain,23.0,73.0,309.0,13.5
+2014/15,Main,Headache and/or eyestrain,25.0,80.0,,
+2015/16,Main,Headache and/or eyestrain,31.0,97.0,452.0,14.4
+2016/17,Main,Headache and/or eyestrain,,,,
+2017/18,Main,Headache and/or eyestrain,20.0,60.0,,
+2018/19,Main,Headache and/or eyestrain,,,,
+2019/20,Main,Headache and/or eyestrain,27.0,79.0,,
+2020/21,Main,Headache and/or eyestrain,,,,
+2021/22,Main,Headache and/or eyestrain,44.0,130.0,450.0,10.3
+2022/23,Main,Headache and/or eyestrain,,,,
+2023/24,Main,Headache and/or eyestrain,,,,
+2024/25,Main,Headache and/or eyestrain,50.0,140.0,,
+2025/26,Main,Headache and/or eyestrain,34.0,96.0,658.0,19.5
+2001/02,Main,"Heart disease/attack, other circulatory system",37.0,130.0,1788.0,47.9
+2003/04,Main,"Heart disease/attack, other circulatory system",30.0,100.0,954.0,32.2
+2004/05,Main,"Heart disease/attack, other circulatory system",26.0,88.0,662.0,25.4
+2005/06,Main,"Heart disease/attack, other circulatory system",28.0,94.0,992.0,35.3
+2006/07,Main,"Heart disease/attack, other circulatory system",22.0,75.0,815.0,36.3
+2007/08,Main,"Heart disease/attack, other circulatory system",27.0,89.0,1089.0,40.2
+2008/09,Main,"Heart disease/attack, other circulatory system",19.0,63.0,644.0,33.5
+2009/10,Main,"Heart disease/attack, other circulatory system",19.0,64.0,,
+2010/11,Main,"Heart disease/attack, other circulatory system",14.0,45.0,,
+2011/12,Main,"Heart disease/attack, other circulatory system",17.0,57.0,,
+2013/14,Main,"Heart disease/attack, other circulatory system",17.0,55.0,,
+2014/15,Main,"Heart disease/attack, other circulatory system",18.0,57.0,,
+2015/16,Main,"Heart disease/attack, other circulatory system",18.0,56.0,,
+2016/17,Main,"Heart disease/attack, other circulatory system",24.0,74.0,,
+2017/18,Main,"Heart disease/attack, other circulatory system",,,,
+2018/19,Main,"Heart disease/attack, other circulatory system",,,,
+2019/20,Main,"Heart disease/attack, other circulatory system",,,,
+2020/21,Main,"Heart disease/attack, other circulatory system",,,,
+2021/22,Main,"Heart disease/attack, other circulatory system",24.0,72.0,,
+2022/23,Main,"Heart disease/attack, other circulatory system",26.0,77.0,,
+2023/24,Main,"Heart disease/attack, other circulatory system",,,,
+2024/25,Main,"Heart disease/attack, other circulatory system",29.0,85.0,,
+2025/26,Main,"Heart disease/attack, other circulatory system",36.0,100.0,1289.0,35.4
+2001/02,Main,"Infectious disease (virus, bacteria)",31.0,110.0,449.0,14.6
+2003/04,Main,"Infectious disease (virus, bacteria)",27.0,91.0,268.0,10.0
+2004/05,Main,"Infectious disease (virus, bacteria)",28.0,93.0,226.0,8.2
+2005/06,Main,"Infectious disease (virus, bacteria)",24.0,80.0,213.0,8.9
+2006/07,Main,"Infectious disease (virus, bacteria)",40.0,130.0,529.0,13.1
+2007/08,Main,"Infectious disease (virus, bacteria)",41.0,130.0,271.0,6.7
+2008/09,Main,"Infectious disease (virus, bacteria)",32.0,110.0,363.0,11.2
+2009/10,Main,"Infectious disease (virus, bacteria)",58.0,190.0,332.0,5.7
+2010/11,Main,"Infectious disease (virus, bacteria)",37.0,120.0,321.0,8.6
+2011/12,Main,"Infectious disease (virus, bacteria)",20.0,67.0,299.0,14.6
+2013/14,Main,"Infectious disease (virus, bacteria)",23.0,73.0,348.0,15.3
+2014/15,Main,"Infectious disease (virus, bacteria)",25.0,78.0,227.0,9.1
+2015/16,Main,"Infectious disease (virus, bacteria)",,,,
+2016/17,Main,"Infectious disease (virus, bacteria)",34.0,100.0,301.0,8.8
+2017/18,Main,"Infectious disease (virus, bacteria)",43.0,130.0,244.0,5.7
+2018/19,Main,"Infectious disease (virus, bacteria)",30.0,90.0,542.0,18.0
+2019/20,Main,"Infectious disease (virus, bacteria)",34.0,100.0,316.0,9.3
+2020/21,Main,"Infectious disease (virus, bacteria)",94.0,280.0,,
+2021/22,Main,"Infectious disease (virus, bacteria)",86.0,260.0,804.0,9.4
+2022/23,Main,"Infectious disease (virus, bacteria)",106.0,310.0,815.0,7.7
+2023/24,Main,"Infectious disease (virus, bacteria)",56.0,170.0,216.0,3.8
+2024/25,Main,"Infectious disease (virus, bacteria)",47.0,130.0,421.0,9.0
+2025/26,Main,"Infectious disease (virus, bacteria)",47.0,130.0,467.0,9.8
+2001/02,Main,Other type of illness,115.0,400.0,2957.0,25.7
+2003/04,Main,Other type of illness,88.0,300.0,2672.0,30.2
+2004/05,Main,Other type of illness,85.0,290.0,1773.0,21.0
+2005/06,Main,Other type of illness,87.0,290.0,2066.0,23.8
+2006/07,Main,Other type of illness,105.0,350.0,2433.0,23.1
+2007/08,Main,Other type of illness,108.0,350.0,2496.0,23.2
+2008/09,Main,Other type of illness,79.0,260.0,1863.0,23.5
+2009/10,Main,Other type of illness,76.0,250.0,1849.0,24.3
+2010/11,Main,Other type of illness,104.0,340.0,2224.0,21.5
+2011/12,Main,Other type of illness,82.0,270.0,2395.0,29.1
+2013/14,Main,Other type of illness,108.0,350.0,2031.0,18.8
+2014/15,Main,Other type of illness,110.0,350.0,2012.0,18.2
+2015/16,Main,Other type of illness,126.0,390.0,3239.0,25.7
+2016/17,Main,Other type of illness,121.0,370.0,2289.0,18.9
+2017/18,Main,Other type of illness,123.0,370.0,3359.0,27.3
+2018/19,Main,Other type of illness,111.0,330.0,2240.0,20.2
+2019/20,Main,Other type of illness,165.0,490.0,3034.0,18.4
+2020/21,Main,Other type of illness,167.0,500.0,,
+2021/22,Main,Other type of illness,179.0,530.0,3272.0,18.3
+2022/23,Main,Other type of illness,192.0,560.0,5055.0,26.3
+2023/24,Main,Other type of illness,146.0,430.0,3189.0,21.8
+2024/25,Main,Other type of illness,175.0,500.0,4226.0,24.1
+2025/26,Main,Other type of illness,233.0,660.0,5056.0,21.7

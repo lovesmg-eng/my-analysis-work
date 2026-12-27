@@ -1,0 +1,35 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+The warnings rose while injuries fell.
+
+The problem
+Injury counts tell us where harm has already happened. Dangerous occurrences are specified near miss events reported under RIDDOR, whether or not anyone was hurt, so they show where the next serious incident could come from. I looked at whether those warnings are rising or falling, and which categories drive them.
+
+Dataset source
+Health and Safety Executive RIDDO and RIDHIST datasets, published 19 November 2026, covering Great Britain from 2021/22 to 2025/26p.
+https://www.hse.gov.uk/statistics/assets/docs/riddo.xlsx
+https://www.hse.gov.uk/statistics/assets/docs/ridhist.xlsx
+
+Data preparation
+Annual totals, schedule parts and individual categories were kept separate so nothing was counted twice. Provisional and revised year labels were standardised, blank category counts were treated as none reported in line with the dataset guidance, and category counts were reconciled to the annual total in every year. Two groupings were defined for the analysis: release or escape events, and electrical events.
+
+KPIs
+Annual count, share of the annual total, year on year change, and each category contribution to the total increase. Injury counts from the same reporting system provide the lagging indicator comparison.
+
+Findings
+Dangerous occurrences rose 9.6% to 3,245 in 2025/26p, the highest count in five years and 12.2% above the previous three year average. Over the same year, reported non fatal employee injuries fell 2.7% to 58,298 and fatal injuries to workers eased from 128 to 126.
+Release or escape events made up 51.9% of all dangerous occurrences: harmful substances 820, biological agents 543 and flammable substances 321. Together they contributed 61.6% of the total increase of 284.
+Flammable substance releases saw the largest single rise, up 36.6% from 235 to 321. Electrical events rose 17.8% to 436. Lifting equipment collapse or failure remains the third largest category at 405, even though it eased slightly.
+
+Limitations
+The 2025/26 figures are provisional. Transport and offshore dangerous occurrences sit outside this dataset, workplaces enforced by the Office for Nuclear Regulation were removed from 2024/25, and changes in reporting behaviour can move counts without any change in underlying risk. The 2021/22 figures were also affected by the pandemic.
+
+Recommendation
+Track dangerous occurrences alongside injury rates, by category, every month. Where release, escape or electrical warnings rise while injuries fall, investigate containment, maintenance and reporting quality before treating the injury trend as good news. A rising warning count is a chance to act before someone is hurt.
+
+Does your organisation review near miss warnings with the same discipline as injury counts?
+
+Dataset source: Health and Safety Executive, RIDDO and RIDHIST datasets, hse.gov.uk, published 19 November 2026. Analysis by Emmanuel Chukwukereuba.
+
+#HealthAndSafety #DataAnalytics #HSE #RiskManagement #DataVisualisation

@@ -1,0 +1,507 @@
+year,Level,Industry,cases_k,rate,days_k,per_worker
+2001/02,All,All industries [Note 0],1127.0,3920.0,26684.0,1.17
+2003/04,All,All industries [Note 0],1090.0,3710.0,23984.0,1.03
+2004/05,All,All industries [Note 0],1007.0,3400.0,23227.0,0.98
+2005/06,All,All industries [Note 0],914.0,3070.0,19136.0,0.81
+2006/07,All,All industries [Note 0],1167.0,3890.0,24126.0,1.01
+2007/08,All,All industries [Note 0],1032.0,3390.0,22768.0,0.94
+2008/09,All,All industries [Note 0],1018.0,3330.0,21727.0,0.92
+2009/10,All,All industries [Note 0],1049.0,3480.0,19753.0,0.84
+2010/11,All,All industries [Note 0],983.0,3240.0,18701.0,0.79
+2011/12,All,All industries [Note 0],874.0,2880.0,18867.0,0.8
+2013/14,All,All industries [Note 0],1026.0,3280.0,20528.0,0.83
+2014/15,All,All industries [Note 0],978.0,3070.0,18919.0,0.75
+2015/16,All,All industries [Note 0],1017.0,3140.0,20732.0,0.81
+2016/17,All,All industries [Note 0],1042.0,3180.0,20903.0,0.81
+2017/18,All,All industries [Note 0],1065.0,3230.0,20912.0,0.8
+2018/19,All,All industries [Note 0],1055.0,3150.0,18512.0,0.7
+2019/20,All,All industries [Note 0],1323.0,3910.0,25484.0,0.96
+2020/21,All,All industries [Note 0],1369.0,4110.0,,
+2021/22,All,All industries [Note 0],1425.0,4260.0,23668.0,0.89
+2022/23,All,All industries [Note 0],1455.0,4270.0,28715.0,1.06
+2023/24,All,All industries [Note 0],1350.0,3950.0,22935.0,0.84
+2024/25,All,All industries [Note 0],1494.0,4290.0,28608.0,1.04
+2025/26,All,All industries [Note 0],1417.0,4030.0,28646.0,1.03
+2001/02,Section,"Agriculture, forestry and fishing",20.0,7200.0,,
+2003/04,Section,"Agriculture, forestry and fishing",12.0,4630.0,,
+2004/05,Section,"Agriculture, forestry and fishing",,,,
+2005/06,Section,"Agriculture, forestry and fishing",,,,
+2006/07,Section,"Agriculture, forestry and fishing",15.0,5190.0,,
+2007/08,Section,"Agriculture, forestry and fishing",,,,
+2008/09,Section,"Agriculture, forestry and fishing",,,,
+2009/10,Section,"Agriculture, forestry and fishing",,,,
+2010/11,Section,"Agriculture, forestry and fishing",16.0,4690.0,,
+2011/12,Section,"Agriculture, forestry and fishing",,,,
+2013/14,Section,"Agriculture, forestry and fishing",19.0,5040.0,,
+2014/15,Section,"Agriculture, forestry and fishing",,,,
+2015/16,Section,"Agriculture, forestry and fishing",18.0,4920.0,,
+2016/17,Section,"Agriculture, forestry and fishing",,,,
+2017/18,Section,"Agriculture, forestry and fishing",,,,
+2018/19,Section,"Agriculture, forestry and fishing",,,,
+2019/20,Section,"Agriculture, forestry and fishing",,,,
+2020/21,Section,"Agriculture, forestry and fishing",,,,
+2021/22,Section,"Agriculture, forestry and fishing",,,,
+2022/23,Section,"Agriculture, forestry and fishing",,,,
+2023/24,Section,"Agriculture, forestry and fishing",,,,
+2024/25,Section,"Agriculture, forestry and fishing",,,,
+2025/26,Section,"Agriculture, forestry and fishing",,,,
+2001/02,Section,Mining and quarrying,,,,
+2003/04,Section,Mining and quarrying,,,,
+2004/05,Section,Mining and quarrying,,,,
+2005/06,Section,Mining and quarrying,,,,
+2006/07,Section,Mining and quarrying,,,,
+2007/08,Section,Mining and quarrying,,,,
+2008/09,Section,Mining and quarrying,,,,
+2009/10,Section,Mining and quarrying,,,,
+2010/11,Section,Mining and quarrying,,,,
+2011/12,Section,Mining and quarrying,,,,
+2013/14,Section,Mining and quarrying,,,,
+2014/15,Section,Mining and quarrying,,,,
+2015/16,Section,Mining and quarrying,,,,
+2016/17,Section,Mining and quarrying,,,,
+2017/18,Section,Mining and quarrying,,,,
+2018/19,Section,Mining and quarrying,,,,
+2019/20,Section,Mining and quarrying,,,,
+2020/21,Section,Mining and quarrying,,,,
+2021/22,Section,Mining and quarrying,,,,
+2022/23,Section,Mining and quarrying,,,,
+2023/24,Section,Mining and quarrying,,,,
+2024/25,Section,Mining and quarrying,,,,
+2025/26,Section,Mining and quarrying,,,,
+2001/02,Section,Manufacturing,164.0,3760.0,4693.0,1.22
+2003/04,Section,Manufacturing,148.0,3850.0,3011.0,0.89
+2004/05,Section,Manufacturing,126.0,3360.0,2993.0,0.9
+2005/06,Section,Manufacturing,105.0,2860.0,1853.0,0.58
+2006/07,Section,Manufacturing,121.0,3320.0,2638.0,0.82
+2007/08,Section,Manufacturing,111.0,3130.0,2480.0,0.79
+2008/09,Section,Manufacturing,94.0,3140.0,1794.0,0.7
+2009/10,Section,Manufacturing,88.0,2970.0,1638.0,0.64
+2010/11,Section,Manufacturing,79.0,2670.0,1348.0,0.51
+2011/12,Section,Manufacturing,75.0,2590.0,2267.0,0.89
+2013/14,Section,Manufacturing,87.0,2880.0,2576.0,0.97
+2014/15,Section,Manufacturing,78.0,2560.0,2076.0,0.77
+2015/16,Section,Manufacturing,82.0,2640.0,1366.0,0.5
+2016/17,Section,Manufacturing,81.0,2670.0,1583.0,0.59
+2017/18,Section,Manufacturing,80.0,2720.0,1457.0,0.56
+2018/19,Section,Manufacturing,76.0,2490.0,1628.0,0.6
+2019/20,Section,Manufacturing,102.0,3410.0,2715.0,1.02
+2020/21,Section,Manufacturing,89.0,3120.0,,
+2021/22,Section,Manufacturing,90.0,3160.0,1498.0,0.59
+2022/23,Section,Manufacturing,101.0,3670.0,2757.0,1.15
+2023/24,Section,Manufacturing,95.0,3460.0,1128.0,0.47
+2024/25,Section,Manufacturing,106.0,3880.0,2755.0,1.17
+2025/26,Section,Manufacturing,95.0,3450.0,2403.0,1.01
+2001/02,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2003/04,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2004/05,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2005/06,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2006/07,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2007/08,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2008/09,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2009/10,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2010/11,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2011/12,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2013/14,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2014/15,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2015/16,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2016/17,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2017/18,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2018/19,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2019/20,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2020/21,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2021/22,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2022/23,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2023/24,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2024/25,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2025/26,Section,"Electricity, gas, steam and air conditioning supply",,,,
+2001/02,Section,"Water supply; sewerage, waste management and remediation activities",9.0,4960.0,,
+2003/04,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2004/05,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2005/06,Section,"Water supply; sewerage, waste management and remediation activities",13.0,5910.0,,
+2006/07,Section,"Water supply; sewerage, waste management and remediation activities",14.0,6480.0,,
+2007/08,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2008/09,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2009/10,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2010/11,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2011/12,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2013/14,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2014/15,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2015/16,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2016/17,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2017/18,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2018/19,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2019/20,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2020/21,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2021/22,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2022/23,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2023/24,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2024/25,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2025/26,Section,"Water supply; sewerage, waste management and remediation activities",,,,
+2001/02,Section,Construction,99.0,4450.0,2656.0,1.27
+2003/04,Section,Construction,105.0,4390.0,3096.0,1.39
+2004/05,Section,Construction,95.0,3800.0,2500.0,1.07
+2005/06,Section,Construction,94.0,3720.0,2590.0,1.1
+2006/07,Section,Construction,104.0,3950.0,2085.0,0.85
+2007/08,Section,Construction,97.0,3710.0,2094.0,0.86
+2008/09,Section,Construction,98.0,3730.0,2463.0,1.06
+2009/10,Section,Construction,84.0,3660.0,2503.0,1.22
+2010/11,Section,Construction,81.0,3600.0,1756.0,0.87
+2011/12,Section,Construction,57.0,2570.0,849.0,0.43
+2013/14,Section,Construction,76.0,3380.0,1743.0,0.83
+2014/15,Section,Construction,76.0,3410.0,1218.0,0.59
+2015/16,Section,Construction,84.0,3730.0,2312.0,1.1
+2016/17,Section,Construction,80.0,3470.0,2102.0,0.97
+2017/18,Section,Construction,83.0,3550.0,1756.0,0.81
+2018/19,Section,Construction,74.0,3170.0,905.0,0.41
+2019/20,Section,Construction,90.0,4080.0,2060.0,1.01
+2020/21,Section,Construction,61.0,2930.0,,
+2021/22,Section,Construction,86.0,4180.0,2253.0,1.19
+2022/23,Section,Construction,63.0,3030.0,2154.0,1.1
+2023/24,Section,Construction,87.0,4270.0,2200.0,1.18
+2024/25,Section,Construction,86.0,4080.0,962.0,0.51
+2025/26,Section,Construction,79.0,3810.0,1768.0,0.95
+2001/02,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,116.0,2680.0,1675.0,0.54
+2003/04,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,111.0,2410.0,2140.0,0.64
+2004/05,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,116.0,2520.0,2401.0,0.74
+2005/06,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,117.0,2610.0,2172.0,0.68
+2006/07,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,125.0,2870.0,2536.0,0.82
+2007/08,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,95.0,2120.0,1829.0,0.57
+2008/09,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,120.0,2760.0,2271.0,0.75
+2009/10,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,104.0,2500.0,1540.0,0.53
+2010/11,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,91.0,2140.0,1860.0,0.63
+2011/12,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,94.0,2220.0,1636.0,0.55
+2013/14,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,111.0,2630.0,1907.0,0.63
+2014/15,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,103.0,2420.0,2533.0,0.84
+2015/16,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,97.0,2270.0,1821.0,0.6
+2016/17,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,116.0,2710.0,1871.0,0.61
+2017/18,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,106.0,2380.0,2212.0,0.69
+2018/19,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,123.0,2870.0,1840.0,0.6
+2019/20,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,125.0,3070.0,2578.0,0.88
+2020/21,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,140.0,3440.0,,
+2021/22,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,139.0,3670.0,2231.0,0.82
+2022/23,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,119.0,3110.0,1672.0,0.61
+2023/24,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,114.0,3210.0,2051.0,0.82
+2024/25,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,162.0,4210.0,3431.0,1.25
+2025/26,Section,Wholesale and retail trade; repair of motor vehicles and motorcycles,139.0,3800.0,3383.0,1.26
+2001/02,Section,Transportation and storage,73.0,4620.0,2127.0,1.46
+2003/04,Section,Transportation and storage,72.0,4530.0,2246.0,1.56
+2004/05,Section,Transportation and storage,54.0,3380.0,1484.0,1.02
+2005/06,Section,Transportation and storage,59.0,3650.0,2502.0,1.7
+2006/07,Section,Transportation and storage,60.0,3710.0,2112.0,1.43
+2007/08,Section,Transportation and storage,69.0,4100.0,1834.0,1.2
+2008/09,Section,Transportation and storage,63.0,3870.0,1935.0,1.36
+2009/10,Section,Transportation and storage,54.0,3490.0,1166.0,0.86
+2010/11,Section,Transportation and storage,60.0,4010.0,1637.0,1.24
+2011/12,Section,Transportation and storage,41.0,2760.0,1585.0,1.2
+2013/14,Section,Transportation and storage,49.0,3220.0,1582.0,1.16
+2014/15,Section,Transportation and storage,62.0,4040.0,1142.0,0.84
+2015/16,Section,Transportation and storage,48.0,2930.0,1380.0,0.93
+2016/17,Section,Transportation and storage,44.0,2760.0,911.0,0.64
+2017/18,Section,Transportation and storage,64.0,3820.0,1576.0,1.05
+2018/19,Section,Transportation and storage,38.0,2390.0,721.0,0.51
+2019/20,Section,Transportation and storage,56.0,3380.0,1763.0,1.22
+2020/21,Section,Transportation and storage,38.0,2460.0,,
+2021/22,Section,Transportation and storage,54.0,3370.0,1280.0,0.93
+2022/23,Section,Transportation and storage,85.0,4700.0,2057.0,1.3
+2023/24,Section,Transportation and storage,68.0,3870.0,2056.0,1.35
+2024/25,Section,Transportation and storage,49.0,2840.0,2023.0,1.35
+2025/26,Section,Transportation and storage,74.0,4660.0,1772.0,1.29
+2001/02,Section,Accommodation and food service activities,31.0,2370.0,782.0,0.98
+2003/04,Section,Accommodation and food service activities,37.0,2680.0,937.0,1.05
+2004/05,Section,Accommodation and food service activities,25.0,1830.0,408.0,0.45
+2005/06,Section,Accommodation and food service activities,27.0,2070.0,626.0,0.76
+2006/07,Section,Accommodation and food service activities,34.0,2460.0,713.0,0.79
+2007/08,Section,Accommodation and food service activities,25.0,1820.0,486.0,0.54
+2008/09,Section,Accommodation and food service activities,35.0,2430.0,630.0,0.7
+2009/10,Section,Accommodation and food service activities,31.0,2030.0,486.0,0.51
+2010/11,Section,Accommodation and food service activities,30.0,1890.0,,
+2011/12,Section,Accommodation and food service activities,23.0,1480.0,413.0,0.43
+2013/14,Section,Accommodation and food service activities,33.0,1910.0,338.0,0.31
+2014/15,Section,Accommodation and food service activities,35.0,1990.0,643.0,0.57
+2015/16,Section,Accommodation and food service activities,39.0,2180.0,576.0,0.5
+2016/17,Section,Accommodation and food service activities,37.0,2010.0,,
+2017/18,Section,Accommodation and food service activities,44.0,2380.0,1236.0,1.06
+2018/19,Section,Accommodation and food service activities,41.0,2160.0,667.0,0.54
+2019/20,Section,Accommodation and food service activities,65.0,3390.0,1148.0,0.94
+2020/21,Section,Accommodation and food service activities,41.0,2650.0,,
+2021/22,Section,Accommodation and food service activities,72.0,4270.0,655.0,0.63
+2022/23,Section,Accommodation and food service activities,,,,
+2023/24,Section,Accommodation and food service activities,51.0,2960.0,,
+2024/25,Section,Accommodation and food service activities,54.0,2820.0,531.0,0.45
+2025/26,Section,Accommodation and food service activities,55.0,3000.0,1075.0,0.97
+2001/02,Section,Information and communication,44.0,3570.0,365.0,0.35
+2003/04,Section,Information and communication,40.0,3340.0,631.0,0.6
+2004/05,Section,Information and communication,35.0,2920.0,806.0,0.78
+2005/06,Section,Information and communication,30.0,2550.0,732.0,0.72
+2006/07,Section,Information and communication,57.0,4690.0,449.0,0.42
+2007/08,Section,Information and communication,32.0,2710.0,466.0,0.45
+2008/09,Section,Information and communication,38.0,3620.0,451.0,0.5
+2009/10,Section,Information and communication,36.0,3340.0,690.0,0.76
+2010/11,Section,Information and communication,34.0,2970.0,484.0,0.49
+2011/12,Section,Information and communication,34.0,2870.0,674.0,0.66
+2013/14,Section,Information and communication,29.0,2430.0,654.0,0.62
+2014/15,Section,Information and communication,25.0,1960.0,,
+2015/16,Section,Information and communication,29.0,2350.0,,
+2016/17,Section,Information and communication,29.0,2080.0,,
+2017/18,Section,Information and communication,30.0,2200.0,,
+2018/19,Section,Information and communication,32.0,2340.0,,
+2019/20,Section,Information and communication,50.0,3220.0,478.0,0.35
+2020/21,Section,Information and communication,38.0,2330.0,,
+2021/22,Section,Information and communication,51.0,2980.0,,
+2022/23,Section,Information and communication,55.0,3080.0,,
+2023/24,Section,Information and communication,63.0,3580.0,,
+2024/25,Section,Information and communication,90.0,5310.0,409.0,0.28
+2025/26,Section,Information and communication,49.0,2690.0,503.0,0.32
+2001/02,Section,Financial and insurance activities,51.0,3930.0,1037.0,0.99
+2003/04,Section,Financial and insurance activities,39.0,3040.0,936.0,0.9
+2004/05,Section,Financial and insurance activities,46.0,3600.0,1322.0,1.28
+2005/06,Section,Financial and insurance activities,40.0,3020.0,545.0,0.51
+2006/07,Section,Financial and insurance activities,40.0,3090.0,1162.0,1.07
+2007/08,Section,Financial and insurance activities,37.0,2750.0,1162.0,1.03
+2008/09,Section,Financial and insurance activities,36.0,2750.0,683.0,0.63
+2009/10,Section,Financial and insurance activities,41.0,3210.0,920.0,0.87
+2010/11,Section,Financial and insurance activities,25.0,2030.0,816.0,0.78
+2011/12,Section,Financial and insurance activities,37.0,2980.0,737.0,0.7
+2013/14,Section,Financial and insurance activities,33.0,2700.0,779.0,0.74
+2014/15,Section,Financial and insurance activities,31.0,2540.0,696.0,0.67
+2015/16,Section,Financial and insurance activities,41.0,3110.0,1177.0,1.05
+2016/17,Section,Financial and insurance activities,37.0,2890.0,641.0,0.59
+2017/18,Section,Financial and insurance activities,35.0,2760.0,1053.0,0.94
+2018/19,Section,Financial and insurance activities,39.0,2960.0,1156.0,1.02
+2019/20,Section,Financial and insurance activities,45.0,3490.0,815.0,0.75
+2020/21,Section,Financial and insurance activities,55.0,3650.0,,
+2021/22,Section,Financial and insurance activities,46.0,3260.0,429.0,0.36
+2022/23,Section,Financial and insurance activities,40.0,2830.0,,
+2023/24,Section,Financial and insurance activities,59.0,3660.0,,
+2024/25,Section,Financial and insurance activities,65.0,4470.0,1518.0,1.25
+2025/26,Section,Financial and insurance activities,47.0,3150.0,665.0,0.51
+2001/02,Section,Real estate activities,,,,
+2003/04,Section,Real estate activities,,,,
+2004/05,Section,Real estate activities,,,,
+2005/06,Section,Real estate activities,,,,
+2006/07,Section,Real estate activities,,,,
+2007/08,Section,Real estate activities,,,,
+2008/09,Section,Real estate activities,,,,
+2009/10,Section,Real estate activities,,,,
+2010/11,Section,Real estate activities,,,,
+2011/12,Section,Real estate activities,,,,
+2013/14,Section,Real estate activities,,,,
+2014/15,Section,Real estate activities,,,,
+2015/16,Section,Real estate activities,,,,
+2016/17,Section,Real estate activities,,,,
+2017/18,Section,Real estate activities,,,,
+2018/19,Section,Real estate activities,,,,
+2019/20,Section,Real estate activities,,,,
+2020/21,Section,Real estate activities,,,,
+2021/22,Section,Real estate activities,,,,
+2022/23,Section,Real estate activities,,,,
+2023/24,Section,Real estate activities,,,,
+2024/25,Section,Real estate activities,,,,
+2025/26,Section,Real estate activities,,,,
+2001/02,Section,"Professional, scientific and technical activities",45.0,3030.0,805.0,0.64
+2003/04,Section,"Professional, scientific and technical activities",40.0,2640.0,318.0,0.25
+2004/05,Section,"Professional, scientific and technical activities",50.0,3360.0,538.0,0.43
+2005/06,Section,"Professional, scientific and technical activities",33.0,2140.0,238.0,0.18
+2006/07,Section,"Professional, scientific and technical activities",46.0,2860.0,696.0,0.51
+2007/08,Section,"Professional, scientific and technical activities",50.0,3020.0,588.0,0.41
+2008/09,Section,"Professional, scientific and technical activities",47.0,2370.0,747.0,0.46
+2009/10,Section,"Professional, scientific and technical activities",50.0,2500.0,581.0,0.35
+2010/11,Section,"Professional, scientific and technical activities",46.0,2360.0,326.0,0.2
+2011/12,Section,"Professional, scientific and technical activities",44.0,2210.0,786.0,0.48
+2013/14,Section,"Professional, scientific and technical activities",62.0,2750.0,489.0,0.26
+2014/15,Section,"Professional, scientific and technical activities",53.0,2300.0,733.0,0.38
+2015/16,Section,"Professional, scientific and technical activities",53.0,2290.0,656.0,0.34
+2016/17,Section,"Professional, scientific and technical activities",66.0,2740.0,1453.0,0.72
+2017/18,Section,"Professional, scientific and technical activities",47.0,1890.0,853.0,0.41
+2018/19,Section,"Professional, scientific and technical activities",69.0,2710.0,862.0,0.4
+2019/20,Section,"Professional, scientific and technical activities",80.0,2950.0,663.0,0.29
+2020/21,Section,"Professional, scientific and technical activities",90.0,3180.0,,
+2021/22,Section,"Professional, scientific and technical activities",90.0,3170.0,987.0,0.41
+2022/23,Section,"Professional, scientific and technical activities",131.0,4370.0,2779.0,1.1
+2023/24,Section,"Professional, scientific and technical activities",88.0,2800.0,984.0,0.37
+2024/25,Section,"Professional, scientific and technical activities",119.0,3880.0,1381.0,0.54
+2025/26,Section,"Professional, scientific and technical activities",92.0,3060.0,786.0,0.31
+2001/02,Section,Administrative and support service activities,39.0,3180.0,789.0,0.82
+2003/04,Section,Administrative and support service activities,46.0,4020.0,654.0,0.73
+2004/05,Section,Administrative and support service activities,28.0,2400.0,525.0,0.56
+2005/06,Section,Administrative and support service activities,27.0,2350.0,274.0,0.31
+2006/07,Section,Administrative and support service activities,42.0,3560.0,1032.0,1.12
+2007/08,Section,Administrative and support service activities,36.0,2890.0,653.0,0.67
+2008/09,Section,Administrative and support service activities,48.0,3410.0,794.0,0.76
+2009/10,Section,Administrative and support service activities,42.0,2960.0,526.0,0.5
+2010/11,Section,Administrative and support service activities,42.0,3010.0,794.0,0.78
+2011/12,Section,Administrative and support service activities,36.0,2440.0,790.0,0.73
+2013/14,Section,Administrative and support service activities,47.0,3160.0,1127.0,1.03
+2014/15,Section,Administrative and support service activities,43.0,2850.0,550.0,0.49
+2015/16,Section,Administrative and support service activities,39.0,2430.0,597.0,0.49
+2016/17,Section,Administrative and support service activities,46.0,2850.0,833.0,0.71
+2017/18,Section,Administrative and support service activities,41.0,2630.0,451.0,0.37
+2018/19,Section,Administrative and support service activities,53.0,3380.0,913.0,0.77
+2019/20,Section,Administrative and support service activities,57.0,3560.0,1398.0,1.18
+2020/21,Section,Administrative and support service activities,58.0,3870.0,,
+2021/22,Section,Administrative and support service activities,68.0,4730.0,1262.0,1.15
+2022/23,Section,Administrative and support service activities,59.0,3970.0,,
+2023/24,Section,Administrative and support service activities,55.0,3750.0,,
+2024/25,Section,Administrative and support service activities,59.0,3690.0,585.0,0.5
+2025/26,Section,Administrative and support service activities,45.0,2910.0,1520.0,1.31
+2001/02,Section,Public administration and defence; compulsory social security,104.0,5720.0,3291.0,2.16
+2003/04,Section,Public administration and defence; compulsory social security,89.0,4670.0,3061.0,1.89
+2004/05,Section,Public administration and defence; compulsory social security,86.0,4310.0,2878.0,1.71
+2005/06,Section,Public administration and defence; compulsory social security,74.0,3560.0,1693.0,0.97
+2006/07,Section,Public administration and defence; compulsory social security,98.0,4740.0,2650.0,1.55
+2007/08,Section,Public administration and defence; compulsory social security,119.0,5680.0,2659.0,1.51
+2008/09,Section,Public administration and defence; compulsory social security,80.0,4040.0,2044.0,1.22
+2009/10,Section,Public administration and defence; compulsory social security,92.0,4780.0,2131.0,1.31
+2010/11,Section,Public administration and defence; compulsory social security,70.0,3650.0,1885.0,1.2
+2011/12,Section,Public administration and defence; compulsory social security,70.0,3730.0,1308.0,0.83
+2013/14,Section,Public administration and defence; compulsory social security,94.0,5080.0,2068.0,1.33
+2014/15,Section,Public administration and defence; compulsory social security,69.0,3690.0,1062.0,0.68
+2015/16,Section,Public administration and defence; compulsory social security,74.0,3870.0,2135.0,1.36
+2016/17,Section,Public administration and defence; compulsory social security,87.0,4420.0,1875.0,1.13
+2017/18,Section,Public administration and defence; compulsory social security,97.0,4590.0,2334.0,1.32
+2018/19,Section,Public administration and defence; compulsory social security,109.0,5180.0,2769.0,1.57
+2019/20,Section,Public administration and defence; compulsory social security,113.0,5150.0,2407.0,1.32
+2020/21,Section,Public administration and defence; compulsory social security,132.0,5530.0,,
+2021/22,Section,Public administration and defence; compulsory social security,151.0,5900.0,2514.0,1.18
+2022/23,Section,Public administration and defence; compulsory social security,144.0,5060.0,3148.0,1.32
+2023/24,Section,Public administration and defence; compulsory social security,166.0,6400.0,4680.0,2.18
+2024/25,Section,Public administration and defence; compulsory social security,147.0,5210.0,4111.0,1.73
+2025/26,Section,Public administration and defence; compulsory social security,142.0,4440.0,3192.0,1.19
+2001/02,Section,Education,121.0,5220.0,2176.0,1.36
+2003/04,Section,Education,112.0,4290.0,1838.0,1.03
+2004/05,Section,Education,103.0,3850.0,1399.0,0.75
+2005/06,Section,Education,76.0,2780.0,1729.0,0.92
+2006/07,Section,Education,120.0,4380.0,2362.0,1.25
+2007/08,Section,Education,101.0,3600.0,2546.0,1.33
+2008/09,Section,Education,98.0,3200.0,1931.0,0.92
+2009/10,Section,Education,139.0,4300.0,2066.0,0.94
+2010/11,Section,Education,123.0,3750.0,1831.0,0.83
+2011/12,Section,Education,108.0,3320.0,1757.0,0.8
+2013/14,Section,Education,117.0,3530.0,1774.0,0.78
+2014/15,Section,Education,113.0,3270.0,1349.0,0.57
+2015/16,Section,Education,142.0,4070.0,2741.0,1.13
+2016/17,Section,Education,123.0,3540.0,1892.0,0.77
+2017/18,Section,Education,133.0,3900.0,1952.0,0.81
+2018/19,Section,Education,132.0,3700.0,1743.0,0.69
+2019/20,Section,Education,156.0,4250.0,2065.0,0.8
+2020/21,Section,Education,186.0,5120.0,,
+2021/22,Section,Education,153.0,4330.0,2423.0,0.94
+2022/23,Section,Education,193.0,5440.0,3186.0,1.25
+2023/24,Section,Education,171.0,4770.0,2140.0,0.83
+2024/25,Section,Education,169.0,4630.0,3172.0,1.21
+2025/26,Section,Education,180.0,4730.0,2914.0,1.05
+2001/02,Section,Human health and social work activities,151.0,4810.0,4128.0,1.83
+2003/04,Section,Human health and social work activities,164.0,4830.0,3193.0,1.31
+2004/05,Section,Human health and social work activities,169.0,4840.0,3917.0,1.52
+2005/06,Section,Human health and social work activities,152.0,4170.0,2834.0,1.06
+2006/07,Section,Human health and social work activities,206.0,5770.0,4046.0,1.58
+2007/08,Section,Human health and social work activities,174.0,4810.0,4389.0,1.66
+2008/09,Section,Human health and social work activities,188.0,4910.0,4295.0,1.52
+2009/10,Section,Human health and social work activities,189.0,4840.0,3692.0,1.3
+2010/11,Section,Human health and social work activities,202.0,4960.0,3910.0,1.32
+2011/12,Section,Human health and social work activities,172.0,4350.0,4664.0,1.63
+2013/14,Section,Human health and social work activities,194.0,4720.0,4079.0,1.35
+2014/15,Section,Human health and social work activities,194.0,4560.0,5030.0,1.59
+2015/16,Section,Human health and social work activities,186.0,4430.0,3577.0,1.13
+2016/17,Section,Human health and social work activities,195.0,4500.0,4630.0,1.44
+2017/18,Section,Human health and social work activities,195.0,4550.0,3411.0,1.07
+2018/19,Section,Human health and social work activities,173.0,3860.0,3639.0,1.09
+2019/20,Section,Human health and social work activities,272.0,5860.0,5427.0,1.57
+2020/21,Section,Human health and social work activities,330.0,7380.0,,
+2021/22,Section,Human health and social work activities,326.0,6840.0,6430.0,1.8
+2022/23,Section,Human health and social work activities,296.0,6610.0,6625.0,1.93
+2023/24,Section,Human health and social work activities,220.0,4540.0,3463.0,0.93
+2024/25,Section,Human health and social work activities,250.0,5150.0,5463.0,1.46
+2025/26,Section,Human health and social work activities,281.0,5660.0,6024.0,1.58
+2001/02,Section,"Arts, entertainment and recreation",22.0,3210.0,150.0,0.31
+2003/04,Section,"Arts, entertainment and recreation",26.0,3520.0,580.0,1.17
+2004/05,Section,"Arts, entertainment and recreation",21.0,2890.0,396.0,0.79
+2005/06,Section,"Arts, entertainment and recreation",20.0,2770.0,,
+2006/07,Section,"Arts, entertainment and recreation",28.0,3730.0,424.0,0.82
+2007/08,Section,"Arts, entertainment and recreation",28.0,3580.0,388.0,0.74
+2008/09,Section,"Arts, entertainment and recreation",21.0,2730.0,,
+2009/10,Section,"Arts, entertainment and recreation",27.0,3320.0,578.0,1.07
+2010/11,Section,"Arts, entertainment and recreation",22.0,2850.0,,
+2011/12,Section,"Arts, entertainment and recreation",14.0,1790.0,,
+2013/14,Section,"Arts, entertainment and recreation",26.0,3260.0,,
+2014/15,Section,"Arts, entertainment and recreation",24.0,2760.0,,
+2015/16,Section,"Arts, entertainment and recreation",22.0,2520.0,,
+2016/17,Section,"Arts, entertainment and recreation",25.0,2940.0,,
+2017/18,Section,"Arts, entertainment and recreation",25.0,2900.0,,
+2018/19,Section,"Arts, entertainment and recreation",30.0,3120.0,,
+2019/20,Section,"Arts, entertainment and recreation",33.0,3510.0,,
+2020/21,Section,"Arts, entertainment and recreation",24.0,2800.0,,
+2021/22,Section,"Arts, entertainment and recreation",,,,
+2022/23,Section,"Arts, entertainment and recreation",54.0,5870.0,,
+2023/24,Section,"Arts, entertainment and recreation",,,,
+2024/25,Section,"Arts, entertainment and recreation",32.0,3290.0,,
+2025/26,Section,"Arts, entertainment and recreation",41.0,3820.0,560.0,0.78
+2001/02,Section,Other service activities,17.0,2740.0,163.0,0.36
+2003/04,Section,Other service activities,22.0,3280.0,330.0,0.66
+2004/05,Section,Other service activities,21.0,3090.0,588.0,1.22
+2005/06,Section,Other service activities,23.0,3360.0,409.0,0.83
+2006/07,Section,Other service activities,28.0,3940.0,373.0,0.74
+2007/08,Section,Other service activities,25.0,3600.0,,
+2008/09,Section,Other service activities,26.0,3230.0,777.0,1.29
+2009/10,Section,Other service activities,29.0,3760.0,,
+2010/11,Section,Other service activities,29.0,3680.0,428.0,0.73
+2011/12,Section,Other service activities,23.0,2860.0,,
+2013/14,Section,Other service activities,24.0,2800.0,,
+2014/15,Section,Other service activities,31.0,3370.0,,
+2015/16,Section,Other service activities,35.0,3860.0,,
+2016/17,Section,Other service activities,27.0,2980.0,,
+2017/18,Section,Other service activities,33.0,3470.0,,
+2018/19,Section,Other service activities,23.0,2350.0,,
+2019/20,Section,Other service activities,35.0,3780.0,,
+2020/21,Section,Other service activities,39.0,4120.0,,
+2021/22,Section,Other service activities,35.0,3870.0,,
+2022/23,Section,Other service activities,,,,
+2023/24,Section,Other service activities,45.0,4600.0,,
+2024/25,Section,Other service activities,46.0,4940.0,963.0,1.41
+2025/26,Section,Other service activities,43.0,4420.0,618.0,0.85
+2001/02,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2003/04,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2004/05,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2005/06,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2006/07,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2007/08,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2008/09,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2009/10,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2010/11,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2011/12,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2013/14,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2014/15,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2015/16,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2016/17,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2017/18,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2018/19,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2019/20,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2020/21,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2021/22,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2022/23,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2023/24,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2024/25,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2025/26,Section,Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use,,,,
+2001/02,Section,Activities of extraterritorial organisations and bodies,,,,
+2003/04,Section,Activities of extraterritorial organisations and bodies,,,,
+2004/05,Section,Activities of extraterritorial organisations and bodies,,,,
+2005/06,Section,Activities of extraterritorial organisations and bodies,,,,
+2006/07,Section,Activities of extraterritorial organisations and bodies,,,,
+2007/08,Section,Activities of extraterritorial organisations and bodies,,,,
+2008/09,Section,Activities of extraterritorial organisations and bodies,,,,
+2009/10,Section,Activities of extraterritorial organisations and bodies,,,,
+2010/11,Section,Activities of extraterritorial organisations and bodies,,,,
+2011/12,Section,Activities of extraterritorial organisations and bodies,,,,
+2013/14,Section,Activities of extraterritorial organisations and bodies,,,,
+2014/15,Section,Activities of extraterritorial organisations and bodies,,,,
+2015/16,Section,Activities of extraterritorial organisations and bodies,,,,
+2016/17,Section,Activities of extraterritorial organisations and bodies,,,,
+2017/18,Section,Activities of extraterritorial organisations and bodies,,,,
+2018/19,Section,Activities of extraterritorial organisations and bodies,,,,
+2019/20,Section,Activities of extraterritorial organisations and bodies,,,,
+2020/21,Section,Activities of extraterritorial organisations and bodies,,,,
+2021/22,Section,Activities of extraterritorial organisations and bodies,,,,
+2022/23,Section,Activities of extraterritorial organisations and bodies,,,,
+2023/24,Section,Activities of extraterritorial organisations and bodies,,,,
+2024/25,Section,Activities of extraterritorial organisations and bodies,,,,
+2025/26,Section,Activities of extraterritorial organisations and bodies,,,,

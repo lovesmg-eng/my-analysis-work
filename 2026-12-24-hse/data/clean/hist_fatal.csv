@@ -1,0 +1,367 @@
+year,industry,fatal_workers,fatal_rate_per_100k
+1974,All industries,,
+1975,All industries,,
+1976,All industries,,
+1977,All industries,,
+1978,All industries,,
+1979,All industries,,
+1980,All industries,,
+1981,All industries,495.0,2.1
+1982,All industries,520.0,2.3
+1983,All industries,513.0,2.3
+1984,All industries,498.0,2.1
+1985,All industries,471.0,2.0
+1986/87,All industries,407.0,1.7
+1987/88,All industries,445.0,1.9
+1988/89,All industries,609.0,2.4
+1989/90,All industries,475.0,1.9
+1990/91,All industries,433.0,1.7
+1991/92,All industries,368.0,1.5
+1992/93,All industries,339.0,1.4
+1993/94,All industries,296.0,1.3
+1994/95,All industries,272.0,1.1
+1995/96,All industries,258.0,1.1
+1996/97,All industries,287.0,1.1
+1997/98,All industries,274.0,1.0
+1998/99,All industries,253.0,0.9
+1999/00,All industries,220.0,0.8
+2000/01,All industries,292.0,1.1
+2001/02,All industries,251.0,0.9
+2002/03,All industries,227.0,0.8
+2003/04,All industries,236.0,0.8
+2004/05,All industries,223.0,0.78
+2005/06,All industries,217.0,0.75
+2006/07,All industries,247.0,0.84
+2007/08,All industries,233.0,0.79
+2008/09,All industries,179.0,0.6
+2009/10,All industries,147.0,0.5
+2010/11,All industries,175.0,0.6
+2011/12,All industries,171.0,0.58
+2012/13,All industries,150.0,0.5
+2013/14,All industries,136.0,0.45
+2014/15,All industries,142.0,0.46
+2015/16,All industries,147.0,0.47
+2016/17,All industries,135.0,0.42
+2017/18,All industries,141.0,0.44
+2018/19,All industries,149.0,0.46
+2019/20,All industries,113.0,0.34
+2020/21,All industries,145.0,0.44
+2021/22,All industries,123.0,0.38
+2022/23,All industries,136.0,0.41
+2023/24,All industries,138.0,0.42
+2024/25,All industries,128.0,0.38
+2025/26,All industries,126.0,0.37
+1974,Agriculture,,
+1975,Agriculture,,
+1976,Agriculture,,
+1977,Agriculture,,
+1978,Agriculture,,
+1979,Agriculture,,
+1980,Agriculture,,
+1981,"Agriculture, forestry and fishing",57.0,9.5
+1982,"Agriculture, forestry and fishing",49.0,8.3
+1983,"Agriculture, forestry and fishing",55.0,9.4
+1984,"Agriculture, forestry and fishing",54.0,9.3
+1985,"Agriculture, forestry and fishing",64.0,11.1
+1986/87,"Agriculture, forestry and fishing",44.0,7.9
+1987/88,"Agriculture, forestry and fishing",52.0,9.4
+1988/89,"Agriculture, forestry and fishing",46.0,8.5
+1989/90,"Agriculture, forestry and fishing",53.0,10.0
+1990/91,"Agriculture, forestry and fishing",52.0,9.9
+1991/92,"Agriculture, forestry and fishing",50.0,9.7
+1992/93,"Agriculture, forestry and fishing",40.0,7.5
+1993/94,"Agriculture, forestry and fishing",38.0,7.3
+1994/95,"Agriculture, forestry and fishing",46.0,8.5
+1995/96,"Agriculture, forestry and fishing",40.0,8.0
+1996/97,"Agriculture, forestry and fishing",55.0,10.8
+1997/98,"Agriculture, forestry and fishing",40.0,7.6
+1998/99,"Agriculture, forestry and fishing",46.0,9.3
+1999/00,"Agriculture, forestry and fishing",36.0,7.7
+2000/01,"Agriculture, forestry and fishing",46.0,10.2
+2001/02,"Agriculture, forestry and fishing",39.0,9.2
+2002/03,"Agriculture, forestry and fishing",35.0,9.3
+2003/04,"Agriculture, forestry and fishing",44.0,10.5
+2004/05,"Agriculture, forestry and fishing",37.0,12.8
+2005/06,"Agriculture, forestry and fishing",33.0,11.87
+2006/07,"Agriculture, forestry and fishing",33.0,11.53
+2007/08,"Agriculture, forestry and fishing",46.0,15.84
+2008/09,"Agriculture, forestry and fishing",25.0,7.46
+2009/10,"Agriculture, forestry and fishing",39.0,12.28
+2010/11,"Agriculture, forestry and fishing",34.0,9.77
+2011/12,"Agriculture, forestry and fishing",35.0,10.23
+2012/13,"Agriculture, forestry and fishing",31.0,9.4
+2013/14,"Agriculture, forestry and fishing",27.0,8.68
+2014/15,"Agriculture, forestry and fishing",32.0,8.84
+2015/16,"Agriculture, forestry and fishing",27.0,7.72
+2016/17,"Agriculture, forestry and fishing",26.0,7.31
+2017/18,"Agriculture, forestry and fishing",29.0,8.39
+2018/19,"Agriculture, forestry and fishing",32.0,9.21
+2019/20,"Agriculture, forestry and fishing",21.0,6.26
+2020/21,"Agriculture, forestry and fishing",34.0,11.38
+2021/22,"Agriculture, forestry and fishing",23.0,8.38
+2022/23,"Agriculture, forestry and fishing",21.0,7.87
+2023/24,"Agriculture, forestry and fishing",24.0,7.84
+2024/25,"Agriculture, forestry and fishing",23.0,8.23
+2025/26,"Agriculture, forestry and fishing",22.0,8.09
+1974,Manufacturing,,
+1975,Manufacturing,,
+1976,Manufacturing,,
+1977,Manufacturing,,
+1978,Manufacturing,,
+1979,Manufacturing,,
+1980,Manufacturing,,
+1981,Manufacturing,129.0,2.0
+1982,Manufacturing,139.0,2.4
+1983,Manufacturing,127.0,2.3
+1984,Manufacturing,147.0,2.7
+1985,Manufacturing,124.0,2.3
+1986/87,Manufacturing,110.0,2.0
+1987/88,Manufacturing,104.0,1.9
+1988/89,Manufacturing,101.0,1.8
+1989/90,Manufacturing,115.0,2.1
+1990/91,Manufacturing,98.0,1.9
+1991/92,Manufacturing,71.0,1.6
+1992/93,Manufacturing,56.0,1.4
+1993/94,Manufacturing,62.0,1.6
+1994/95,Manufacturing,54.0,1.3
+1995/96,Manufacturing,43.0,1.1
+1996/97,Manufacturing,59.0,1.4
+1997/98,Manufacturing,61.0,1.4
+1998/99,Manufacturing,69.0,1.6
+1999/00,Manufacturing,41.0,1.0
+2000/01,Manufacturing,50.0,1.2
+2001/02,Manufacturing,43.0,1.2
+2002/03,Manufacturing,42.0,1.2
+2003/04,Manufacturing,25.0,0.8
+2004/05,Manufacturing,41.0,1.12
+2005/06,Manufacturing,39.0,1.1
+2006/07,Manufacturing,35.0,1.0
+2007/08,Manufacturing,29.0,0.83
+2008/09,Manufacturing,29.0,0.88
+2009/10,Manufacturing,24.0,0.86
+2010/11,Manufacturing,28.0,0.99
+2011/12,Manufacturing,30.0,1.07
+2012/13,Manufacturing,21.0,0.74
+2013/14,Manufacturing,15.0,0.53
+2014/15,Manufacturing,18.0,0.62
+2015/16,Manufacturing,28.0,0.96
+2016/17,Manufacturing,18.0,0.63
+2017/18,Manufacturing,15.0,0.52
+2018/19,Manufacturing,26.0,0.92
+2019/20,Manufacturing,13.0,0.45
+2020/21,Manufacturing,19.0,0.69
+2021/22,Manufacturing,22.0,0.81
+2022/23,Manufacturing,15.0,0.57
+2023/24,Manufacturing,16.0,0.64
+2024/25,Manufacturing,11.0,0.42
+2025/26,Manufacturing,18.0,0.7
+1974,Construction,,
+1975,Construction,,
+1976,Construction,,
+1977,Construction,,
+1978,Construction,,
+1979,Construction,,
+1980,Construction,,
+1981,Construction,116.0,7.9
+1982,Construction,118.0,8.2
+1983,Construction,140.0,9.8
+1984,Construction,117.0,7.9
+1985,Construction,126.0,8.6
+1986/87,Construction,125.0,8.6
+1987/88,Construction,143.0,9.3
+1988/89,Construction,137.0,8.5
+1989/90,Construction,154.0,8.6
+1990/91,Construction,124.0,7.1
+1991/92,Construction,100.0,6.2
+1992/93,Construction,96.0,5.9
+1993/94,Construction,91.0,5.7
+1994/95,Construction,83.0,5.1
+1995/96,Construction,79.0,5.0
+1996/97,Construction,90.0,5.6
+1997/98,Construction,80.0,4.6
+1998/99,Construction,65.0,3.8
+1999/00,Construction,81.0,4.7
+2000/01,Construction,105.0,6.0
+2001/02,Construction,80.0,4.3
+2002/03,Construction,70.0,3.8
+2003/04,Construction,71.0,3.8
+2004/05,Construction,69.0,2.95
+2005/06,Construction,60.0,2.49
+2006/07,Construction,79.0,3.19
+2007/08,Construction,72.0,2.87
+2008/09,Construction,52.0,2.04
+2009/10,Construction,41.0,1.79
+2010/11,Construction,50.0,2.31
+2011/12,Construction,48.0,2.25
+2012/13,Construction,40.0,1.94
+2013/14,Construction,44.0,2.07
+2014/15,Construction,35.0,1.63
+2015/16,Construction,47.0,2.12
+2016/17,Construction,31.0,1.42
+2017/18,Construction,37.0,1.6
+2018/19,Construction,31.0,1.36
+2019/20,Construction,42.0,1.82
+2020/21,Construction,40.0,1.91
+2021/22,Construction,29.0,1.42
+2022/23,Construction,47.0,2.2
+2023/24,Construction,50.0,2.38
+2024/25,Construction,35.0,1.66
+2025/26,Construction,25.0,1.23
+1974,Service industries,,
+1975,Service industries,,
+1976,Service industries,,
+1977,Service industries,,
+1978,Service industries,,
+1979,Service industries,,
+1980,Service industries,,
+1981,Service industries,112.0,0.8
+1982,Service industries,123.0,0.9
+1983,Service industries,118.0,0.8
+1984,Service industries,118.0,0.8
+1985,Service industries,104.0,0.7
+1986/87,Service industries,88.0,0.6
+1987/88,Service industries,104.0,0.7
+1988/89,Service industries,119.0,0.7
+1989/90,Service industries,122.0,0.7
+1990/91,Service industries,132.0,0.7
+1991/92,Service industries,111.0,0.6
+1992/93,Service industries,118.0,0.7
+1993/94,Service industries,88.0,0.5
+1994/95,Service industries,84.0,0.4
+1995/96,Service industries,78.0,0.4
+1996/97,Service industries,74.0,0.4
+1997/98,Service industries,75.0,0.4
+1998/99,Service industries,62.0,0.3
+1999/00,Service industries,55.0,0.2
+2000/01,Service industries,83.0,0.4
+2001/02,Service industries,62.0,0.3
+2002/03,Service industries,70.0,0.3
+2003/04,Service industries,80.0,0.4
+2004/05,Service industries,62.0,0.28
+2005/06,Service industries,67.0,0.3
+2006/07,Service industries,79.0,0.35
+2007/08,Service industries,68.0,0.3
+2008/09,Service industries,60.0,0.26
+2009/10,Service industries,33.0,0.14
+2010/11,Service industries,49.0,0.21
+2011/12,Service industries,42.0,0.18
+2012/13,Service industries,44.0,0.18
+2013/14,Service industries,41.0,0.17
+2014/15,Service industries,50.0,0.2
+2015/16,Service industries,35.0,0.14
+2016/17,Service industries,37.0,0.14
+2017/18,Service industries,43.0,0.17
+2018/19,Service industries,53.0,0.2
+2019/20,Service industries,31.0,0.12
+2020/21,Service industries,44.0,0.16
+2021/22,Service industries,44.0,0.16
+2022/23,Service industries,42.0,0.15
+2023/24,Service industries,43.0,0.16
+2024/25,Service industries,54.0,0.2
+2025/26,Service industries,51.0,0.18
+1974,Extractive and utility supply industries,,
+1975,Extractive and utility supply industries,,
+1976,Extractive and utility supply industries,,
+1977,Extractive and utility supply industries,,
+1978,Extractive and utility supply industries,,
+1979,Extractive and utility supply industries,,
+1980,Extractive and utility supply industries,,
+1981,Extractive and utility supply industries,54.0,
+1982,Extractive and utility supply industries,77.0,
+1983,Extractive and utility supply industries,49.0,
+1984,Extractive and utility supply industries,48.0,
+1985,Extractive and utility supply industries,46.0,
+1986/87,Extractive and utility supply industries,30.0,
+1987/88,Extractive and utility supply industries,33.0,
+1988/89,Extractive and utility supply industries,205.0,
+1989/90,Extractive and utility supply industries,31.0,
+1990/91,Extractive and utility supply industries,27.0,
+1991/92,Extractive and utility supply industries,36.0,
+1992/93,Extractive and utility supply industries,29.0,
+1993/94,Extractive and utility supply industries,17.0,
+1994/95,Extractive and utility supply industries,5.0,
+1995/96,Extractive and utility supply industries,18.0,
+1996/97,Extractive and utility supply industries,9.0,
+1997/98,Extractive and utility supply industries,18.0,8.0
+1998/99,Extractive and utility supply industries,11.0,5.0
+1999/00,Extractive and utility supply industries,7.0,3.5
+2000/01,Extractive and utility supply industries,8.0,
+2001/02,Mining and Quarrying,9.0,
+2002/03,Mining and Quarrying,1.0,
+2003/04,Mining and Quarrying,8.0,
+2004/05,Mining and Quarrying,2.0,2.31
+2005/06,Mining and Quarrying,4.0,4.28
+2006/07,Mining and Quarrying,9.0,8.63
+2007/08,Mining and Quarrying,5.0,4.65
+2008/09,Mining and Quarrying,5.0,4.22
+2009/10,Mining and Quarrying,5.0,4.76
+2010/11,Mining and Quarrying,3.0,2.94
+2011/12,Mining and Quarrying,10.0,10.24
+2012/13,Mining and Quarrying,2.0,1.75
+2013/14,Mining and Quarrying,3.0,2.39
+2014/15,Mining and Quarrying,1.0,0.71
+2015/16,Mining and Quarrying,2.0,1.45
+2016/17,Mining and Quarrying,5.0,4.1
+2017/18,Mining and Quarrying,4.0,3.35
+2018/19,Mining and Quarrying,0.0,0.0
+2019/20,Mining and Quarrying,0.0,0.0
+2020/21,Mining and Quarrying,0.0,0.0
+2021/22,Mining and Quarrying,1.0,0.8
+2022/23,Mining and Quarrying,3.0,2.91
+2023/24,Mining and Quarrying,0.0,0.0
+2024/25,Mining and Quarrying,1.0,0.83
+2025/26,Mining and Quarrying,2.0,1.86
+2001/02,"Gas, electricity and water supply; sewerage, waste and recycling",18.0,
+2002/03,"Gas, electricity and water supply; sewerage, waste and recycling",9.0,
+2003/04,"Gas, electricity and water supply; sewerage, waste and recycling",8.0,
+2004/05,"Gas, electricity and water supply; sewerage, waste and recycling",12.0,3.91
+2005/06,"Gas, electricity and water supply; sewerage, waste and recycling",14.0,4.42
+2006/07,"Gas, electricity and water supply; sewerage, waste and recycling",12.0,3.61
+2007/08,"Gas, electricity and water supply; sewerage, waste and recycling",13.0,3.6
+2008/09,"Gas, electricity and water supply; sewerage, waste and recycling",8.0,2.16
+2009/10,"Gas, electricity and water supply; sewerage, waste and recycling",5.0,1.35
+2010/11,"Gas, electricity and water supply; sewerage, waste and recycling",11.0,3.06
+2011/12,"Gas, electricity and water supply; sewerage, waste and recycling",6.0,1.46
+2012/13,"Gas, electricity and water supply; sewerage, waste and recycling",12.0,3.03
+2013/14,"Gas, electricity and water supply; sewerage, waste and recycling",6.0,1.51
+2014/15,"Gas, electricity and water supply; sewerage, waste and recycling",6.0,1.55
+2015/16,"Gas, electricity and water supply; sewerage, waste and recycling",8.0,2.04
+2016/17,"Gas, electricity and water supply; sewerage, waste and recycling",18.0,4.55
+2017/18,"Gas, electricity and water supply; sewerage, waste and recycling",13.0,3.06
+2018/19,"Gas, electricity and water supply; sewerage, waste and recycling",7.0,1.68
+2019/20,"Gas, electricity and water supply; sewerage, waste and recycling",6.0,1.46
+2020/21,"Gas, electricity and water supply; sewerage, waste and recycling",8.0,1.91
+2021/22,"Gas, electricity and water supply; sewerage, waste and recycling",4.0,0.92
+2022/23,"Gas, electricity and water supply; sewerage, waste and recycling",8.0,1.86
+2023/24,"Gas, electricity and water supply; sewerage, waste and recycling",5.0,1.24
+2024/25,"Gas, electricity and water supply; sewerage, waste and recycling",4.0,0.94
+2025/26,"Gas, electricity and water supply; sewerage, waste and recycling",7.0,1.59
+1974,Unclassified,,
+1975,Unclassified,,
+1976,Unclassified,,
+1977,Unclassified,,
+1978,Unclassified,,
+1979,Unclassified,,
+1980,Unclassified,,
+1981,Unclassified,27.0,
+1982,Unclassified,14.0,
+1983,Unclassified,24.0,
+1984,Unclassified,14.0,
+1985,Unclassified,7.0,
+1986/87,Unclassified,10.0,
+1987/88,Unclassified,9.0,
+1988/89,Unclassified,1.0,
+2012/13,Missing Industry,0.0,
+2013/14,Missing Industry,0.0,
+2014/15,Missing Industry,0.0,
+2015/16,Missing Industry,0.0,
+2016/17,Missing Industry,0.0,
+2017/18,Missing Industry,0.0,
+2018/19,Missing Industry,0.0,
+2019/20,Missing Industry,0.0,
+2020/21,Missing Industry,0.0,
+2021/22,Missing Industry,0.0,
+2022/23,Missing Industry,0.0,
+2023/24,Missing Industry,0.0,
+2024/25,Missing Industry,0.0,
+2025/26,Missing Industry,1.0,

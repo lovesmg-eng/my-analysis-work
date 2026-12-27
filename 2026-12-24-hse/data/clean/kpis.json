@@ -1,0 +1,803 @@
+{
+  "source": "HSE RIDDOR dataset files ridkind.xlsx, ridind.xlsx, ridhist.xlsx, published 19 November 2026, downloaded direct from hse.gov.uk 2026-12-24",
+  "period": "2014/15 to 2025/26p (years run 1 April to 31 March; 2025/26 provisional)",
+  "fatal_2025_26p": 126,
+  "fatal_2014_15": 142,
+  "fatal_change_2014_15_to_2025_26_pct": -11.3,
+  "fatal_3yr_avg_2023_26": 130.7,
+  "fatal_3yr_avg_2017_20": 134.3,
+  "nonfatal_2025_26p": 58298,
+  "nonfatal_2014_15": 75919,
+  "nonfatal_change_pct": -23.2,
+  "specified_share_2014_15_pct": 23.8,
+  "specified_share_2025_26_pct": 29.0,
+  "specified_change_pct": -6.2,
+  "over7day_change_pct": -28.5,
+  "checks": {
+    "fatal_kind_sums_match_totals_all_years": true,
+    "nonfatal_kind_sums_and_specified_plus_over7_match": true,
+    "fatal_section_residual_2014/15": 0.0,
+    "fatal_section_residual_2015/16": 0.0,
+    "fatal_section_residual_2016/17": 0.0,
+    "fatal_section_residual_2017/18": 0.0,
+    "fatal_section_residual_2018/19": 0.0,
+    "fatal_section_residual_2019/20": 0.0,
+    "fatal_section_residual_2020/21": 0.0,
+    "fatal_section_residual_2021/22": 0.0,
+    "fatal_section_residual_2022/23": 0.0,
+    "fatal_section_residual_2023/24": 0.0,
+    "fatal_section_residual_2024/25": 0.0,
+    "fatal_section_residual_2025/26": 0.0,
+    "fatal_2025_26_total": 126.0,
+    "fatal_2025_26_naive_section_sum_with_duplicates": 144.0,
+    "nonfatal_section_residual_2014/15": 0.0,
+    "nonfatal_section_residual_2015/16": 0.0,
+    "nonfatal_section_residual_2016/17": 0.0,
+    "nonfatal_section_residual_2017/18": 0.0,
+    "nonfatal_section_residual_2018/19": 0.0,
+    "nonfatal_section_residual_2019/20": 0.0,
+    "nonfatal_section_residual_2020/21": 0.0,
+    "nonfatal_section_residual_2021/22": 0.0,
+    "nonfatal_section_residual_2022/23": 0.0,
+    "nonfatal_section_residual_2023/24": 0.0,
+    "nonfatal_section_residual_2024/25": 0.0,
+    "nonfatal_section_residual_2025/26": 0.0,
+    "nonfatal_2025_26_total": 58298.0,
+    "nonfatal_2025_26_naive_section_sum_with_duplicates": 63270.0,
+    "ridhist_fatal_totals_match_ridkind": [
+      "2014/15",
+      "2015/16",
+      "2016/17",
+      "2017/18",
+      "2018/19",
+      "2019/20",
+      "2020/21",
+      "2021/22",
+      "2022/23",
+      "2023/24",
+      "2024/25",
+      "2025/26"
+    ]
+  },
+  "sql_results": {
+    "trend_totals": [
+      {
+        "year": "2014/15",
+        "fatal_workers": 142,
+        "nonfatal_employees": 75919,
+        "specified": 18047,
+        "over7day": 57872,
+        "specified_share_pct": 23.8
+      },
+      {
+        "year": "2015/16",
+        "fatal_workers": 147,
+        "nonfatal_employees": 72029,
+        "specified": 17930,
+        "over7day": 54099,
+        "specified_share_pct": 24.9
+      },
+      {
+        "year": "2016/17",
+        "fatal_workers": 135,
+        "nonfatal_employees": 69912,
+        "specified": 17413,
+        "over7day": 52499,
+        "specified_share_pct": 24.9
+      },
+      {
+        "year": "2017/18",
+        "fatal_workers": 141,
+        "nonfatal_employees": 70452,
+        "specified": 18222,
+        "over7day": 52230,
+        "specified_share_pct": 25.9
+      },
+      {
+        "year": "2018/19",
+        "fatal_workers": 149,
+        "nonfatal_employees": 69306,
+        "specified": 17833,
+        "over7day": 51473,
+        "specified_share_pct": 25.7
+      },
+      {
+        "year": "2019/20",
+        "fatal_workers": 113,
+        "nonfatal_employees": 65543,
+        "specified": 17271,
+        "over7day": 48272,
+        "specified_share_pct": 26.4
+      },
+      {
+        "year": "2020/21",
+        "fatal_workers": 145,
+        "nonfatal_employees": 51229,
+        "specified": 14117,
+        "over7day": 37112,
+        "specified_share_pct": 27.6
+      },
+      {
+        "year": "2021/22",
+        "fatal_workers": 123,
+        "nonfatal_employees": 62481,
+        "specified": 17352,
+        "over7day": 45129,
+        "specified_share_pct": 27.8
+      },
+      {
+        "year": "2022/23",
+        "fatal_workers": 136,
+        "nonfatal_employees": 61406,
+        "specified": 17905,
+        "over7day": 43501,
+        "specified_share_pct": 29.2
+      },
+      {
+        "year": "2023/24",
+        "fatal_workers": 138,
+        "nonfatal_employees": 62410,
+        "specified": 17880,
+        "over7day": 44530,
+        "specified_share_pct": 28.6
+      },
+      {
+        "year": "2024/25",
+        "fatal_workers": 128,
+        "nonfatal_employees": 59931,
+        "specified": 18132,
+        "over7day": 41799,
+        "specified_share_pct": 30.3
+      },
+      {
+        "year": "2025/26",
+        "fatal_workers": 126,
+        "nonfatal_employees": 58298,
+        "specified": 16929,
+        "over7day": 41369,
+        "specified_share_pct": 29.0
+      }
+    ],
+    "fatal_kind_pooled_5yr": [
+      {
+        "accident_kind": "Falls from a height",
+        "fatal_5yr": 184,
+        "share_pct": 28.3
+      },
+      {
+        "accident_kind": "Struck by moving vehicle",
+        "fatal_5yr": 110,
+        "share_pct": 16.9
+      },
+      {
+        "accident_kind": "Struck by moving, including flying/falling, object",
+        "fatal_5yr": 108,
+        "share_pct": 16.6
+      },
+      {
+        "accident_kind": "Trapped by something collapsing/overturning",
+        "fatal_5yr": 75,
+        "share_pct": 11.5
+      },
+      {
+        "accident_kind": "Contact with moving machinery",
+        "fatal_5yr": 52,
+        "share_pct": 8.0
+      },
+      {
+        "accident_kind": "Contact with electricity or electrical discharge",
+        "fatal_5yr": 29,
+        "share_pct": 4.5
+      },
+      {
+        "accident_kind": "Strike against something fixed or stationary",
+        "fatal_5yr": 18,
+        "share_pct": 2.8
+      },
+      {
+        "accident_kind": "Other kind of accident",
+        "fatal_5yr": 18,
+        "share_pct": 2.8
+      },
+      {
+        "accident_kind": "Injured by an animal",
+        "fatal_5yr": 14,
+        "share_pct": 2.2
+      },
+      {
+        "accident_kind": "Drowning or asphyxiation",
+        "fatal_5yr": 13,
+        "share_pct": 2.0
+      },
+      {
+        "accident_kind": "Slips, trips or falls on same level",
+        "fatal_5yr": 9,
+        "share_pct": 1.4
+      },
+      {
+        "accident_kind": "Acts of violence",
+        "fatal_5yr": 6,
+        "share_pct": 0.9
+      },
+      {
+        "accident_kind": "Exposure to, or contact with, a harmful substance",
+        "fatal_5yr": 5,
+        "share_pct": 0.8
+      },
+      {
+        "accident_kind": "Exposure to an explosion",
+        "fatal_5yr": 5,
+        "share_pct": 0.8
+      },
+      {
+        "accident_kind": "Exposure to fire",
+        "fatal_5yr": 4,
+        "share_pct": 0.6
+      },
+      {
+        "accident_kind": "Injured while handling, lifting or carrying",
+        "fatal_5yr": 1,
+        "share_pct": 0.2
+      }
+    ],
+    "nonfatal_kind_pooled_3yr": [
+      {
+        "accident_kind": "Slips, trips or falls on same level",
+        "nonfatal_3yr": 54211,
+        "specified_3yr": 23930,
+        "share_pct": 30.0,
+        "specified_within_kind_pct": 44.1
+      },
+      {
+        "accident_kind": "Injured while handling, lifting or carrying",
+        "nonfatal_3yr": 31198,
+        "specified_3yr": 2644,
+        "share_pct": 17.3,
+        "specified_within_kind_pct": 8.5
+      },
+      {
+        "accident_kind": "Other kind of accident",
+        "nonfatal_3yr": 21360,
+        "specified_3yr": 4105,
+        "share_pct": 11.8,
+        "specified_within_kind_pct": 19.2
+      },
+      {
+        "accident_kind": "Struck by moving, including flying/falling, object",
+        "nonfatal_3yr": 18788,
+        "specified_3yr": 4696,
+        "share_pct": 10.4,
+        "specified_within_kind_pct": 25.0
+      },
+      {
+        "accident_kind": "Acts of violence",
+        "nonfatal_3yr": 18009,
+        "specified_3yr": 3429,
+        "share_pct": 10.0,
+        "specified_within_kind_pct": 19.0
+      },
+      {
+        "accident_kind": "Falls from a height",
+        "nonfatal_3yr": 14370,
+        "specified_3yr": 8034,
+        "share_pct": 8.0,
+        "specified_within_kind_pct": 55.9
+      },
+      {
+        "accident_kind": "Strike against something fixed or stationary",
+        "nonfatal_3yr": 6756,
+        "specified_3yr": 1685,
+        "share_pct": 3.7,
+        "specified_within_kind_pct": 24.9
+      },
+      {
+        "accident_kind": "Contact with moving machinery",
+        "nonfatal_3yr": 6439,
+        "specified_3yr": 1695,
+        "share_pct": 3.6,
+        "specified_within_kind_pct": 26.3
+      },
+      {
+        "accident_kind": "Struck by moving vehicle",
+        "nonfatal_3yr": 3770,
+        "specified_3yr": 1307,
+        "share_pct": 2.1,
+        "specified_within_kind_pct": 34.7
+      },
+      {
+        "accident_kind": "Injured by an animal",
+        "nonfatal_3yr": 2207,
+        "specified_3yr": 613,
+        "share_pct": 1.2,
+        "specified_within_kind_pct": 27.8
+      },
+      {
+        "accident_kind": "Exposure to, or contact with, a harmful substance",
+        "nonfatal_3yr": 1926,
+        "specified_3yr": 256,
+        "share_pct": 1.1,
+        "specified_within_kind_pct": 13.3
+      },
+      {
+        "accident_kind": "Trapped by something collapsing/overturning",
+        "nonfatal_3yr": 581,
+        "specified_3yr": 290,
+        "share_pct": 0.3,
+        "specified_within_kind_pct": 49.9
+      },
+      {
+        "accident_kind": "Contact with electricity or electrical discharge",
+        "nonfatal_3yr": 495,
+        "specified_3yr": 75,
+        "share_pct": 0.3,
+        "specified_within_kind_pct": 15.2
+      },
+      {
+        "accident_kind": "Exposure to fire",
+        "nonfatal_3yr": 388,
+        "specified_3yr": 116,
+        "share_pct": 0.2,
+        "specified_within_kind_pct": 29.9
+      },
+      {
+        "accident_kind": "Exposure to an explosion",
+        "nonfatal_3yr": 106,
+        "specified_3yr": 38,
+        "share_pct": 0.1,
+        "specified_within_kind_pct": 35.8
+      },
+      {
+        "accident_kind": "Drowning or asphyxiation",
+        "nonfatal_3yr": 35,
+        "specified_3yr": 28,
+        "share_pct": 0.0,
+        "specified_within_kind_pct": 80.0
+      }
+    ],
+    "industry_fatal_pooled_5yr": [
+      {
+        "industry": "Construction",
+        "fatal_5yr": 186,
+        "mean_annual_rate_per_100k": 1.78,
+        "share_pct": 28.6
+      },
+      {
+        "industry": "Agriculture, forestry and fishing",
+        "fatal_5yr": 113,
+        "mean_annual_rate_per_100k": 8.08,
+        "share_pct": 17.4
+      },
+      {
+        "industry": "Manufacturing",
+        "fatal_5yr": 82,
+        "mean_annual_rate_per_100k": 0.63,
+        "share_pct": 12.6
+      },
+      {
+        "industry": "Transportation and storage",
+        "fatal_5yr": 73,
+        "mean_annual_rate_per_100k": 0.94,
+        "share_pct": 11.2
+      },
+      {
+        "industry": "Administrative and support service activities",
+        "fatal_5yr": 53,
+        "mean_annual_rate_per_100k": 0.72,
+        "share_pct": 8.1
+      },
+      {
+        "industry": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+        "fatal_5yr": 50,
+        "mean_annual_rate_per_100k": 0.28,
+        "share_pct": 7.7
+      },
+      {
+        "industry": "Water supply; sewerage, waste management and remediation activities",
+        "fatal_5yr": 24,
+        "mean_annual_rate_per_100k": 1.95,
+        "share_pct": 3.7
+      },
+      {
+        "industry": "Arts, entertainment and recreation",
+        "fatal_5yr": 17,
+        "mean_annual_rate_per_100k": 0.35,
+        "share_pct": 2.6
+      },
+      {
+        "industry": "Accommodation and food service activities",
+        "fatal_5yr": 11,
+        "mean_annual_rate_per_100k": 0.13,
+        "share_pct": 1.7
+      },
+      {
+        "industry": "Public administration and defence; compulsory social security",
+        "fatal_5yr": 9,
+        "mean_annual_rate_per_100k": 0.07,
+        "share_pct": 1.4
+      },
+      {
+        "industry": "Mining and quarrying",
+        "fatal_5yr": 7,
+        "mean_annual_rate_per_100k": 1.28,
+        "share_pct": 1.1
+      },
+      {
+        "industry": "Human health and social work activities",
+        "fatal_5yr": 5,
+        "mean_annual_rate_per_100k": 0.02,
+        "share_pct": 0.8
+      },
+      {
+        "industry": "Real estate activities",
+        "fatal_5yr": 4,
+        "mean_annual_rate_per_100k": 0.18,
+        "share_pct": 0.6
+      },
+      {
+        "industry": "Professional, scientific and technical activities",
+        "fatal_5yr": 4,
+        "mean_annual_rate_per_100k": 0.03,
+        "share_pct": 0.6
+      },
+      {
+        "industry": "Other service activities",
+        "fatal_5yr": 4,
+        "mean_annual_rate_per_100k": 0.09,
+        "share_pct": 0.6
+      },
+      {
+        "industry": "Electricity, gas, steam and air conditioning supply",
+        "fatal_5yr": 4,
+        "mean_annual_rate_per_100k": 0.44,
+        "share_pct": 0.6
+      },
+      {
+        "industry": "Education",
+        "fatal_5yr": 4,
+        "mean_annual_rate_per_100k": 0.02,
+        "share_pct": 0.6
+      },
+      {
+        "industry": "Missing Industry",
+        "fatal_5yr": 1,
+        "mean_annual_rate_per_100k": NaN,
+        "share_pct": 0.2
+      },
+      {
+        "industry": "Information and communication",
+        "fatal_5yr": 0,
+        "mean_annual_rate_per_100k": 0.0,
+        "share_pct": 0.0
+      },
+      {
+        "industry": "Financial and insurance activities",
+        "fatal_5yr": 0,
+        "mean_annual_rate_per_100k": 0.0,
+        "share_pct": 0.0
+      },
+      {
+        "industry": "Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use",
+        "fatal_5yr": 0,
+        "mean_annual_rate_per_100k": 0.0,
+        "share_pct": 0.0
+      },
+      {
+        "industry": "Activities of extraterritorial organisations and bodies",
+        "fatal_5yr": 0,
+        "mean_annual_rate_per_100k": 0.0,
+        "share_pct": 0.0
+      }
+    ],
+    "industry_latest": [
+      {
+        "industry": "Construction",
+        "fatal_workers": 25,
+        "fatal_rate_per_100k": 1.23,
+        "nonfatal_employees": 3672.0,
+        "nonfatal_rate_per_100k": 287.0
+      },
+      {
+        "industry": "Agriculture, forestry and fishing",
+        "fatal_workers": 22,
+        "fatal_rate_per_100k": 8.09,
+        "nonfatal_employees": 704.0,
+        "nonfatal_rate_per_100k": 496.0
+      },
+      {
+        "industry": "Manufacturing",
+        "fatal_workers": 18,
+        "fatal_rate_per_100k": 0.7,
+        "nonfatal_employees": 8965.0,
+        "nonfatal_rate_per_100k": 382.0
+      },
+      {
+        "industry": "Transportation and storage",
+        "fatal_workers": 15,
+        "fatal_rate_per_100k": 0.94,
+        "nonfatal_employees": 7478.0,
+        "nonfatal_rate_per_100k": 617.0
+      },
+      {
+        "industry": "Administrative and support service activities",
+        "fatal_workers": 9,
+        "fatal_rate_per_100k": 0.6,
+        "nonfatal_employees": 1430.0,
+        "nonfatal_rate_per_100k": 127.0
+      },
+      {
+        "industry": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+        "fatal_workers": 7,
+        "fatal_rate_per_100k": 0.2,
+        "nonfatal_employees": 6289.0,
+        "nonfatal_rate_per_100k": 202.0
+      },
+      {
+        "industry": "Water supply; sewerage, waste management and remediation activities",
+        "fatal_workers": 6,
+        "fatal_rate_per_100k": 2.37,
+        "nonfatal_employees": 1835.0,
+        "nonfatal_rate_per_100k": 760.0
+      },
+      {
+        "industry": "Accommodation and food service activities",
+        "fatal_workers": 4,
+        "fatal_rate_per_100k": 0.22,
+        "nonfatal_employees": 3819.0,
+        "nonfatal_rate_per_100k": 237.0
+      },
+      {
+        "industry": "Public administration and defence; compulsory social security",
+        "fatal_workers": 4,
+        "fatal_rate_per_100k": 0.14,
+        "nonfatal_employees": 3808.0,
+        "nonfatal_rate_per_100k": 135.0
+      },
+      {
+        "industry": "Arts, entertainment and recreation",
+        "fatal_workers": 4,
+        "fatal_rate_per_100k": 0.38,
+        "nonfatal_employees": 1321.0,
+        "nonfatal_rate_per_100k": 181.0
+      },
+      {
+        "industry": "Real estate activities",
+        "fatal_workers": 3,
+        "fatal_rate_per_100k": 0.68,
+        "nonfatal_employees": 78.0,
+        "nonfatal_rate_per_100k": 24.0
+      },
+      {
+        "industry": "Education",
+        "fatal_workers": 3,
+        "fatal_rate_per_100k": 0.08,
+        "nonfatal_employees": 4741.0,
+        "nonfatal_rate_per_100k": 143.0
+      },
+      {
+        "industry": "Mining and quarrying",
+        "fatal_workers": 2,
+        "fatal_rate_per_100k": 1.86,
+        "nonfatal_employees": 99.0,
+        "nonfatal_rate_per_100k": 106.0
+      },
+      {
+        "industry": "Other service activities",
+        "fatal_workers": 2,
+        "fatal_rate_per_100k": 0.21,
+        "nonfatal_employees": 842.0,
+        "nonfatal_rate_per_100k": 140.0
+      },
+      {
+        "industry": "Electricity, gas, steam and air conditioning supply",
+        "fatal_workers": 1,
+        "fatal_rate_per_100k": 0.54,
+        "nonfatal_employees": 217.0,
+        "nonfatal_rate_per_100k": 124.0
+      },
+      {
+        "industry": "Missing Industry",
+        "fatal_workers": 1,
+        "fatal_rate_per_100k": NaN,
+        "nonfatal_employees": NaN,
+        "nonfatal_rate_per_100k": NaN
+      },
+      {
+        "industry": "Information and communication",
+        "fatal_workers": 0,
+        "fatal_rate_per_100k": 0.0,
+        "nonfatal_employees": 425.0,
+        "nonfatal_rate_per_100k": 31.0
+      },
+      {
+        "industry": "Financial and insurance activities",
+        "fatal_workers": 0,
+        "fatal_rate_per_100k": 0.0,
+        "nonfatal_employees": 124.0,
+        "nonfatal_rate_per_100k": 10.0
+      },
+      {
+        "industry": "Professional, scientific and technical activities",
+        "fatal_workers": 0,
+        "fatal_rate_per_100k": 0.0,
+        "nonfatal_employees": 427.0,
+        "nonfatal_rate_per_100k": 19.0
+      },
+      {
+        "industry": "Human health and social work activities",
+        "fatal_workers": 0,
+        "fatal_rate_per_100k": 0.0,
+        "nonfatal_employees": 11699.0,
+        "nonfatal_rate_per_100k": 274.0
+      },
+      {
+        "industry": "Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use",
+        "fatal_workers": 0,
+        "fatal_rate_per_100k": 0.0,
+        "nonfatal_employees": 159.0,
+        "nonfatal_rate_per_100k": 559.0
+      },
+      {
+        "industry": "Activities of extraterritorial organisations and bodies",
+        "fatal_workers": 0,
+        "fatal_rate_per_100k": 0.0,
+        "nonfatal_employees": 166.0,
+        "nonfatal_rate_per_100k": 227.0
+      }
+    ],
+    "violence_trend": [
+      {
+        "year": "2014/15",
+        "violence_all_industries": 4857,
+        "violence_health_social_work": 2867
+      },
+      {
+        "year": "2015/16",
+        "violence_all_industries": 4717,
+        "violence_health_social_work": 2776
+      },
+      {
+        "year": "2016/17",
+        "violence_all_industries": 4972,
+        "violence_health_social_work": 2868
+      },
+      {
+        "year": "2017/18",
+        "violence_all_industries": 5036,
+        "violence_health_social_work": 2969
+      },
+      {
+        "year": "2018/19",
+        "violence_all_industries": 5520,
+        "violence_health_social_work": 3115
+      },
+      {
+        "year": "2019/20",
+        "violence_all_industries": 5653,
+        "violence_health_social_work": 3192
+      },
+      {
+        "year": "2020/21",
+        "violence_all_industries": 4330,
+        "violence_health_social_work": 2807
+      },
+      {
+        "year": "2021/22",
+        "violence_all_industries": 5412,
+        "violence_health_social_work": 3119
+      },
+      {
+        "year": "2022/23",
+        "violence_all_industries": 5171,
+        "violence_health_social_work": 2866
+      },
+      {
+        "year": "2023/24",
+        "violence_all_industries": 5732,
+        "violence_health_social_work": 3023
+      },
+      {
+        "year": "2024/25",
+        "violence_all_industries": 6006,
+        "violence_health_social_work": 3273
+      },
+      {
+        "year": "2025/26",
+        "violence_all_industries": 6271,
+        "violence_health_social_work": 3642
+      }
+    ],
+    "health_social_work_kinds_3yr": [
+      {
+        "accident_kind": "Acts of violence",
+        "nonfatal_3yr": 9938,
+        "share_pct": 28.7
+      },
+      {
+        "accident_kind": "Slips, trips or falls on same level",
+        "nonfatal_3yr": 9262,
+        "share_pct": 26.8
+      },
+      {
+        "accident_kind": "Injured while handling, lifting or carrying",
+        "nonfatal_3yr": 6839,
+        "share_pct": 19.8
+      },
+      {
+        "accident_kind": "Other kind of accident",
+        "nonfatal_3yr": 3806,
+        "share_pct": 11.0
+      },
+      {
+        "accident_kind": "Struck by moving, including flying/falling, object",
+        "nonfatal_3yr": 1949,
+        "share_pct": 5.6
+      },
+      {
+        "accident_kind": "Falls from a height",
+        "nonfatal_3yr": 1201,
+        "share_pct": 3.5
+      },
+      {
+        "accident_kind": "Strike against something fixed or stationary",
+        "nonfatal_3yr": 835,
+        "share_pct": 2.4
+      },
+      {
+        "accident_kind": "Exposure to, or contact with, a harmful substance",
+        "nonfatal_3yr": 196,
+        "share_pct": 0.6
+      },
+      {
+        "accident_kind": "Struck by moving vehicle",
+        "nonfatal_3yr": 161,
+        "share_pct": 0.5
+      },
+      {
+        "accident_kind": "Injured by an animal",
+        "nonfatal_3yr": 144,
+        "share_pct": 0.4
+      },
+      {
+        "accident_kind": "Contact with moving machinery",
+        "nonfatal_3yr": 138,
+        "share_pct": 0.4
+      },
+      {
+        "accident_kind": "Contact with electricity or electrical discharge",
+        "nonfatal_3yr": 66,
+        "share_pct": 0.2
+      },
+      {
+        "accident_kind": "Trapped by something collapsing/overturning",
+        "nonfatal_3yr": 41,
+        "share_pct": 0.1
+      },
+      {
+        "accident_kind": "Exposure to fire",
+        "nonfatal_3yr": 18,
+        "share_pct": 0.1
+      },
+      {
+        "accident_kind": "Exposure to an explosion",
+        "nonfatal_3yr": 7,
+        "share_pct": 0.0
+      },
+      {
+        "accident_kind": "Drowning or asphyxiation",
+        "nonfatal_3yr": 2,
+        "share_pct": 0.0
+      }
+    ]
+  },
+  "fatal_top3_kinds_share_5yr_pct": 61.8,
+  "fatal_top5_kinds_share_5yr_pct": 81.3,
+  "nonfatal_top5_kinds_share_3yr_pct": 79.5,
+  "violence_all_2014_15": 4857,
+  "violence_all_2025_26": 6271,
+  "violence_change_pct": 29.1,
+  "violence_health_2025_26": 3642,
+  "violence_health_share_of_all_violence_2025_26_pct": 58.1,
+  "health_social_work_nonfatal_2025_26": 11699,
+  "health_social_work_share_of_all_nonfatal_pct": 20.1,
+  "violence_share_within_health_social_work_pct": 31.1
+}

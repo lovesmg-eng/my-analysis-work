@@ -1,0 +1,112 @@
+{
+  "period": "2021/22 to 2025/26p",
+  "total_latest": 3245,
+  "total_prior": 2961,
+  "change_n": 284,
+  "change_pct": 9.6,
+  "highest_in_5_years": true,
+  "avg_prior_3yr": 2892.3,
+  "vs_prior_3yr_avg_pct": 12.2,
+  "release_group_latest": 1684,
+  "release_group_share_pct": 51.9,
+  "release_group_change": 175,
+  "release_share_of_increase_pct": 61.6,
+  "electrical_latest": 436,
+  "electrical_change_pct": 17.8,
+  "top2_share_pct": 42.0,
+  "top5_share_pct": 72.8,
+  "fatal_latest": 126,
+  "fatal_prior": 128,
+  "nonfatal_latest": 58298,
+  "nonfatal_prior": 59931,
+  "nonfatal_change_pct": -2.7,
+  "totals_by_year": {
+    "2021/22": 2895,
+    "2022/23": 2765,
+    "2023/24": 2951,
+    "2024/25": 2961,
+    "2025/26": 3245
+  },
+  "top_paragraphs": [
+    {
+      "paragraph": 27,
+      "description": "Accidental release or escape of substances liable to cause harm",
+      "latest": 820,
+      "prior": 744,
+      "share_pct": 25.3,
+      "change": 76
+    },
+    {
+      "paragraph": 10,
+      "description": "Release or escape of biological agents",
+      "latest": 543,
+      "prior": 530,
+      "share_pct": 16.7,
+      "change": 13
+    },
+    {
+      "paragraph": 1,
+      "description": "Collapse, overturning or failure of lifting equipment",
+      "latest": 405,
+      "prior": 411,
+      "share_pct": 12.5,
+      "change": -6
+    },
+    {
+      "paragraph": 26,
+      "description": "Escape of flammable substances - sudden uncontrolled release",
+      "latest": 321,
+      "prior": 235,
+      "share_pct": 9.9,
+      "change": 86
+    },
+    {
+      "paragraph": 4,
+      "description": "Fire and explosions caused by electrical short circuit or overload",
+      "latest": 272,
+      "prior": 228,
+      "share_pct": 8.4,
+      "change": 44
+    },
+    {
+      "paragraph": 3,
+      "description": "Contact with overhead electric lines",
+      "latest": 164,
+      "prior": 142,
+      "share_pct": 5.1,
+      "change": 22
+    },
+    {
+      "paragraph": 25,
+      "description": "Explosion or fire resulting in plant stoppage",
+      "latest": 126,
+      "prior": 134,
+      "share_pct": 3.9,
+      "change": -8
+    },
+    {
+      "paragraph": 21,
+      "description": "Damage to or failure of a pipeline or ancilliary equipment",
+      "latest": 103,
+      "prior": 87,
+      "share_pct": 3.2,
+      "change": 16
+    },
+    {
+      "paragraph": 23,
+      "description": "Unintended collapse, partial collapse of building or structure",
+      "latest": 82,
+      "prior": 83,
+      "share_pct": 2.5,
+      "change": -1
+    },
+    {
+      "paragraph": 46,
+      "description": "Any accident in which any person suffers a specified injury",
+      "latest": 54,
+      "prior": 48,
+      "share_pct": 1.7,
+      "change": 6
+    }
+  ]
+}

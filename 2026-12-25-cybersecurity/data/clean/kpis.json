@@ -1,0 +1,120 @@
+{
+  "catalogue_version": "2026.12.23",
+  "catalogue_released": "2026-12-23T17:48:01.4745Z",
+  "downloaded": "2026-12-25",
+  "raw_rows": 1867,
+  "clean_rows": 1867,
+  "excluded_rows": 0,
+  "duplicate_cve_ids": 0,
+  "period_added": [
+    "2021-11-03",
+    "2026-12-23"
+  ],
+  "vendors_all": 312,
+  "products_all": 745,
+  "additions_2026_to_23dec": 383,
+  "additions_2025_full": 245,
+  "like_for_like_jan1_dec23": {
+    "2022": 553,
+    "2023": 187,
+    "2024": 185,
+    "2025": 244,
+    "2026": 383
+  },
+  "lfl_change_2026_vs_2025_pct": 57.0,
+  "median_window_2026_days": 3.0,
+  "median_window_2025_days": 21.0,
+  "share_2026_window_le_3d_pct": 60.6,
+  "share_2026_window_14d_pct": 27.7,
+  "vendors_2026": 137,
+  "vendors_2025": 99,
+  "top5_vendor_share_2026_pct": 27.9,
+  "top5_vendor_share_all_pct": 40.9,
+  "microsoft_all": 396,
+  "microsoft_share_all_pct": 21.2,
+  "ransomware_known_all": 366,
+  "ransomware_known_all_pct": 19.6,
+  "ransomware_known_2026_pct": 7.8,
+  "ransomware_known_last90_pct": 1.4,
+  "additions_last90": 144,
+  "share_age_ge_5y_all_pct": 20.0,
+  "share_age_ge_5y_2026_pct": 7.6,
+  "missing_cwe_all": 175,
+  "missing_cwe_2026": 9,
+  "top_cwe_2026": [
+    {
+      "cwe": "CWE-78",
+      "mentions_2026": 20
+    },
+    {
+      "cwe": "CWE-287",
+      "mentions_2026": 17
+    },
+    {
+      "cwe": "CWE-94",
+      "mentions_2026": 16
+    },
+    {
+      "cwe": "CWE-502",
+      "mentions_2026": 14
+    },
+    {
+      "cwe": "CWE-22",
+      "mentions_2026": 14
+    },
+    {
+      "cwe": "CWE-89",
+      "mentions_2026": 13
+    },
+    {
+      "cwe": "CWE-918",
+      "mentions_2026": 12
+    },
+    {
+      "cwe": "CWE-288",
+      "mentions_2026": 11
+    }
+  ],
+  "top_vendors_2026": [
+    {
+      "vendor": "Microsoft",
+      "additions_2026": 46,
+      "share_2026_pct": 12.0
+    },
+    {
+      "vendor": "Cisco",
+      "additions_2026": 24,
+      "share_2026_pct": 6.3
+    },
+    {
+      "vendor": "Mitel",
+      "additions_2026": 13,
+      "share_2026_pct": 3.4
+    },
+    {
+      "vendor": "Apple",
+      "additions_2026": 13,
+      "share_2026_pct": 3.4
+    },
+    {
+      "vendor": "Fortinet",
+      "additions_2026": 11,
+      "share_2026_pct": 2.9
+    },
+    {
+      "vendor": "Google",
+      "additions_2026": 11,
+      "share_2026_pct": 2.9
+    },
+    {
+      "vendor": "Linux",
+      "additions_2026": 10,
+      "share_2026_pct": 2.6
+    },
+    {
+      "vendor": "Ivanti",
+      "additions_2026": 8,
+      "share_2026_pct": 2.1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+period,family,cves,denominator,share_pct
+2021-22,Memory safety,243,866,28.1
+2021-22,Injection and code,118,866,13.6
+2021-22,Identity and access,55,866,6.4
+2021-22,Deserialisation,24,866,2.8
+2021-22,Path traversal,42,866,4.8
+2021-22,SSRF,8,866,0.9
+2021-22,Unrestricted upload,10,866,1.2
+2021-22,No CWE recorded,111,866,12.8
+2023-25,Memory safety,125,618,20.2
+2023-25,Injection and code,120,618,19.4
+2023-25,Identity and access,86,618,13.9
+2023-25,Deserialisation,34,618,5.5
+2023-25,Path traversal,31,618,5.0
+2023-25,SSRF,5,618,0.8
+2023-25,Unrestricted upload,6,618,1.0
+2023-25,No CWE recorded,55,618,8.9
+2026,Memory safety,50,383,13.1
+2026,Injection and code,77,383,20.1
+2026,Identity and access,71,383,18.5
+2026,Deserialisation,17,383,4.4
+2026,Path traversal,20,383,5.2
+2026,SSRF,15,383,3.9
+2026,Unrestricted upload,10,383,2.6
+2026,No CWE recorded,9,383,2.3

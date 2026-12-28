@@ -1,0 +1,35 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+Bank Rate did not move. Mortgage rates did.
+
+The problem
+Borrowers often watch Bank Rate and assume mortgage pricing follows it. I examined Bank of England Money and Credit and Effective Rates data to October 2026 to test whether that held through 2026.
+
+Dataset source
+Bank of England Statistical Interactive Database: mortgage approvals for house purchase (LPMVTVX), remortgage approvals (LPMB4B3), net mortgage lending (LPMVTVJ), consumer credit growth (LPMB4TC), effective rates on new and outstanding mortgages (CFMZ6JM, CFMZ6K6) and Bank Rate (IUMABEDR). January 2015 to October 2026, published 30 November 2026.
+https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026
+
+Data preparation
+Monthly series were aligned on month end, incomplete months after October 2026 were removed, and every figure below was calculated from the downloaded series. Headline values were reconciled against the Bank's October 2026 release before use.
+
+KPIs
+House purchase approvals against the prior six-month average and the 2026 peak, new mortgage rate against Bank Rate and against the outstanding stock, remortgage approvals, net mortgage lending, and consumer credit growth.
+
+Findings
+Bank Rate was 3.75% in every month from January to October 2026, yet the effective rate on new mortgages rose from 4.03% in March to 4.70% in October. The gap over Bank Rate widened from 28 to 95 basis points.
+House purchase approvals were 54,419 in October, 5.1% below the prior six-month average of 57,361, 16.4% below the April 2026 peak of 65,061 and 16.0% below October 2025. Remortgage approvals with a different lender fell 13.3% in October alone, to 36,849.
+New borrowers pay 66 basis points more than the average rate on the outstanding stock, 4.70% against 4.04%, so households refinancing now face a step up in payments, not relief.
+Consumer credit grew 9.8% over the year to October, up from 8.2% in December 2025, while net mortgage lending was £3.99 billion in October. Unsecured borrowing is growing far faster than secured lending.
+
+Limitations
+Approvals are seasonally adjusted and revised in later releases. Remortgage approvals cover switching to a different lender only, not product transfers with the same lender. Effective rates are averages across all new advances, so individual offers vary by deposit, term and credit profile.
+
+Recommendation
+Judge borrowing conditions on the effective rate actually paid and on approvals, not on Bank Rate alone. A flat policy rate can still mean tightening conditions for households.
+
+Are you seeing mortgage pricing move independently of Bank Rate in your market?
+
+Dataset source: Bank of England, Money and Credit and Effective Rates series, bankofengland.co.uk, October 2026. Analysis by Emmanuel Chukwukereuba.
+
+#Finance #DataAnalytics #BankOfEngland #Mortgages #UKHousing

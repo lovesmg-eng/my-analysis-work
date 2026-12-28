@@ -1,0 +1,17 @@
+Cancer diagnosis in England is close to standard. Starting treatment within 62 days is not. Where does the pathway actually lose time?
+
+Problem: the three cancer waiting time standards measure different stages, so a single headline can hide where patients wait longest. I looked at each stage, then split the 62 day standard by referral route, cancer type, provider and region.
+
+Data source: NHS England Cancer Waiting Times dataset, England, October 2026 (provisional), published 17 December 2026. Monthly combined file covering April to October 2026, provider based records. Source: https://www.england.nhs.uk/statistics/statistical-work-areas/cancer-waiting-times/
+
+Data checks: 181,705 records in the file, of which 133,701 are provider based. Aggregate rows were kept separate from their breakdowns so nothing was double counted. Provider records reconcile exactly to the England totals for all three standards in October.
+
+KPIs: percentage within standard against the operational standard for each stage, patients treated after the standard, waits over 104 days, the extra patients needed to meet each standard, and the spread by route, cancer type, provider and region.
+
+Findings: 78.2% of 296,250 people were told whether they had cancer within 28 days, against an 80% standard, a gap of 5,350 patients. 92.6% started treatment within 31 days of the decision to treat, against 96%. But only 70.8% started treatment within 62 days of referral, against 85%, so 8,830 people started late and 2,328 waited more than 104 days. Meeting the 62 day standard in October alone needed 4,299 more patients treated on time. The combined figure also flatters the main route: urgent suspected cancer referrals are at 65.1% and screening at 63.9%, while consultant upgrades at 81.0% pull the average up. Four cancer types, breast, lung, prostate and lower gastrointestinal, hold 57% of all 62 day breaches, and the lowest rates are head and neck at 59.5% and gynaecological at 59.8%. Only 11 of 121 providers treating 50 or more patients met the 85% standard, and the Midlands at 66.9% is second lowest in England. Progress since April is slow: the 62 day rate has moved from 70.0% to 70.8%.
+
+Limitations: October 2026 is provisional and may be revised. Shared pathways are split between providers, so some counts are fractional. Provider and cancer type comparisons are not adjusted for case mix, and each standard counts the patients whose wait ended in the month.
+
+Recommendation: track the urgent suspected cancer route separately from the combined figure, and focus recovery capacity on breast, lung, prostate and lower gastrointestinal pathways first, where the breach volume concentrates.
+
+#NHSInformatics #DataAnalytics #HealthcareData #CancerWaitingTimes #SeniorDataAnalyst

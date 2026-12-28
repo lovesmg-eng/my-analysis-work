@@ -1,0 +1,620 @@
+{
+ "rows_total": 181705,
+ "rows_provider": 133701,
+ "periods": [
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "england_october": [
+  {
+   "standard": "FDS",
+   "label": "28-day Faster Diagnosis",
+   "total": 296250.0,
+   "within": 231650.0,
+   "after": 64600.0,
+   "performance_pct": 78.19409282700423,
+   "standard_pct": 80.0,
+   "gap_pp": -1.8059071729957799,
+   "extra_patients_to_standard": 5350.0,
+   "file_performance_pct": 78.194
+  },
+  {
+   "standard": "31D",
+   "label": "31-day decision to treat",
+   "total": 60590.0,
+   "within": 56122.0,
+   "after": 4468.0,
+   "performance_pct": 92.62584584915002,
+   "standard_pct": 96.0,
+   "gap_pp": -3.374154150849973,
+   "extra_patients_to_standard": 2044.4000000000015,
+   "file_performance_pct": 92.6258
+  },
+  {
+   "standard": "62D",
+   "label": "62-day referral to treatment",
+   "total": 30209.0,
+   "within": 21379.0,
+   "after": 8830.0,
+   "performance_pct": 70.77030024164984,
+   "standard_pct": 85.0,
+   "gap_pp": -14.229699758350156,
+   "extra_patients_to_standard": 4298.649999999998,
+   "file_performance_pct": 70.77029999999999
+  }
+ ],
+ "reconciliation": {
+  "FDS": {
+   "providers": 140,
+   "provider_total": 296250.0,
+   "england_total": 296250.0,
+   "difference": 0.0,
+   "within_difference": 0.0
+  },
+  "31D": {
+   "providers": 136,
+   "provider_total": 60590.0,
+   "england_total": 60590.0,
+   "difference": 0.0,
+   "within_difference": 0.0
+  },
+  "62D": {
+   "providers": 142,
+   "provider_total": 30209.0,
+   "england_total": 30209.0,
+   "difference": 0.0,
+   "within_difference": 0.0
+  }
+ },
+ "cumulative_apr_oct": [
+  {
+   "standard": "31D",
+   "total": 408884.0,
+   "within": 376880.0,
+   "after": 32004.0,
+   "performance_pct": 92.17284119701431
+  },
+  {
+   "standard": "62D",
+   "total": 205295.0,
+   "within": 144873.0,
+   "after": 60422.0,
+   "performance_pct": 70.56820672690517
+  },
+  {
+   "standard": "FDS",
+   "total": 2007903.0,
+   "within": 1566570.0,
+   "after": 441333.0,
+   "performance_pct": 78.02020316718486
+  }
+ ],
+ "trend_FDS": {
+  "apr_pct": 75.9075129170874,
+  "oct_pct": 78.19409282700423,
+  "best_month": "2026-07",
+  "best_pct": 79.31835133119304,
+  "change_pp": 2.2865799099168242
+ },
+ "trend_31D": {
+  "apr_pct": 91.4975364200715,
+  "oct_pct": 92.62584584915002,
+  "best_month": "2026-05",
+  "best_pct": 92.76845082840454,
+  "change_pp": 1.1283094290785272
+ },
+ "trend_62D": {
+  "apr_pct": 69.95454708134999,
+  "oct_pct": 70.77030024164984,
+  "best_month": "2026-08",
+  "best_pct": 71.89795406499695,
+  "change_pp": 0.8157531602998489
+ },
+ "62d_cancer_worst": [
+  {
+   "Cancer_Type": "Head & Neck",
+   "Total": 1138.0,
+   "Within": 677.0,
+   "After": 461.0,
+   "performance_pct": 59.49033391915641,
+   "breach_share_pct": 5.2208380520951305,
+   "After_104_days": 110.0
+  },
+  {
+   "Cancer_Type": "Gynaecological",
+   "Total": 1303.0,
+   "Within": 779.0,
+   "After": 524.0,
+   "performance_pct": 59.78511128165771,
+   "breach_share_pct": 5.93431483578709,
+   "After_104_days": 107.0
+  },
+  {
+   "Cancer_Type": "Lower Gastrointestinal",
+   "Total": 2907.0,
+   "Within": 1785.0,
+   "After": 1122.0,
+   "performance_pct": 61.40350877192983,
+   "breach_share_pct": 12.706681766704417,
+   "After_104_days": 307.0
+  },
+  {
+   "Cancer_Type": "Lung",
+   "Total": 3286.0,
+   "Within": 2038.0,
+   "After": 1248.0,
+   "performance_pct": 62.02069385270846,
+   "breach_share_pct": 14.133635334088336,
+   "After_104_days": 433.0
+  },
+  {
+   "Cancer_Type": "Urological - Other (a)",
+   "Total": 1790.0,
+   "Within": 1111.0,
+   "After": 679.0,
+   "performance_pct": 62.06703910614525,
+   "breach_share_pct": 7.68969422423556,
+   "After_104_days": 292.0
+  }
+ ],
+ "62d_cancer_best": [
+  {
+   "Cancer_Type": "Upper Gastrointestinal - Hepatobiliary",
+   "Total": 1347.0,
+   "Within": 1062.0,
+   "After": 285.0,
+   "performance_pct": 78.84187082405344,
+   "breach_share_pct": 3.227633069082673,
+   "After_104_days": 102.0
+  },
+  {
+   "Cancer_Type": "Skin",
+   "Total": 5628.0,
+   "Within": 4771.0,
+   "After": 857.0,
+   "performance_pct": 84.772565742715,
+   "breach_share_pct": 9.705549263873161,
+   "After_104_days": 160.0
+  },
+  {
+   "Cancer_Type": "Haematological - Other (a)",
+   "Total": 959.0,
+   "Within": 866.0,
+   "After": 93.0,
+   "performance_pct": 90.30239833159541,
+   "breach_share_pct": 1.0532276330690826,
+   "After_104_days": 20.0
+  }
+ ],
+ "62d_top4_breach_types": [
+  "Breast",
+  "Lung",
+  "Urological - Prostate",
+  "Lower Gastrointestinal"
+ ],
+ "62d_top4_breach_share_pct": 57.28199320498302,
+ "62d_cancer_total_check": 30209.0,
+ "62d_by_route": [
+  {
+   "Referral_Route_or_Stage": "Screening",
+   "Total": 2385.0,
+   "Within": 1524.0,
+   "After": 861.0,
+   "performance_pct": 63.899371069182386,
+   "breach_share_pct": 9.750849377123442,
+   "After_104_days": 182.0
+  },
+  {
+   "Referral_Route_or_Stage": "Breast Symptomatic",
+   "Total": 121.0,
+   "Within": 78.0,
+   "After": 43.0,
+   "performance_pct": 64.46280991735537,
+   "breach_share_pct": 0.4869762174405436,
+   "After_104_days": 6.0
+  },
+  {
+   "Referral_Route_or_Stage": "Urgent Suspected Cancer",
+   "Total": 16757.0,
+   "Within": 10911.0,
+   "After": 5846.0,
+   "performance_pct": 65.11308706809095,
+   "breach_share_pct": 66.20611551528879,
+   "After_104_days": 1466.0
+  },
+  {
+   "Referral_Route_or_Stage": "Consultant Upgrade",
+   "Total": 10946.0,
+   "Within": 8866.0,
+   "After": 2080.0,
+   "performance_pct": 80.9976247030879,
+   "breach_share_pct": 23.556058890147224,
+   "After_104_days": 674.0
+  }
+ ],
+ "62d_by_modality": [
+  {
+   "Treatment_Modality": "Radiotherapy",
+   "Total": 1847.0,
+   "Within": 759.0,
+   "After": 1088.0,
+   "performance_pct": 41.093665403356795,
+   "breach_share_pct": 12.32163080407701,
+   "After_104_days": 403.0
+  },
+  {
+   "Treatment_Modality": "Anti-cancer drug regimen",
+   "Total": 6593.0,
+   "Within": 4455.0,
+   "After": 2138.0,
+   "performance_pct": 67.57166691946004,
+   "breach_share_pct": 24.21291053227633,
+   "After_104_days": 436.0
+  },
+  {
+   "Treatment_Modality": "Surgery",
+   "Total": 15608.0,
+   "Within": 11090.0,
+   "After": 4518.0,
+   "performance_pct": 71.05330599692465,
+   "breach_share_pct": 51.166477916194786,
+   "After_104_days": 1167.0
+  },
+  {
+   "Treatment_Modality": "Other",
+   "Total": 6161.0,
+   "Within": 5075.0,
+   "After": 1086.0,
+   "performance_pct": 82.3729913975004,
+   "breach_share_pct": 12.298980747451868,
+   "After_104_days": 322.0
+  }
+ ],
+ "31d_by_modality": [
+  {
+   "Treatment_Modality": "Surgery",
+   "Total": 23058.0,
+   "Within": 20201.0,
+   "After": 2857.0,
+   "performance_pct": 87.60950646196548,
+   "breach_share_pct": 63.94359892569382,
+   "After_104_days": 0.0
+  },
+  {
+   "Treatment_Modality": "Radiotherapy",
+   "Total": 12020.0,
+   "Within": 10739.0,
+   "After": 1281.0,
+   "performance_pct": 89.34276206322795,
+   "breach_share_pct": 28.67054610564011,
+   "After_104_days": 0.0
+  },
+  {
+   "Treatment_Modality": "Other",
+   "Total": 7131.0,
+   "Within": 7019.0,
+   "After": 112.0,
+   "performance_pct": 98.42939279203478,
+   "breach_share_pct": 2.5067144136078783,
+   "After_104_days": 0.0
+  },
+  {
+   "Treatment_Modality": "Anti-cancer drug regimen",
+   "Total": 18381.0,
+   "Within": 18163.0,
+   "After": 218.0,
+   "performance_pct": 98.81399270986344,
+   "breach_share_pct": 4.879140555058192,
+   "After_104_days": 0.0
+  }
+ ],
+ "fds_worst": [
+  {
+   "Cancer_Type": "Suspected acute leukaemia",
+   "Total": 39.0,
+   "Within": 24.0,
+   "After": 15.0,
+   "performance_pct": 61.53846153846154,
+   "breach_share_pct": 0.023219814241486066,
+   "After_104_days": 0.0
+  },
+  {
+   "Cancer_Type": "Suspected haematological malignancies (excluding acute leukaemia)",
+   "Total": 1821.0,
+   "Within": 1185.0,
+   "After": 636.0,
+   "performance_pct": 65.07413509060956,
+   "breach_share_pct": 0.9845201238390093,
+   "After_104_days": 0.0
+  },
+  {
+   "Cancer_Type": "Suspected lower gastrointestinal cancer",
+   "Total": 48103.0,
+   "Within": 32523.0,
+   "After": 15580.0,
+   "performance_pct": 67.61116770263808,
+   "breach_share_pct": 24.11764705882353,
+   "After_104_days": 0.0
+  },
+  {
+   "Cancer_Type": "Suspected urological malignancies (excluding testicular)",
+   "Total": 21362.0,
+   "Within": 14602.0,
+   "After": 6760.0,
+   "performance_pct": 68.35502293792716,
+   "breach_share_pct": 10.464396284829721,
+   "After_104_days": 0.0
+  },
+  {
+   "Cancer_Type": "Suspected gynaecological cancer",
+   "Total": 28240.0,
+   "Within": 19883.0,
+   "After": 8357.0,
+   "performance_pct": 70.40722379603399,
+   "breach_share_pct": 12.936532507739937,
+   "After_104_days": 0.0
+  }
+ ],
+ "fds_top_breach": [
+  {
+   "Cancer_Type": "Suspected lower gastrointestinal cancer",
+   "Total": 48103.0,
+   "Within": 32523.0,
+   "After": 15580.0,
+   "performance_pct": 67.61116770263808,
+   "breach_share_pct": 24.11764705882353,
+   "After_104_days": 0.0
+  },
+  {
+   "Cancer_Type": "Suspected skin cancer",
+   "Total": 71844.0,
+   "Within": 59386.0,
+   "After": 12458.0,
+   "performance_pct": 82.65965146706753,
+   "breach_share_pct": 19.28482972136223,
+   "After_104_days": 0.0
+  },
+  {
+   "Cancer_Type": "Suspected gynaecological cancer",
+   "Total": 28240.0,
+   "Within": 19883.0,
+   "After": 8357.0,
+   "performance_pct": 70.40722379603399,
+   "breach_share_pct": 12.936532507739937,
+   "After_104_days": 0.0
+  }
+ ],
+ "fds_top3_breach_share_pct": 56.3390092879257,
+ "time_bands": {
+  "62d": {
+   "Within_31_days": 8743.0,
+   "In_32_to_38_days": 2538.0,
+   "In_39_to_48_days": 3814.0,
+   "In_49_to_62_days": 6284.0,
+   "In_63_to_76_days": 2795.0,
+   "In_77_to_90_days": 2229.0,
+   "In_91_to_104_days": 1478.0,
+   "After_104_days": 2328.0
+  },
+  "62d_after_104_share_pct": 7.706312688271708,
+  "62d_after_104_share_of_breaches_pct": 26.36466591166478,
+  "fds": {
+   "Within_14_days": 132253.0,
+   "In_15_to_28_days": 99397.0,
+   "In_29_to_42_days": 33163.0,
+   "In_43_to_62_days": 18781.0,
+   "After_62_days": 12656.0
+  },
+  "fds_after_62_share_pct": 4.272067510548523
+ },
+ "providers_62d": {
+  "all_providers": 142,
+  "providers_50_plus": 121,
+  "meeting_85": 11,
+  "meeting_80": 24,
+  "median_pct": 72.80453257790369,
+  "q1_pct": 67.60736196319019,
+  "q3_pct": 78.37301587301587,
+  "worst": [
+   {
+    "Org_Code": "RAJ",
+    "Org_Name": "MID AND SOUTH ESSEX NHS FOUNDATION TRUST",
+    "Parent_Org": "East Of England",
+    "Total": 447.5,
+    "After": 242.0,
+    "performance_pct": 45.92178770949721
+   },
+   {
+    "Org_Code": "RHQ",
+    "Org_Name": "SHEFFIELD TEACHING HOSPITALS NHS FOUNDATION TRUST",
+    "Parent_Org": "North East And Yorkshire",
+    "Total": 416.0,
+    "After": 203.5,
+    "performance_pct": 51.081730769230774
+   },
+   {
+    "Org_Code": "RWA",
+    "Org_Name": "HULL UNIVERSITY TEACHING HOSPITALS NHS TRUST",
+    "Parent_Org": "North East And Yorkshire",
+    "Total": 364.0,
+    "After": 176.0,
+    "performance_pct": 51.64835164835166
+   },
+   {
+    "Org_Code": "RWP",
+    "Org_Name": "WORCESTERSHIRE ACUTE HOSPITALS NHS TRUST",
+    "Parent_Org": "Midlands",
+    "Total": 370.5,
+    "After": 161.0,
+    "performance_pct": 56.54520917678813
+   },
+   {
+    "Org_Code": "RVW",
+    "Org_Name": "NORTH TEES AND HARTLEPOOL NHS FOUNDATION TRUST",
+    "Parent_Org": "North East And Yorkshire",
+    "Total": 176.0,
+    "After": 75.5,
+    "performance_pct": 57.10227272727273
+   }
+  ],
+  "best": [
+   {
+    "Org_Code": "REN",
+    "Org_Name": "THE CLATTERBRIDGE CANCER CENTRE NHS FOUNDATION TRUST",
+    "Parent_Org": "North West",
+    "Total": 90.0,
+    "After": 7.5,
+    "performance_pct": 91.66666666666666
+   },
+   {
+    "Org_Code": "RCF",
+    "Org_Name": "AIREDALE NHS FOUNDATION TRUST",
+    "Parent_Org": "North East And Yorkshire",
+    "Total": 98.5,
+    "After": 11.0,
+    "performance_pct": 88.83248730964468
+   },
+   {
+    "Org_Code": "RCD",
+    "Org_Name": "HARROGATE AND DISTRICT NHS FOUNDATION TRUST",
+    "Parent_Org": "North East And Yorkshire",
+    "Total": 136.5,
+    "After": 15.5,
+    "performance_pct": 88.64468864468864
+   },
+   {
+    "Org_Code": "RTK",
+    "Org_Name": "ASHFORD AND ST PETER'S HOSPITALS NHS FOUNDATION TRUST",
+    "Parent_Org": "South East",
+    "Total": 189.0,
+    "After": 24.5,
+    "performance_pct": 87.03703703703704
+   },
+   {
+    "Org_Code": "RQM",
+    "Org_Name": "CHELSEA AND WESTMINSTER HOSPITAL NHS FOUNDATION TRUST",
+    "Parent_Org": "London",
+    "Total": 188.5,
+    "After": 24.5,
+    "performance_pct": 87.0026525198939
+   }
+  ]
+ },
+ "worcestershire_62d": [
+  {
+   "Org_Code": "RWP",
+   "Org_Name": "WORCESTERSHIRE ACUTE HOSPITALS NHS TRUST",
+   "Total": 370.5,
+   "Within": 209.5,
+   "After": 161.0,
+   "performance_pct": 56.54520917678813
+  }
+ ],
+ "62d_by_region": [
+  {
+   "Parent_Org": "East Of England",
+   "Total": 3120.5,
+   "Within": 2077.5,
+   "After": 1043.0,
+   "performance_pct": 66.57586925172248
+  },
+  {
+   "Parent_Org": "Midlands",
+   "Total": 5569.5,
+   "Within": 3723.5,
+   "After": 1846.0,
+   "performance_pct": 66.85519346440435
+  },
+  {
+   "Parent_Org": "South West",
+   "Total": 3813.5,
+   "Within": 2680.0,
+   "After": 1133.5,
+   "performance_pct": 70.2766487478694
+  },
+  {
+   "Parent_Org": "North East And Yorkshire",
+   "Total": 5222.5,
+   "Within": 3680.0,
+   "After": 1542.5,
+   "performance_pct": 70.46433700335089
+  },
+  {
+   "Parent_Org": "South East",
+   "Total": 4929.0,
+   "Within": 3492.0,
+   "After": 1437.0,
+   "performance_pct": 70.84601339013999
+  },
+  {
+   "Parent_Org": "North West",
+   "Total": 3986.0,
+   "Within": 2938.5,
+   "After": 1047.5,
+   "performance_pct": 73.72052182639237
+  },
+  {
+   "Parent_Org": "London",
+   "Total": 3567.0,
+   "Within": 2787.5,
+   "After": 779.5,
+   "performance_pct": 78.14690215867675
+  }
+ ],
+ "fds_by_region": [
+  {
+   "Parent_Org": "East Of England",
+   "Total": 34516.0,
+   "Within": 24597.0,
+   "After": 9919.0,
+   "performance_pct": 71.26260285085178
+  },
+  {
+   "Parent_Org": "South West",
+   "Total": 34051.0,
+   "Within": 25757.0,
+   "After": 8294.0,
+   "performance_pct": 75.6424187248539
+  },
+  {
+   "Parent_Org": "South East",
+   "Total": 48925.0,
+   "Within": 37748.0,
+   "After": 11177.0,
+   "performance_pct": 77.15482881962187
+  },
+  {
+   "Parent_Org": "North West",
+   "Total": 41844.0,
+   "Within": 33125.0,
+   "After": 8719.0,
+   "performance_pct": 79.16308192333429
+  },
+  {
+   "Parent_Org": "North East And Yorkshire",
+   "Total": 41786.0,
+   "Within": 33261.0,
+   "After": 8525.0,
+   "performance_pct": 79.59843009620448
+  },
+  {
+   "Parent_Org": "Midlands",
+   "Total": 48415.0,
+   "Within": 38893.0,
+   "After": 9522.0,
+   "performance_pct": 80.33254156769596
+  },
+  {
+   "Parent_Org": "London",
+   "Total": 46300.0,
+   "Within": 37880.0,
+   "After": 8420.0,
+   "performance_pct": 81.81425485961124
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+cveID,vendorProject,product,dateAdded,age_years
+CVE-2008-0015,Microsoft,Windows,2026-02-17,18
+CVE-2008-4250,Microsoft,Windows,2026-05-20,18
+CVE-2008-4128,Cisco,IOS,2026-07-13,18
+CVE-2009-0556,Microsoft,Office,2026-01-07,17
+CVE-2009-0238,Microsoft,Office,2026-04-14,17
+CVE-2009-1537,Microsoft,DirectX,2026-05-20,17
+CVE-2009-3459,Adobe,Acrobat and Reader,2026-05-20,17
+CVE-2010-0249,Microsoft,Internet Explorer,2026-05-20,16
+CVE-2010-0806,Microsoft,Internet Explorer,2026-05-20,16
+CVE-2012-1854,Microsoft,Visual Basic for Applications (VBA),2026-04-13,14
+CVE-2015-3246,Red Hat,Libuser,2026-08-26,11
+CVE-2015-5287,Red Hat,Automatic Bug Reporting Tool,2026-08-26,11
+CVE-2015-5477,ISC,BIND,2026-10-08,11
+CVE-2015-3306,ProFTPD,ProFTPD,2026-10-08,11
+CVE-2016-3081,Apache,Struts,2026-10-08,10
+CVE-2017-7921,Hikvision,Multiple Products,2026-03-05,9
+CVE-2018-14634,Linux,Kernel,2026-01-26,8
+CVE-2019-19006,Sangoma,FreePBX,2026-02-03,7
+CVE-2019-1068,Microsoft,SQL Server,2026-08-26,7
+CVE-2020-7796,Synacor,Zimbra Collaboration Suite,2026-02-17,6
+CVE-2020-9715,Adobe,Acrobat,2026-04-13,6
+CVE-2021-39935,GitLab,Community and Enterprise Editions,2026-02-03,5
+CVE-2021-22175,GitLab,GitLab,2026-02-18,5
+CVE-2021-22681,Rockwell,Multiple Products,2026-03-05,5
+CVE-2021-30952,Apple,Multiple Products,2026-03-05,5
+CVE-2021-22054,Omnissa,Workspace One UEM,2026-03-09,5
+CVE-2021-27137,DD-WRT,DD-WRT,2026-07-21,5
+CVE-2021-23758,Ajax.NET Professional,Ajax.NET Professional,2026-08-26,5
+CVE-2021-3199,ONLYOFFICE,Docs,2026-10-08,5

@@ -1,0 +1,11 @@
+Old flaws are still joining the known exploited list. Patching only new flaws leaves a door open.
+
+Dataset source: CISA Known Exploited Vulnerabilities catalogue, version 2026.12.23, released 23 December 2026.
+
+Of 383 flaws added in 2026, 29 were at least 5 years old and 15 were at least 10 years old. The oldest three date from 2008. Most additions are new, so the risk is the long tail, and it is steady: since 2023, 9.5% of additions were at least 5 years old.
+
+Scan legacy systems against the full catalogue, not only this year's releases.
+
+How far back does your patching go?
+
+#CyberSecurity #VulnerabilityManagement #DataAnalysis #PatchManagement #InfoSec

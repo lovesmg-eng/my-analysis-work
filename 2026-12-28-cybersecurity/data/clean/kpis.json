@@ -1,0 +1,67 @@
+{
+  "catalogue_version": "2026.12.23",
+  "catalogue_released": "2026-12-23T17:48:01.4745Z",
+  "overall": {
+    "n": 1867,
+    "same_year": 875,
+    "same_year_pct": 46.9,
+    "age_2plus": 709,
+    "age_2plus_pct": 38.0,
+    "age_5plus": 373,
+    "age_5plus_pct": 20.0,
+    "age_10plus": 99,
+    "age_10plus_pct": 5.3,
+    "median_age": 1.0,
+    "max_age": 20
+  },
+  "added_2026": {
+    "n": 383,
+    "same_year": 276,
+    "same_year_pct": 72.1,
+    "age_2plus": 61,
+    "age_2plus_pct": 15.9,
+    "age_5plus": 29,
+    "age_5plus_pct": 7.6,
+    "age_10plus": 15,
+    "age_10plus_pct": 3.9,
+    "median_age": 0.0,
+    "max_age": 18
+  },
+  "added_2023_to_2026": {
+    "n": 1001,
+    "same_year": 664,
+    "same_year_pct": 66.3,
+    "age_2plus": 202,
+    "age_2plus_pct": 20.2,
+    "age_5plus": 95,
+    "age_5plus_pct": 9.5,
+    "age_10plus": 34,
+    "age_10plus_pct": 3.4,
+    "median_age": 0.0,
+    "max_age": 19
+  },
+  "microsoft_share_old_2026": 9,
+  "oldest_2026": [
+    {
+      "cveID": "CVE-2008-0015",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "dateAdded": "2026-02-17",
+      "age_years": 18
+    },
+    {
+      "cveID": "CVE-2008-4250",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "dateAdded": "2026-05-20",
+      "age_years": 18
+    },
+    {
+      "cveID": "CVE-2008-4128",
+      "vendorProject": "Cisco",
+      "product": "IOS",
+      "dateAdded": "2026-07-13",
+      "age_years": 18
+    }
+  ]
+}

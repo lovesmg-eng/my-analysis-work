@@ -1,0 +1,114 @@
+{
+  "nov_2026_sa": 1929,
+  "oct_2026_sa": 1761,
+  "nov_mom_pct": 9.540034071550263,
+  "nov_yoy_pct": 4.723127035830621,
+  "rate_12m_per_10k": 49.3,
+  "one_in": 203,
+  "rate_nov_2025": 52.9,
+  "rate_peak_recent": 57.6,
+  "rate_peak_period": "2024-02",
+  "rate_2016_19_avg": 44.83958333333334,
+  "total_12m_nsa": 22628,
+  "total_prior_12m_nsa": 24121,
+  "total_12m_change_pct": -6.189627295717425,
+  "cvl_share_nov_pct": 75.99792638672888,
+  "compulsory_share_nov_pct": 15.292897874546396,
+  "admin_share_nov_pct": 7.672369103162261,
+  "cva_nov": 20,
+  "liquidation_share_nov_pct": 91.29082426127528,
+  "admin_12m_sa": 1842.0,
+  "admin_prior_12m_sa": 1520.0,
+  "admin_12m_change_pct": 21.184210526315784,
+  "cvl_12m_change_pct": -9.05927076082883,
+  "compulsory_12m_change_pct": -6.670181914052198,
+  "avg_3m_sep_nov": 1856.0,
+  "avg_3m_prior": 1908.0,
+  "avg_3m_same_2025": 1958.3333333333333,
+  "top3_share_pct": 45.62930882092982,
+  "top5_share_pct": 63.35071592716987,
+  "sectors": [
+    {
+      "Section": "F",
+      "Description": "CONSTRUCTION",
+      "insolvencies_12m_to_nov_2026": 3884.0,
+      "insolvencies_prior_12m": 3971.0,
+      "change": -87.0,
+      "change_pct": -2.190883908335432,
+      "share_pct": 17.16457486300159
+    },
+    {
+      "Section": "G",
+      "Description": "WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES",
+      "insolvencies_12m_to_nov_2026": 3280.0,
+      "insolvencies_prior_12m": 3791.0,
+      "change": -511.0,
+      "change_pct": -13.479293062516486,
+      "share_pct": 14.49531553827117
+    },
+    {
+      "Section": "I",
+      "Description": "ACCOMMODATION AND FOOD SERVICE ACTIVITIES",
+      "insolvencies_12m_to_nov_2026": 3161.0,
+      "insolvencies_prior_12m": 3379.0,
+      "change": -218.0,
+      "change_pct": -6.451612903225806,
+      "share_pct": 13.969418419657062
+    },
+    {
+      "Section": "N",
+      "Description": "ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES",
+      "insolvencies_12m_to_nov_2026": 2147.0,
+      "insolvencies_prior_12m": 2461.0,
+      "change": -314.0,
+      "change_pct": -12.759041040227551,
+      "share_pct": 9.488244652642743
+    },
+    {
+      "Section": "M",
+      "Description": "PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",
+      "insolvencies_12m_to_nov_2026": 1863.0,
+      "insolvencies_prior_12m": 1994.0,
+      "change": -131.0,
+      "change_pct": -6.569709127382146,
+      "share_pct": 8.233162453597313
+    },
+    {
+      "Section": "C",
+      "Description": "MANUFACTURING",
+      "insolvencies_12m_to_nov_2026": 1773.0,
+      "insolvencies_prior_12m": 1972.0,
+      "change": -199.0,
+      "change_pct": -10.09127789046653,
+      "share_pct": 7.835425136998408
+    },
+    {
+      "Section": "J",
+      "Description": "INFORMATION AND COMMUNICATION",
+      "insolvencies_12m_to_nov_2026": 1360.0,
+      "insolvencies_prior_12m": 1484.0,
+      "change": -124.0,
+      "change_pct": -8.355795148247978,
+      "share_pct": 6.010252784161216
+    },
+    {
+      "Section": "L",
+      "Description": "REAL ESTATE ACTIVITIES",
+      "insolvencies_12m_to_nov_2026": 994.0,
+      "insolvencies_prior_12m": 774.0,
+      "change": 220.0,
+      "change_pct": 28.42377260981912,
+      "share_pct": 4.392787696659006
+    }
+  ],
+  "real_estate": {
+    "Section": "L",
+    "Description": "REAL ESTATE ACTIVITIES",
+    "insolvencies_12m_to_nov_2026": 994.0,
+    "insolvencies_prior_12m": 774.0,
+    "change": 220.0,
+    "change_pct": 28.42377260981912,
+    "share_pct": 4.392787696659006
+  },
+  "rate_vs_prepandemic_pct": 9.947498025368184
+}

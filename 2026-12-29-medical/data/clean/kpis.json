@@ -1,0 +1,299 @@
+{
+ "rows_nov": 42343,
+ "rows_oct": 43309,
+ "non_numeric_nov": 254,
+ "providers_nov": 117,
+ "nov": {
+  "days": 30,
+  "nctr_mean": 23881.3,
+  "discharged_mean": 9773.8,
+  "remaining_mean": 14107.5,
+  "remaining_min": 13702,
+  "remaining_max": 14541,
+  "remaining_share": 0.5907,
+  "check_nctr_equals_dis_plus_rem": true,
+  "discharged_weekday_mean": 11071.7,
+  "discharged_weekend_mean": 6745.6,
+  "remaining_weekday_mean": 14195.9,
+  "remaining_weekend_mean": 13901.1
+ },
+ "oct": {
+  "days": 31,
+  "nctr_mean": 23881.8,
+  "discharged_mean": 10051.4,
+  "remaining_mean": 13830.4,
+  "remaining_min": 13188,
+  "remaining_max": 14316,
+  "remaining_share": 0.5791,
+  "check_nctr_equals_dis_plus_rem": true,
+  "discharged_weekday_mean": 11306.8,
+  "discharged_weekend_mean": 6982.7,
+  "remaining_weekday_mean": 13888.3,
+  "remaining_weekend_mean": 13688.9
+ },
+ "remaining_change_oct_to_nov_pct": 2.0,
+ "weekend_discharge_gap_pct": -39.1,
+ "pathways_nov": {
+  "All pathways Total": {
+   "patients": 49195,
+   "days": 298763,
+   "avg_days": 6.07,
+   "patient_share": 1.0,
+   "day_share": 1.0
+  },
+  "Pathway 0 Total": {
+   "patients": 21664,
+   "days": 69357,
+   "avg_days": 3.2,
+   "patient_share": 0.4404,
+   "day_share": 0.2321
+  },
+  "Pathway 1 Total": {
+   "patients": 17997,
+   "days": 115179,
+   "avg_days": 6.4,
+   "patient_share": 0.3658,
+   "day_share": 0.3855
+  },
+  "Pathway 2 Total": {
+   "patients": 5826,
+   "days": 54764,
+   "avg_days": 9.4,
+   "patient_share": 0.1184,
+   "day_share": 0.1833
+  },
+  "Pathway 3 Total": {
+   "patients": 3708,
+   "days": 59463,
+   "avg_days": 16.04,
+   "patient_share": 0.0754,
+   "day_share": 0.199
+  }
+ },
+ "new_care_home_avg_delay": 18.5,
+ "delay_reasons_total_daily_avg": 12532.8,
+ "delay_reason_categories": {
+  "Capacity": 0.3084,
+  "Interface process": 0.3041,
+  "Hospital process": 0.2013,
+  "Care transfer hub process": 0.1306,
+  "Wellbeing concerns": 0.0556
+ },
+ "top_reasons": [
+  {
+   "reason": "Care transfer hub process \u2013 Waiting for confirmation of immediate care needs and pathway",
+   "daily_avg": 1095.0,
+   "share": 0.0874
+  },
+  {
+   "reason": "Capacity \u2013 Bed-based rehabilitation, reablement or recovery services not yet available (Pathway 2)",
+   "daily_avg": 1085.5,
+   "share": 0.0866
+  },
+  {
+   "reason": "Interface process \u2013 Bed-based rehabilitation, reablement or recovery service arrangements still underway (Pathway 2)",
+   "daily_avg": 849.5,
+   "share": 0.0678
+  },
+  {
+   "reason": "Interface process \u2013 Residential/nursing home care arrangements still underway (Pathway 3)",
+   "daily_avg": 837.5,
+   "share": 0.0668
+  },
+  {
+   "reason": "Capacity \u2013 Residential/nursing home care not yet available (Pathway 3)",
+   "daily_avg": 798.5,
+   "share": 0.0637
+  },
+  {
+   "reason": "Capacity \u2013 Home-based rehabilitation, reablement or recovery services not yet available\u00a0(Pathway 1)",
+   "daily_avg": 753.0,
+   "share": 0.0601
+  }
+ ],
+ "delayed_bed_days_nov": 423224,
+ "delayed_bed_day_cost_gbp": 237851888,
+ "implied_cost_per_day_gbp": 562.0,
+ "delayed_bed_days_oct": 428743,
+ "delayed_bed_day_cost_oct_gbp": 240953566,
+ "additional_bed_days": {
+  "Number of additional bed days, patients with length of stay of 14 days or over": {
+   "snapshots": 4,
+   "mean": 140138.2,
+   "latest": 135968.0
+  },
+  "Number of additional bed days, patients with length of stay of 21 days or over": {
+   "snapshots": 4,
+   "mean": 124725.2,
+   "latest": 121718.0
+  },
+  "Number of additional bed days, patients with length of stay of 7 days or over": {
+   "snapshots": 4,
+   "mean": 150691.8,
+   "latest": 146614.0
+  }
+ },
+ "regions": [
+  {
+   "region": "London",
+   "nctr_mean": 3255.4667,
+   "discharged_mean": 1154.3667,
+   "remaining_mean": 2101.1,
+   "remaining_share": 0.6454
+  },
+  {
+   "region": "South West",
+   "nctr_mean": 2953.9333,
+   "discharged_mean": 1093.4333,
+   "remaining_mean": 1860.5,
+   "remaining_share": 0.6298
+  },
+  {
+   "region": "North West",
+   "nctr_mean": 3636.3,
+   "discharged_mean": 1352.8333,
+   "remaining_mean": 2283.4667,
+   "remaining_share": 0.628
+  },
+  {
+   "region": "South East",
+   "nctr_mean": 3605.0667,
+   "discharged_mean": 1379.6333,
+   "remaining_mean": 2225.4333,
+   "remaining_share": 0.6173
+  },
+  {
+   "region": "North East And Yorkshire",
+   "nctr_mean": 3875.0333,
+   "discharged_mean": 1528.0,
+   "remaining_mean": 2347.0333,
+   "remaining_share": 0.6057
+  },
+  {
+   "region": "Midlands",
+   "nctr_mean": 4497.0667,
+   "discharged_mean": 2189.1333,
+   "remaining_mean": 2307.9333,
+   "remaining_share": 0.5132
+  },
+  {
+   "region": "East Of England",
+   "nctr_mean": 2058.4333,
+   "discharged_mean": 1076.4333,
+   "remaining_mean": 982.0,
+   "remaining_share": 0.4771
+  }
+ ],
+ "providers_total": 117,
+ "providers_nctr100plus": 97,
+ "provider_remaining_share_median": 0.604,
+ "provider_remaining_share_p10": 0.4095,
+ "provider_remaining_share_p90": 0.7376,
+ "providers_highest_remaining_share": [
+  {
+   "org_code": "RM3",
+   "org_name": "Northern Care Alliance Nhs Foundation Trust",
+   "region": "North West",
+   "nctr_mean": 228.0333,
+   "remaining_mean": 216.5667,
+   "remaining_share": 0.9497
+  },
+  {
+   "org_code": "RP5",
+   "org_name": "Doncaster And Bassetlaw Teaching Hospitals Nhs Foundation Trust",
+   "region": "North East And Yorkshire",
+   "nctr_mean": 134.3333,
+   "remaining_mean": 126.8667,
+   "remaining_share": 0.9444
+  },
+  {
+   "org_code": "RHQ",
+   "org_name": "Sheffield Teaching Hospitals Nhs Foundation Trust",
+   "region": "North East And Yorkshire",
+   "nctr_mean": 212.4,
+   "remaining_mean": 189.8,
+   "remaining_share": 0.8936
+  },
+  {
+   "org_code": "RJZ",
+   "org_name": "King'S College Hospital Nhs Foundation Trust",
+   "region": "London",
+   "nctr_mean": 290.5667,
+   "remaining_mean": 255.6333,
+   "remaining_share": 0.8798
+  },
+  {
+   "org_code": "RJ7",
+   "org_name": "St George'S University Hospitals Nhs Foundation Trust",
+   "region": "London",
+   "nctr_mean": 111.5667,
+   "remaining_mean": 95.7667,
+   "remaining_share": 0.8584
+  }
+ ],
+ "providers_lowest_remaining_share": [
+  {
+   "org_code": "RWP",
+   "org_name": "Worcestershire Acute Hospitals Nhs Trust",
+   "region": "Midlands",
+   "nctr_mean": 150.0667,
+   "remaining_mean": 37.9,
+   "remaining_share": 0.2526
+  },
+  {
+   "org_code": "RM1",
+   "org_name": "Norfolk And Norwich University Hospitals Nhs Foundation Trust",
+   "region": "East Of England",
+   "nctr_mean": 177.3333,
+   "remaining_mean": 42.3333,
+   "remaining_share": 0.2387
+  },
+  {
+   "org_code": "RXK",
+   "org_name": "Sandwell And West Birmingham Hospitals Nhs Trust",
+   "region": "Midlands",
+   "nctr_mean": 119.7333,
+   "remaining_mean": 24.5,
+   "remaining_share": 0.2046
+  },
+  {
+   "org_code": "RHW",
+   "org_name": "Royal Berkshire Nhs Foundation Trust",
+   "region": "South East",
+   "nctr_mean": 100.3333,
+   "remaining_mean": 16.1667,
+   "remaining_share": 0.1611
+  },
+  {
+   "org_code": "RTD",
+   "org_name": "The Newcastle Upon Tyne Hospitals Nhs Foundation Trust",
+   "region": "North East And Yorkshire",
+   "nctr_mean": 155.5,
+   "remaining_mean": 15.1333,
+   "remaining_share": 0.0973
+  }
+ ],
+ "provider_remaining_sum_mean": 14107.5,
+ "timeseries": {
+  "nov2025_remaining_mean": 13179.3,
+  "nov2026_remaining_mean": 14107.5,
+  "oct2026_remaining_mean": 13830.4,
+  "recent_months": {
+   "2025-10": 13116.9,
+   "2025-11": 13179.3,
+   "2025-12": 12838.3,
+   "2026-01": 13822.9,
+   "2026-02": 13888.0,
+   "2026-03": 13553.8,
+   "2026-04": 13611.7,
+   "2026-05": 13291.2,
+   "2026-06": 13617.8,
+   "2026-07": 14054.5,
+   "2026-08": 13832.7,
+   "2026-09": 13720.6,
+   "2026-10": 13830.4,
+   "2026-11": 14107.5
+  },
+  "nov_yoy_pct": 7.04
+ }
+}

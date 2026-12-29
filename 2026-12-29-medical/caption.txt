@@ -1,0 +1,17 @@
+In November 2026, an average of 14,108 patients a day in England no longer met the criteria to reside in hospital, yet were still in a bed at the end of the day. Where does discharge actually lose time?
+
+Problem: delayed discharge is often reported as one number. I split it by discharge pathway, delay reason, region and day of week to see where the delayed days concentrate.
+
+Data source: NHS England Acute Discharge Situation Report dataset, England, November 2026, with October 2026 for comparison and the national daily series from April 2021. Daily returns from type 1 acute trusts, adults only. Source: https://www.england.nhs.uk/statistics/statistical-work-areas/discharge-delays/acute-discharge-situation-report/
+
+Data checks: 42,343 records in the November file across national, region, ICB and provider levels, kept separate so nothing was double counted. Provider figures sum exactly to the England total, and patients fit to leave equal discharges plus patients remaining on every day of the month.
+
+KPIs: patients remaining each day and their share of patients fit to leave, average delay and share of delayed days by pathway, delay reason groups for patients with a stay of 7 days or more, regional remaining share, and weekday against weekend discharges.
+
+Findings: 59.1% of patients fit to leave were still in hospital that day, up from 57.9% in October and 7.0% higher than November 2025. The dataset costs 423,224 delayed bed days in November at £237.9 million. Pathway 1, going home with new support, is 37% of delayed patients but 39% of all delayed days, the largest block. Pathway 3, a new care home or hospice admission, is only 8% of delayed patients yet 20% of delayed days, with an average delay of 16.0 days and 18.5 days for a new care home place. Even Pathway 0, where no new care is needed, still waits 3.2 days. Capacity and interface process reasons together account for 61% of patients with a 7 day or longer stay who were still waiting, and the single biggest reason was waiting for confirmation of care needs and pathway, about 1,095 patients a day. London had the highest remaining share at 64.5%, the East of England the lowest at 47.7%, and the Midlands was second lowest at 51.3%. Discharges averaged 11,072 on weekdays and 6,746 at weekends, 39% lower.
+
+Limitations: daily sitrep returns are unvalidated management information. The costed delayed bed day total uses a different count from pathway days delayed, so the two should not be mixed. Regional and provider comparisons are not adjusted for case mix or local services.
+
+Recommendation: clear the care needs and pathway confirmation step first, and protect weekend discharge capacity for Pathway 1, where the delayed days are concentrated.
+
+#NHSInformatics #DataAnalytics #HealthcareData #HospitalDischarge #SeniorDataAnalyst

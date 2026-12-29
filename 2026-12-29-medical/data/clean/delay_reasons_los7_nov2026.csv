@@ -1,0 +1,38 @@
+reason,patients_daily_avg,category,share
+Care transfer hub process – Waiting for confirmation of immediate care needs and pathway,1095.0,Care transfer hub process,0.08737108775009475
+"Capacity – Bed-based rehabilitation, reablement or recovery services not yet available (Pathway 2)",1085.5,Capacity,0.08661307374678343
+"Interface process – Bed-based rehabilitation, reablement or recovery service arrangements still underway (Pathway 2)",849.5,Interface process,0.0677824100855758
+Interface process – Residential/nursing home care arrangements still underway (Pathway 3),837.5,Interface process,0.06682491871297201
+Capacity – Residential/nursing home care not yet available (Pathway 3),798.5,Capacity,0.06371307175200973
+"Capacity – Home-based rehabilitation, reablement or recovery services not yet available (Pathway 1)",753.0,Capacity,0.060082583630887074
+Interface process – Other home-based social care service arrangements still underway (Pathway 1),676.5,Interface process,0.05397857613053799
+Hospital process – Awaiting therapy review of need for supported discharge,668.25,Hospital process,0.053320300811872896
+Hospital process – Awaiting referral to care transfer hub for supported discharge,502.75,Hospital process,0.04011489896471245
+"Interface process – Home based rehabilitation, reablement or recovery service arrangements still underway (Pathway 1)",470.5,Interface process,0.0375416409008398
+Care transfer hub process– Awaiting necessary referrals by care transfer hub,443.0,Care transfer hub process,0.03534738983862281
+"Hospital process – Awaiting medicines to take home, discharge letter or other discharge documentation",432.5,Hospital process,0.0345095848875945
+Hospital process - Awaiting medical review of need for supported discharge,429.75,Hospital process,0.0342901597813728
+Capacity – Other home-based social care service not yet available (Pathway 1),375.0,Capacity,0.029921605393868067
+Hospital process – Awaiting formal decision to discharge (inc diagnostic test results),273.0,Hospital process,0.021782928726735953
+Interface process – Out of area discharge arrangements requested but not completed,258.75,Interface process,0.020645907721768966
+Wellbeing concerns - Issues with discharge destination readiness,235.5,Wellbeing concerns,0.018790768187349146
+Capacity – Equipment and associated training not yet delivered (Pathway 1-3),233.0,Capacity,0.01859129081805669
+Capacity – End of life care inc Fast-Track CHC not yet available (Pathway 1 or 3),216.0,Capacity,0.017234844706868004
+Interface process – End of life care inc Fast-Track CHC arrangement still underway?(Pathway 1 or 3),195.0,Interface process,0.015559234804811395
+Wellbeing concerns – Ongoing safeguarding concern,184.0,Wellbeing concerns,0.014681534379924598
+Hospital process – Awaiting patient transport services,167.25,Hospital process,0.013345036005665157
+Wellbeing concerns – Patient /family/carer concerns over discharge readiness,152.75,Wellbeing concerns,0.012188067263768925
+Interface process – Self-funded care package arrangements still underway,136.75,Interface process,0.01091141210029722
+Wellbeing concerns – Awaiting determination of mental capacity,124.75,Wellbeing concerns,0.009953920727693443
+Capacity – Awaiting restart of existing social care arrangements (Pathway 0),118.0,Capacity,0.009415331830603817
+Interface process – Further action requested by agreed provider,111.75,Interface process,0.008916638407372683
+Capacity – Mental health admitted patient care not yet available (Pathway 2),103.25,Capacity,0.008238415351778341
+Interface process – Patient/family/carer choice discussions on package still underway,98.5,Interface process,0.007859408350122679
+Care transfer hub process – Awaiting confirmation of funding eligibility,98.25,Care transfer hub process,0.007839460613193433
+Interface process – Housing provision arrangement for homelessness still underway (Pathway 0 or 1),91.5,Interface process,0.007300871716103808
+Capacity – Other home-based community health services not yet available (Pathway 1),65.25,Capacity,0.005206359338533043
+Interface process – Other home-based community health service arrangements still underway (Pathway 1),62.0,Interface process,0.004947038758452853
+Capacity – Housing provision not yet available (Pathway 0 or 1),59.5,Capacity,0.0047475613891604
+Capacity – Housing adaptations not yet completed (Pathway 1 or 3),57.75,Capacity,0.004607927230655682
+Hospital process – Remaining in hospital due to infection prevention and control restrictions,49.75,Hospital process,0.00396959964891983
+Interface process – Homeless with no recourse to public funds?,23.25,Interface process,0.00185513953441982

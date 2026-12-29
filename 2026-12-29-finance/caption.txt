@@ -1,0 +1,35 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+Borrowing fell in November. Day-to-day spending did not.
+
+The problem
+A lower borrowing figure can look like improving public finances. I examined the ONS Public sector finances data to November 2026 to see what actually drove the fall.
+
+Dataset source
+ONS Public sector finances time series (PUSF), released 22 December 2026. Series DZLS, DZLT, DZLW, HF6W, HF6X, RUUW, JW2O, JW2Q, JNYX and JW2P, April to November 2026 with November detail.
+https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026
+
+Data preparation
+Monthly series were aligned on month, incomplete months after November 2026 were removed, and financial year totals were built from April to November for both years so the comparison is like for like.
+
+KPIs
+November borrowing against a year earlier, the current budget deficit for day-to-day activity, net investment, receipts and expenditure growth April to November, interest paid as a share of receipts, the cash requirement, and net debt in cash terms and as a share of GDP.
+
+Findings
+Borrowing was £8.7 billion in November, 11.5% lower than a year earlier. The current budget deficit, which funds day-to-day activity, was £9.2 billion, 177% higher than November 2025. The gap is net investment, which was negative at £0.5 billion after a £5.9 billion accounting entry for the student loan repayment threshold freeze. Without that entry, borrowing would have been about £14.6 billion.
+April to November, receipts rose 6.1% to £815.7 billion, faster than current expenditure at 5.1%, so borrowing for the year so far is £117.1 billion, 8.4% lower than a year earlier.
+Interest remains the pressure point. £99.7 billion was paid April to November, 12.2% of receipts against 11.9% a year earlier, and central government interest excluding the index-linked uplift rose 16.6%.
+Cash still had to be raised from markets. The net cash requirement was £23.4 billion in November, up 72.7% year on year, and £128.5 billion April to November, up 4.2% despite lower borrowing. Net debt reached £3,063.5 billion, 95.8% of GDP, up 1.3 percentage points year on year.
+
+Limitations
+November figures are provisional and revised in later releases. Monthly debt interest is volatile because index-linked gilts move with inflation. The £5.9 billion student loan entry is an estimate of higher future repayments, not cash received, and its balance sheet effect is not yet recorded.
+
+Recommendation
+Read borrowing together with the current budget deficit and the cash requirement. A single month can improve on paper while day-to-day spending and cash needs move the other way.
+
+Do you look at the headline borrowing figure, or at what sits underneath it?
+
+Dataset source: ONS Public sector finances (PUSF), November 2026. Analysis by Emmanuel Chukwukereuba.
+
+#Finance #DataAnalytics #PublicFinance #UKEconomy #ONS

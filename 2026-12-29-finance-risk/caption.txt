@@ -1,0 +1,35 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+Household debt risk is elevated and rising. My rating: AMBER-RED.
+
+The problem
+A single month of personal insolvency figures can mislead, especially when registration delays distort the year-on-year comparison. I examined the Insolvency Service individual insolvency data to November 2026 to assess the underlying household risk.
+
+Dataset source
+Insolvency Service, Individual Insolvency Statistics November 2026, published 18 December 2026. Long-run monthly series, January 2000 to November 2026, England and Wales, seasonally adjusted unless stated.
+https://www.gov.uk/government/statistics/individual-insolvencies-november-2026
+
+Data preparation
+Monthly series were aligned on month, missing-value codes were treated as missing, and 12-month rolling totals, 3-month averages, case shares and benchmark period averages were built from the monthly data so comparisons are like for like.
+
+KPIs
+Monthly and 12-month insolvency totals, the rate per 10,000 adults, IVA, debt relief order and bankruptcy shares, the 3-month average against the previous quarter, the level against the 2016 to 2019 monthly average, and Breathing Space registrations.
+
+Findings
+13,038 people entered insolvency in November 2026, the fourth-highest month in the series, after October as the third-highest. November was 46.7% above the 2016 to 2019 monthly average of 8,890.
+In the 12 months to November 2026, 29.2 in every 10,000 adults entered insolvency, 1 in 342 adults, up from 24.8 a year earlier. The September to November average was 12,801 a month, 7.5% above June to August, so this is not one odd month.
+IVAs are driving the rise. There were 8,382 IVAs in November, 64.3% of cases, and IVAs rose 26.8% over 12 months to 60.6% of all cases, up from 56.4%. Debt relief orders rose 4.6% and bankruptcies 16.4% over the same period.
+Breathing Space registrations were 5,439 in November, 24% lower than a year earlier, after the largest money advice group tightened its suitability criteria. That is a change in access, not evidence of falling need.
+
+Limitations
+The 38% year-on-year rise overstates growth. November 2025 was depressed by registration delays during a new case management system, and December 2025 cleared a backlog, which also lifts the 12-month total. Formal insolvency excludes informal debt management plans, and IVA and debt relief order eligibility rules have changed over time, so long comparisons mix need with access. Figures are provisional.
+
+Recommendation
+Judge household risk on the 12-month rate and the 3-month average, not the year-on-year headline. Lenders and advisers should watch IVA volumes and quality closely, and early free debt advice remains the cheapest way to stop arrears becoming insolvency.
+
+Do you read rising IVAs as households getting help earlier, or as distress arriving too late?
+
+Dataset source: Insolvency Service, Individual Insolvency Statistics November 2026. Analysis by Emmanuel Chukwukereuba.
+
+#Finance #RiskAssessment #DataAnalytics #HouseholdDebt #UKEconomy

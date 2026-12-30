@@ -1,0 +1,36 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+UK mortgage arrears are falling. The risk has not gone away, it has moved.
+
+The problem
+A falling arrears total can look like the danger has passed. I examined the Bank of England and FCA mortgage lending data to Q3 2026 to see where the risk now sits, in the old stock of arrears or in new lending.
+
+Dataset source
+Bank of England and FCA Mortgage Lenders and Administrators Return (MLAR) long-run detailed tables, Q1 2007 to Q3 2026, published 8 December 2026. Arrears means missed payments of at least 1.5% of the outstanding balance, or the property in possession.
+https://www.bankofengland.co.uk/statistics/mortgage-lenders-and-administrators/2026/2026-q3
+
+Data preparation
+Tables 1.7 (arrears), 1.31 (loan to value and income multiple) and 1.22 (interest rates) were taken for all residential loans to individuals, regulated and non-regulated. Changes, shares and averages were calculated from the levels in the dataset.
+
+KPIs
+Arrears balances and their share of all mortgage balances, accounts in arrears, new arrears cases as a share of the stock, deep arrears share, possessions, and the share of new advances over 90% loan to value, at high loan to income, and priced at least 2 points above Bank Rate.
+
+Findings
+Balances in arrears were £19.4 billion in Q3 2026, 1.10% of all mortgage balances, down 5.7% in a year. Accounts in arrears fell 7.3% to 158,362, with an average balance of £122,479. That is progress, but 1.10% is still above the 2019 average of 0.95%, even if it is far below the 3.64% peak of Q1 2009.
+The tail is heavy. 56.1% of arrears balances are deep cases, at least 5% behind or in possession, and 27.8% are 10% or more behind. 80.2% of cases have no concession or arrangement in place. Possessions fell to 2,017 in the quarter, down 18.7% in a year.
+The front end is where risk is building. New cases were 9.6% of arrears balances, the highest share since Q3 2024, with 13,711 accounts entering arrears. At the same time 9.0% of new advances were over 90% loan to value, the highest share since Q2 2008, 45.1% were at high loan to income, and 6.4% were priced at least 2 points above Bank Rate.
+
+Risk rating: AMBER. The stock is improving, but inflow and new lending leverage are rising.
+
+Limitations
+The data are quarterly and not seasonally adjusted. Arrears below 1.5% of the balance are not counted, so early missed payments are missed. Figures can be revised in later releases.
+
+Recommendation
+Lenders and advisers should stress test high loan to value, high loan to income cases against a rate rise, and contact new arrears cases early, before they reach the deep bands where recovery is hardest.
+
+Is the bigger risk now the old arrears stock, or the leverage in new lending?
+
+Dataset source: Bank of England and FCA MLAR, Q3 2026. Analysis by Emmanuel Chukwukereuba.
+
+#Finance #RiskManagement #Mortgages #DataAnalytics #UKEconomy

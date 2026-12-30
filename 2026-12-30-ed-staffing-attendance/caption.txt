@@ -1,0 +1,15 @@
+Do busy A&E departments simply need more staff? I tested overall staffing normalised to attendance across 115 acute trusts.
+
+Problem: staffing is usually discussed as headcount, not relative to demand, and local rostering has no national collection.
+
+Data source: NHS Workforce Statistics September 2026, trust clinical FTE at 30 September 2026. NHS England A&E Attendances and Emergency Admissions September 2026, Type 1 attendances and waits by provider. NHS England KH03 bed occupancy Q2 2026/27.
+
+Method: clinical FTE per 1,000 Type 1 attendances in September. Spearman and Pearson correlation, staffing quartiles, and regression controlling bed occupancy and admission rate. SQL checks on totals.
+
+Findings: median 371 clinical FTE per 1,000 attendances, middle half 298 to 443, full range 183 to 1,216. Higher overall staffing was associated with lower within 4 hour performance, Spearman -0.36. Highest staffing quartile median 53.6% within 4 hours versus 63.6% in the lowest quartile. But the highest quartile had fewer 12 hour decision to admit waits, 77 versus 128 per 1,000 admissions. Bed occupancy alone explained 0.4% of variation in 4 hour performance.
+
+Limitations: this is overall trust clinical staffing, not ED rostered staff by hour or grade. It likely marks tertiary complexity and case mix. September snapshot, cross sectional, no deprivation or acuity control in national trust files used. Correlation is not causation.
+
+Recommendation: do not judge ED staffing from trust totals. Collect rostered ED staff by hour, grade and attendance acuity, then test flow within departments over time.
+
+#NHSInformatics #DataAnalytics #HealthcareData #EmergencyCare #SeniorDataAnalyst

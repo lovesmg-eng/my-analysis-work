@@ -1,0 +1,274 @@
+{
+  "trusts": 115,
+  "type1_attendances": 1452141,
+  "clinical_per1000_median": 371.33,
+  "clinical_per1000_iqr": [
+    298.23,
+    442.79
+  ],
+  "clinical_per1000_range": [
+    183.24,
+    1215.87
+  ],
+  "within4_median": 59.4,
+  "corr_clinical_within4": {
+    "n": 115,
+    "pearson_r": -0.288,
+    "p": 0.0018315257024476281,
+    "spearman": -0.356,
+    "spearman_p": 9.448589185465301e-05
+  },
+  "corr_doctors_within4": {
+    "n": 115,
+    "pearson_r": -0.263,
+    "p": 0.004485570745773941,
+    "spearman": -0.342,
+    "spearman_p": 0.000179925504277537
+  },
+  "corr_nurses_within4": {
+    "n": 115,
+    "pearson_r": -0.316,
+    "p": 0.000588228548013636,
+    "spearman": -0.379,
+    "spearman_p": 2.924973076888923e-05
+  },
+  "corr_bedocc_within4": {
+    "n": 110,
+    "pearson_r": -0.065,
+    "p": 0.49673444860339516,
+    "spearman": 0.057,
+    "spearman_p": 0.5561654683819219
+  },
+  "corr_clinical_dta12": {
+    "n": 115,
+    "pearson_r": -0.228,
+    "p": 0.014045702542473582,
+    "spearman": -0.19,
+    "spearman_p": 0.042415200545560604
+  },
+  "ols_within4_staff_bed_adm": {
+    "n": 110,
+    "r2": 0.137,
+    "coef": {
+      "clinical_fte_per1000": -0.0201,
+      "bed_occ": -26.0824,
+      "adm_rate": -0.1987
+    },
+    "se": {
+      "clinical_fte_per1000": 0.0061,
+      "bed_occ": 17.6613,
+      "adm_rate": 0.0998
+    },
+    "t": {
+      "clinical_fte_per1000": -3.29,
+      "bed_occ": -1.48,
+      "adm_rate": -1.99
+    }
+  },
+  "ols_within4_bed_only": {
+    "n": 110,
+    "r2": 0.004,
+    "coef": {
+      "bed_occ": -12.5323
+    },
+    "se": {
+      "bed_occ": 18.3774
+    },
+    "t": {
+      "bed_occ": -0.68
+    }
+  },
+  "quartiles": [
+    {
+      "staff_q": "Q1 lowest",
+      "trusts": 29,
+      "staff_per1000": 245.27,
+      "within4": 63.64,
+      "bed_occ": 91.59,
+      "adm_rate": 21.82,
+      "dta12": 128.44
+    },
+    {
+      "staff_q": "Q2",
+      "trusts": 29,
+      "staff_per1000": 339.4,
+      "within4": 61.79,
+      "bed_occ": 92.37,
+      "adm_rate": 28.51,
+      "dta12": 116.0
+    },
+    {
+      "staff_q": "Q3",
+      "trusts": 28,
+      "staff_per1000": 393.64,
+      "within4": 59.13,
+      "bed_occ": 91.96,
+      "adm_rate": 28.37,
+      "dta12": 100.52
+    },
+    {
+      "staff_q": "Q4 highest",
+      "trusts": 29,
+      "staff_per1000": 523.58,
+      "within4": 53.56,
+      "bed_occ": 90.47,
+      "adm_rate": 28.17,
+      "dta12": 77.32
+    }
+  ],
+  "top_staffed": [
+    {
+      "org_code": "RJ1",
+      "org_name": "Guy's and St Thomas' NHS Foundation Trust",
+      "clinical_fte_per1000": 1215.87,
+      "within4_pct": 61.17
+    },
+    {
+      "org_code": "RHQ",
+      "org_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+      "clinical_fte_per1000": 933.98,
+      "within4_pct": 47.77
+    },
+    {
+      "org_code": "RTD",
+      "org_name": "Newcastle Upon Tyne Hospitals NHS Foundation Trust",
+      "clinical_fte_per1000": 737.19,
+      "within4_pct": 56.13
+    },
+    {
+      "org_code": "RX1",
+      "org_name": "Nottingham University Hospitals NHS Trust",
+      "clinical_fte_per1000": 734.51,
+      "within4_pct": 44.57
+    },
+    {
+      "org_code": "RTR",
+      "org_name": "South Tees Hospitals NHS Foundation Trust",
+      "clinical_fte_per1000": 734.3,
+      "within4_pct": 47.83
+    }
+  ],
+  "bottom_staffed": [
+    {
+      "org_code": "RJ6",
+      "org_name": "Croydon Health Services NHS Trust",
+      "clinical_fte_per1000": 183.24,
+      "within4_pct": 63.1
+    },
+    {
+      "org_code": "RWF",
+      "org_name": "Maidstone and Tunbridge Wells NHS Trust",
+      "clinical_fte_per1000": 197.99,
+      "within4_pct": 72.53
+    },
+    {
+      "org_code": "RN7",
+      "org_name": "Dartford and Gravesham NHS Trust",
+      "clinical_fte_per1000": 207.27,
+      "within4_pct": 74.33
+    },
+    {
+      "org_code": "RLT",
+      "org_name": "George Eliot Hospital NHS Trust",
+      "clinical_fte_per1000": 211.65,
+      "within4_pct": 83.91
+    },
+    {
+      "org_code": "RFF",
+      "org_name": "Barnsley Hospital NHS Foundation Trust",
+      "clinical_fte_per1000": 216.98,
+      "within4_pct": 71.24
+    }
+  ],
+  "emergency_medicine_rows": [
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - All grades",
+      "Grade": "All grades",
+      "value": 11995.87682
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Consultant",
+      "Grade": "Consultant",
+      "value": 2994.02529
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Associate Specialist",
+      "Grade": "Associate Specialist",
+      "value": 249.8533
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Specialty Doctor",
+      "Grade": "Specialty Doctor",
+      "value": 1493.0098
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Staff Grade",
+      "Grade": "Staff Grade",
+      "value": 15.756
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Specialty Registrar",
+      "Grade": "Specialty Registrar",
+      "value": 2832.40964
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Core Training",
+      "Grade": "Core Training",
+      "value": 2561.869
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Foundation Doctor Year 2",
+      "Grade": "Foundation Doctor Year 2",
+      "value": 1496.765
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Foundation Doctor Year 1",
+      "Grade": "Foundation Doctor Year 1",
+      "value": 268.29375
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Hospital Practitioner / Clinical Assistant",
+      "Grade": "Hospital Practitioner / Clinical Assistant",
+      "value": 79.20754
+    },
+    {
+      "Data type": "FTE",
+      "Specialty group": "Emergency medicine",
+      "Specialty": "Emergency medicine",
+      "Staff group 1": "HCHS doctors - Other HCHS Doctor Grades",
+      "Grade": "Other HCHS Doctor Grades",
+      "value": 4.6875
+    }
+  ],
+  "workforce_last_col": "2026-09-30 00:00:00"
+}

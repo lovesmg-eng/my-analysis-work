@@ -1,0 +1,14 @@
+area,group,price_oct_2026,price_oct_2025,change_12m_pct,change_12m_gbp
+England,Nation,292415.0,290790.0,0.56,1625.0
+Scotland,Nation,199316.0,193283.0,3.12,6033.0
+Wales,Nation,217440.0,211106.0,3.0,6334.0
+Northern Ireland,Nation,207272.0,193080.0,7.35,14192.0
+North East,English region,168230.0,160372.0,4.9,7858.0
+North West,English region,221120.0,213865.0,3.39,7255.0
+Yorkshire and The Humber,English region,210967.0,205417.0,2.7,5550.0
+East Midlands,English region,242256.0,240584.0,0.69,1672.0
+West Midlands,English region,237660.0,233904.0,1.61,3756.0
+East of England,English region,337904.0,336231.0,0.5,1673.0
+London,English region,536220.0,557322.0,-3.79,-21102.0
+South East,English region,377805.0,381752.0,-1.03,-3947.0
+South West,English region,300049.0,300498.0,-0.15,-449.0

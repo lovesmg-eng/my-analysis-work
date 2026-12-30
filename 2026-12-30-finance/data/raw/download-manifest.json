@@ -1,0 +1,15 @@
+{
+  "dataset": "UK House Price Index full file, October 2026",
+  "publisher": "HM Land Registry with ONS, Registers of Scotland and Land and Property Services Northern Ireland",
+  "published": "2026-12-16",
+  "downloaded": "2026-12-30",
+  "url": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/UK-HPI-full-file-2026-10.csv",
+  "downloads_page": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-october-2026",
+  "file": "UK-HPI-full-file-2026-10.csv",
+  "bytes": 35350468,
+  "sha256": "5e8af0b316c6a7ab2495d85f36445b86b758f826f2dac272a5d37fc44d573e35",
+  "rows": 153135,
+  "areas": 405,
+  "period": "monthly to October 2026 (Northern Ireland quarterly, Q3 2026)",
+  "licence": "Open Government Licence v3.0"
+}

@@ -1,0 +1,36 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+UK house prices rose 1.1% in a year. That headline hides more than it tells.
+
+The problem
+A national average can look calm while whole regions and property types move the other way. I examined the UK House Price Index data to October 2026 to see where prices are actually rising and where they are falling.
+
+Dataset source
+UK House Price Index full file, October 2026, published 16 December 2026 by HM Land Registry with ONS, Registers of Scotland and Land and Property Services Northern Ireland. The file holds 153,135 monthly records across 405 areas.
+https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-october-2026
+
+Data preparation
+Changes were calculated from the average price levels in the dataset for October 2026 against October 2025. Northern Ireland is published quarterly, so its figure compares the third quarter of 2026 with the third quarter of 2025. Local authorities are the 360 district, unitary and council areas in the file.
+
+KPIs
+UK average price and its change over one month and twelve months, distance from the August 2026 peak, change by nation and English region, change by property type, first-time buyer and cash against mortgage prices in England, and the share of local authorities where prices fell.
+
+Findings
+The UK average price was £272,566 in October 2026, up £2,883 or 1.1% on a year earlier, but down 0.3% in the month and £1,894 below the August 2026 peak of £274,460.
+Growth is regional. Northern Ireland rose 7.3%, the North East 4.9% and the North West 3.4%, while England rose only 0.6%. London fell 3.8% to £536,220, down £21,102 in a year, and the South East and South West also fell.
+Property type matters just as much. Semi-detached homes rose 2.6% to £279,995 and terraced homes 1.8%, but flats fell 2.6% to £190,821, the only faller.
+At local level, 115 of 360 local authorities, 31.9%, saw prices fall over the year. The median local change was a rise of 1.1%, so the national figure sits in the middle of a wide spread. Closer to home, the West Midlands averaged £237,660, up 1.6%, and Wyre Forest £238,935, up 2.0%.
+For buyers in England, first-time buyers paid £244,775 on average, up 0.5% in a year. Cash purchase prices rose 0.2% and mortgage purchase prices 0.7%, so neither route is getting cheaper in cash terms.
+
+Limitations
+Recent months are provisional and are revised as sale registrations complete. Sales volumes in the file are not yet final after August 2026, so this analysis makes no claim about transaction numbers. Prices are in cash terms and are not adjusted for inflation, and monthly movements are not seasonally adjusted.
+
+Recommendation
+Judge a purchase, valuation or lending decision on the local area and the property type, not on the UK average. A rising national figure can sit alongside a falling street.
+
+Is the UK average price still a useful number, or has the market split too far for one figure to mean anything?
+
+Dataset source: UK House Price Index, October 2026. Analysis by Emmanuel Chukwukereuba.
+
+#Finance #DataAnalytics #HousePrices #UKEconomy #PropertyMarket

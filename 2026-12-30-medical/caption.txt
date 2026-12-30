@@ -1,0 +1,17 @@
+In the summer quarter, July to September 2026, 90.6% of general and acute hospital beds in England were occupied on an average day. That is before winter pressure. How much headroom was really left?
+
+Problem: bed occupancy is usually reported as one England average. I looked at the spread across trusts, sectors and regions to see where the pressure actually sits.
+
+Data source: NHS England Bed Availability and Occupancy (KH03) overnight dataset, England, Q2 2026/27, published 19 November 2026, with Q1 2026/27 for comparison. Source: https://www.england.nhs.uk/statistics/statistical-work-areas/bed-availability-and-occupancy/bed-data-overnight/
+
+Data checks: 178 providers in the Q2 file. Provider rows sum exactly to the England total of 125,602 available beds a day, region rows reconcile to the same total, and specialty rows sum to the 111,507 occupied beds.
+
+KPIs: occupancy and free beds by sector, median and quartiles across 131 acute trusts with at least 100 general and acute beds, share of trusts at 92%, 95% and 98% occupancy, regional occupancy, and occupied beds by specialty.
+
+Findings: 90,508 of 99,877 general and acute beds were occupied each day, leaving 9,369 free. The median acute trust ran at 91.4%, above the England average, and 57 of 131 trusts were at 92% or more, with 29 at 95% or more and 22 averaging fewer than 20 free beds a day. The Midlands had the highest regional occupancy at 92.1%, with 7 of its 24 larger acute trusts at 95% or more, against 88.7% in the North West. Mental illness beds were nearly as full at 89.6%, and 10 of 46 larger mental health providers were at 95% or more. General medicine and geriatric medicine together held 33,994 occupied beds a day, 30.5% of all occupied overnight beds.
+
+Limitations: quarterly averages hide daily peaks. Four acute trusts present in Q1 are absent from the Q2 file, so bed totals are not like for like between quarters. Adding them back at Q1 levels gives 90.4% occupancy, so the headline rate is broadly robust. Two returns were estimated by NHS England, and one trust reported available beds with zero occupied, so it is excluded from trust rankings.
+
+Recommendation: plan winter capacity trust by trust rather than from the England average, starting with Midlands trusts already running above 95% in summer.
+
+#NHSInformatics #DataAnalytics #HealthcareData #BedOccupancy #SeniorDataAnalyst

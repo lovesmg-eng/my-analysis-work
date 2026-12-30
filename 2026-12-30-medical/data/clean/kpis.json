@@ -1,0 +1,343 @@
+{
+ "2026Q1": {
+  "providers": 183,
+  "england_available_total": 129175.28571428565,
+  "provider_sum_available_total": 129175.28571428572,
+  "region_sum_available_total": 129175.28571428571,
+  "england_occupied_total": 114730.13186813187,
+  "provider_sum_occupied_total": 114730.13186813188,
+  "available_total": 129175.28571428565,
+  "occupied_total": 114730.13186813187,
+  "occupancy_total": 0.8881740128053282,
+  "free_total": 14445.153846153786,
+  "available_general_acute": 103338.0659340659,
+  "occupied_general_acute": 93885.97802197804,
+  "occupancy_general_acute": 0.9085323706549849,
+  "free_general_acute": 9452.087912087867,
+  "available_learning_disability": 662.6263736263737,
+  "occupied_learning_disability": 431.62637362637366,
+  "occupancy_learning_disability": 0.6513872535199589,
+  "free_learning_disability": 231.00000000000006,
+  "available_maternity": 7403.340659340658,
+  "occupied_maternity": 4552.21978021978,
+  "occupancy_maternity": 0.6148872501870258,
+  "free_maternity": 2851.1208791208783,
+  "available_mental_illness": 17771.252747252747,
+  "occupied_mental_illness": 15860.307692307691,
+  "occupancy_mental_illness": 0.8924698735579871,
+  "free_mental_illness": 1910.9450549450557
+ },
+ "2026Q2": {
+  "providers": 178,
+  "england_available_total": 125602.06521739128,
+  "provider_sum_available_total": 125602.0652173913,
+  "region_sum_available_total": 125602.0652173913,
+  "england_occupied_total": 111506.84782608692,
+  "provider_sum_occupied_total": 111506.84782608695,
+  "available_total": 125602.06521739128,
+  "occupied_total": 111506.84782608692,
+  "occupancy_total": 0.8877787768305525,
+  "free_total": 14095.217391304366,
+  "available_general_acute": 99876.49999999996,
+  "occupied_general_acute": 90507.53260869566,
+  "occupancy_general_acute": 0.9061944762651445,
+  "free_general_acute": 9368.967391304293,
+  "available_learning_disability": 674.25,
+  "occupied_learning_disability": 438.91304347826093,
+  "occupancy_learning_disability": 0.650964840160565,
+  "free_learning_disability": 235.33695652173907,
+  "available_maternity": 7116.739130434783,
+  "occupied_maternity": 4482.82608695652,
+  "occupancy_maternity": 0.6298988911629041,
+  "free_maternity": 2633.913043478263,
+  "available_mental_illness": 17934.57608695652,
+  "occupied_mental_illness": 16077.576086956518,
+  "occupancy_mental_illness": 0.8964569895047275,
+  "free_mental_illness": 1857.0000000000018
+ },
+ "zero_occupied_ga_providers_q2": [
+  {
+   "org_code": "RJR",
+   "org_name": "COUNTESS OF CHESTER HOSPITAL NHS FOUNDATION TRUST",
+   "available_general_acute": 494.42391304347825
+  }
+ ],
+ "absent_in_q2": [
+  {
+   "org_code": "RVJ",
+   "org_name": "NORTH BRISTOL NHS TRUST",
+   "available_general_acute": 1006.9010989010989,
+   "occupied_general_acute": 937.967032967033
+  },
+  {
+   "org_code": "RNS",
+   "org_name": "NORTHAMPTON GENERAL HOSPITAL NHS TRUST",
+   "available_general_acute": 711.6813186813187,
+   "occupied_general_acute": 638.4395604395604
+  },
+  {
+   "org_code": "RWD",
+   "org_name": "UNITED LINCOLNSHIRE TEACHING HOSPITALS NHS TRUST",
+   "available_general_acute": 976.934065934066,
+   "occupied_general_acute": 757.7912087912088
+  },
+  {
+   "org_code": "RGP",
+   "org_name": "JAMES PAGET UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
+   "available_general_acute": 430.0,
+   "occupied_general_acute": 327.54945054945057
+  },
+  {
+   "org_code": "RTF",
+   "org_name": "NORTHUMBRIA HEALTHCARE NHS FOUNDATION TRUST",
+   "available_general_acute": 852.8461538461538,
+   "occupied_general_acute": 759.5054945054945
+  }
+ ],
+ "sensitivity_ga": {
+  "available": 102847.96153846149,
+  "occupied": 92990.81832298137,
+  "occupancy": 0.9041581080652348,
+  "free": 9857.143215480115
+ },
+ "acute_providers_100plus_q2": 131,
+ "ga_at_or_above_85": 109,
+ "ga_at_or_above_90": 80,
+ "ga_at_or_above_92": 57,
+ "ga_at_or_above_95": 29,
+ "ga_at_or_above_98": 6,
+ "ga_at_or_above_100": 0,
+ "ga_occupancy_median": 0.9137875037797762,
+ "ga_occupancy_q1": 0.8798858999071664,
+ "ga_occupancy_q3": 0.9421787379247486,
+ "ga_occupancy_min": 0.5440017838561023,
+ "ga_occupancy_max": 0.9994279176201373,
+ "highest_ga": [
+  {
+   "org_code": "RXQ",
+   "org_name": "BUCKINGHAMSHIRE HEALTHCARE NHS TRUST",
+   "available_general_acute": 475.0,
+   "occupied_general_acute": 474.7282608695652,
+   "occupancy_general_acute": 0.9994279176201373,
+   "free_general_acute": 0.2717391304348098
+  },
+  {
+   "org_code": "RNA",
+   "org_name": "THE DUDLEY GROUP NHS FOUNDATION TRUST",
+   "available_general_acute": 623.0652173913044,
+   "occupied_general_acute": 619.6521739130435,
+   "occupancy_general_acute": 0.9945221729876836,
+   "free_general_acute": 3.4130434782608745
+  },
+  {
+   "org_code": "RLT",
+   "org_name": "GEORGE ELIOT HOSPITAL NHS TRUST",
+   "available_general_acute": 403.80434782608694,
+   "occupied_general_acute": 397.8478260869565,
+   "occupancy_general_acute": 0.9852489905787348,
+   "free_general_acute": 5.956521739130437
+  },
+  {
+   "org_code": "RCX",
+   "org_name": "THE QUEEN ELIZABETH HOSPITAL, KING'S LYNN, NHS FOUNDATION TRUST",
+   "available_general_acute": 460.7282608695652,
+   "occupied_general_acute": 453.5217391304348,
+   "occupancy_general_acute": 0.984358411777196,
+   "free_general_acute": 7.20652173913038
+  },
+  {
+   "org_code": "RNZ",
+   "org_name": "SALISBURY NHS FOUNDATION TRUST",
+   "available_general_acute": 436.8369565217391,
+   "occupied_general_acute": 429.6521739130435,
+   "occupancy_general_acute": 0.9835527134290478,
+   "free_general_acute": 7.1847826086956275
+  },
+  {
+   "org_code": "RC9",
+   "org_name": "BEDFORDSHIRE HOSPITALS NHS FOUNDATION TRUST",
+   "available_general_acute": 1042.5217391304348,
+   "occupied_general_acute": 1024.7391304347825,
+   "occupancy_general_acute": 0.9829426974726833,
+   "free_general_acute": 17.782608695652243
+  },
+  {
+   "org_code": "RM1",
+   "org_name": "NORFOLK AND NORWICH UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
+   "available_general_acute": 922.9347826086956,
+   "occupied_general_acute": 904.4239130434783,
+   "occupancy_general_acute": 0.9799434695560005,
+   "free_general_acute": 18.510869565217376
+  },
+  {
+   "org_code": "RF4",
+   "org_name": "BARKING, HAVERING AND REDBRIDGE UNIVERSITY HOSPITALS NHS TRUST",
+   "available_general_acute": 867.8695652173913,
+   "occupied_general_acute": 849.6521739130435,
+   "occupancy_general_acute": 0.9790090676819799,
+   "free_general_acute": 18.217391304347757
+  }
+ ],
+ "lowest_ga": [
+  {
+   "org_code": "RYW",
+   "org_name": "BIRMINGHAM COMMUNITY HEALTHCARE NHS FOUNDATION TRUST",
+   "available_general_acute": 146.2391304347826,
+   "occupied_general_acute": 79.55434782608695,
+   "occupancy_general_acute": 0.5440017838561023,
+   "free_general_acute": 66.68478260869564
+  },
+  {
+   "org_code": "RCU",
+   "org_name": "SHEFFIELD CHILDREN'S NHS FOUNDATION TRUST",
+   "available_general_acute": 128.19565217391303,
+   "occupied_general_acute": 82.0,
+   "occupancy_general_acute": 0.6396472782770901,
+   "free_general_acute": 46.19565217391303
+  },
+  {
+   "org_code": "RAN",
+   "org_name": "ROYAL NATIONAL ORTHOPAEDIC HOSPITAL NHS TRUST",
+   "available_general_acute": 177.0,
+   "occupied_general_acute": 115.66304347826087,
+   "occupancy_general_acute": 0.6534635224760501,
+   "free_general_acute": 61.336956521739125
+  },
+  {
+   "org_code": "RBS",
+   "org_name": "ALDER HEY CHILDREN'S NHS FOUNDATION TRUST",
+   "available_general_acute": 198.0,
+   "occupied_general_acute": 135.59782608695653,
+   "occupancy_general_acute": 0.6848375054896795,
+   "free_general_acute": 62.40217391304347
+  },
+  {
+   "org_code": "RRJ",
+   "org_name": "THE ROYAL ORTHOPAEDIC HOSPITAL NHS FOUNDATION TRUST",
+   "available_general_acute": 115.56521739130434,
+   "occupied_general_acute": 83.1304347826087,
+   "occupancy_general_acute": 0.7193378480060196,
+   "free_general_acute": 32.43478260869564
+  }
+ ],
+ "free_ga_total_providers100": 8742.717391304346,
+ "free_ga_top5_share": 0.12815884027700075,
+ "free_ga_top10_share": 0.22134447303967283,
+ "free_ga_top20_share": 0.3695821366851915,
+ "providers_free_under_20": 22,
+ "providers_free_under_10": 7,
+ "midlands": {
+  "acute_providers_100plus": 24,
+  "available_ga": 17967.695652173912,
+  "occupied_ga": 16557.75,
+  "occupancy_ga": 0.9215288549256274,
+  "at_or_above_95": 7,
+  "highest": [
+   {
+    "org_code": "RNA",
+    "org_name": "THE DUDLEY GROUP NHS FOUNDATION TRUST",
+    "available_general_acute": 623.0652173913044,
+    "occupancy_general_acute": 0.9945221729876836,
+    "free_general_acute": 3.4130434782608745
+   },
+   {
+    "org_code": "RLT",
+    "org_name": "GEORGE ELIOT HOSPITAL NHS TRUST",
+    "available_general_acute": 403.80434782608694,
+    "occupancy_general_acute": 0.9852489905787348,
+    "free_general_acute": 5.956521739130437
+   },
+   {
+    "org_code": "RNQ",
+    "org_name": "KETTERING GENERAL HOSPITAL NHS FOUNDATION TRUST",
+    "available_general_acute": 518.5326086956521,
+    "occupancy_general_acute": 0.9783880096425952,
+    "free_general_acute": 11.20652173913038
+   },
+   {
+    "org_code": "RKB",
+    "org_name": "UNIVERSITY HOSPITALS COVENTRY AND WARWICKSHIRE NHS TRUST",
+    "available_general_acute": 1076.945652173913,
+    "occupancy_general_acute": 0.9750502124567265,
+    "free_general_acute": 26.869565217391255
+   },
+   {
+    "org_code": "RXK",
+    "org_name": "SANDWELL AND WEST BIRMINGHAM HOSPITALS NHS TRUST",
+    "available_general_acute": 533.4565217391304,
+    "occupancy_general_acute": 0.9571905945637558,
+    "free_general_acute": 22.83695652173907
+   }
+  ]
+ },
+ "matched_acute_providers": 131,
+ "matched_occupancy_up": 54,
+ "matched_available_change": 543.7918060200609,
+ "matched_occupied_change": 71.06342570473498,
+ "specialty_occupied_sum_q2": 111506.84782608696,
+ "specialty_top10": [
+  {
+   "quarter": "2026Q2",
+   "specialty": "300 General Medicine",
+   "occupied_beds_england": 18584.423913043476,
+   "share_of_occupied": 0.1666662117651187
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "430 Geriatric Medicine",
+   "occupied_beds_england": 15409.93478260869,
+   "share_of_occupied": 0.13819720566976287
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "710 Adult Mental Illness",
+   "occupied_beds_england": 8849.38043478261,
+   "share_of_occupied": 0.07936176662965719
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "100 General Surgery",
+   "occupied_beds_england": 8836.119565217388,
+   "share_of_occupied": 0.07924284236784052
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "110 Trauma & Orthopaedics",
+   "occupied_beds_england": 7813.673913043478,
+   "share_of_occupied": 0.07007348934506849
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "340 Thoracic Medicine",
+   "occupied_beds_england": 5414.76086956522,
+   "share_of_occupied": 0.048559895424632744
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "501 Obstetrics",
+   "occupied_beds_england": 4482.82608695652,
+   "share_of_occupied": 0.04020224922821077
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "320 Cardiology",
+   "occupied_beds_england": 4252.608695652174,
+   "share_of_occupied": 0.03813764605995147
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "712 Forensic Psychiatry",
+   "occupied_beds_england": 3879.5434782608704,
+   "share_of_occupied": 0.03479197514677886
+  },
+  {
+   "quarter": "2026Q2",
+   "specialty": "301 Gastroenterology",
+   "occupied_beds_england": 3606.902173913044,
+   "share_of_occupied": 0.03234691181960944
+  }
+ ],
+ "mh_providers_50plus": 46,
+ "mh_at_or_above_95": 10,
+ "mh_median_occupancy": 0.9116079488590692
+}

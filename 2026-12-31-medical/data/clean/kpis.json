@@ -1,0 +1,105 @@
+{
+  "period": "October 2026",
+  "referrals_received": 160715.0,
+  "accessed_services": 98953.0,
+  "ended_referrals": 155775.0,
+  "funnel_residual_seen_not_treated": 1830.0,
+  "appointments": 745645.0,
+  "reconciliation_icb_vs_england": {
+    "Count_ReferralsReceived": {
+      "england": 160715.0,
+      "icb_sum_rounded": 160725.0,
+      "difference": 10.0
+    },
+    "Count_FinishedCourseTreatment": {
+      "england": 57014.0,
+      "icb_sum_rounded": 57000.0,
+      "difference": -14.0
+    },
+    "Count_ReliableRecovery": {
+      "england": 25832.0,
+      "icb_sum_rounded": 25825.0,
+      "difference": -7.0
+    },
+    "Count_EndedReferrals": {
+      "england": 155775.0,
+      "icb_sum_rounded": 155760.0,
+      "difference": -15.0
+    }
+  },
+  "waiting": {
+    "accessed_within_6_weeks_pct": 84.14073736275301,
+    "accessed_within_18_weeks_pct": 98.51790788227453,
+    "mean_wait_days_finished": 26.5,
+    "median_wait_days_finished": 20.0,
+    "second_treatment_over_28_days_pct": 65.1,
+    "second_treatment_over_90_days_pct": 24.3,
+    "second_treatment_over_90_days_count": 13767.0,
+    "mean_days_between_treatments": 22.1,
+    "high_intensity_mean_wait_days": 69.1,
+    "low_intensity_mean_wait_days": 9.3,
+    "step_up_mean_wait_days": 82.7,
+    "step_up_within_28_days_pct": 31.3,
+    "waiting_for_assessment": 139981.0,
+    "waiting_for_assessment_over_90_days": 12348.0,
+    "waiting_for_treatment": 137277.0,
+    "waiting_for_treatment_over_18_weeks": 7072.0,
+    "open_no_activity_over_120_days": 51581.0
+  },
+  "outcomes": {
+    "finished_course": 57014.0,
+    "mean_sessions": 8.4,
+    "median_sessions": 7.0,
+    "reliable_recovery_count": 25832.0,
+    "reliable_recovery_pct": 47.304424260181655,
+    "reliable_improvement_pct": 68.07801592591294,
+    "reliable_deterioration_pct": 5.9,
+    "no_reliable_change_count": 14174.0,
+    "recovery_target_pct": 51.0,
+    "extra_recoveries_needed_for_target": 2018,
+    "ethnicity_reliable_recovery_pct": {
+      "White": 48.5,
+      "Black or Black British": 48.1,
+      "Mixed": 43.1,
+      "Asian or Asian British": 42.0,
+      "Other": 41.9
+    }
+  },
+  "icb": {
+    "n_icbs": 36,
+    "recovery_min": 41.0,
+    "recovery_max": 53.0,
+    "recovery_median": 47.5,
+    "recovery_lowest_icb": "Lancashire and South Cumbria",
+    "recovery_highest_icbs": [
+      "Coventry and Warwickshire",
+      "Essex"
+    ],
+    "icbs_meeting_recovery_target_51": 9,
+    "six_week_min": 28.0,
+    "six_week_max": 100.0,
+    "six_week_lowest_icb": "Shropshire, Telford and Wrekin",
+    "icbs_meeting_six_week_standard_75": 30,
+    "herefordshire_worcestershire": {
+      "Count_ReferralsReceived": 1735.0,
+      "Percentage_ReliableRecovery": 47.0,
+      "Percentage_AccessingServices6WeeksFinishedCourseTreatment": 90.0,
+      "Percentage_ReliableImprovement": 71.0,
+      "Mean_ApptsFinishedCourseTreatment": 9.4,
+      "not_seen_share_pct": 28.934010152284262
+    }
+  },
+  "trend": {
+    "six_week_oct_2025": 88.6,
+    "six_week_oct_2026": 84.1,
+    "reliable_recovery_oct_2025": 47.0,
+    "reliable_recovery_oct_2026": 47.3,
+    "referrals_oct_2025": 164279.0,
+    "referrals_oct_2026": 160715.0,
+    "finished_oct_2025": 59124.0,
+    "finished_oct_2026": 57014.0
+  },
+  "raw_rows_activity": 318539,
+  "raw_rows_timeseries": 187110,
+  "measures_in_activity_file": 229
+}

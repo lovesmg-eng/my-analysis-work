@@ -1,0 +1,17 @@
+NHS Talking Therapies in England received 160,715 referrals in October 2026, and 71.1% were self referrals. Access within six weeks was 84.1%, above the 75% standard. So where is the pressure?
+
+Problem: the headline access measure only covers people who finished a course of treatment. I looked at the full referral funnel, the wait between first and second treatment, outcomes and variation across ICBs to see what the headline hides.
+
+Data source: NHS England Digital, NHS Talking Therapies Monthly Activity Data File, October 2026, published 10 December 2026, with the Monthly Time Series from October 2025 to October 2026. Source: https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-monthly-statistics-including-employment-advisors/performance-october-2026
+
+Data checks: the activity file holds 318,539 rows and 229 measures. ICB counts are rounded to the nearest 5, so ICB sums sit within 15 of the exact England totals for referrals, finished courses and reliable recoveries.
+
+KPIs: referral source shares, ended referral funnel, six and eighteen week access, first to second treatment waits, step up waits, reliable recovery and improvement against target, ICB ranges, recovery by ethnic group, and appointment attendance and mode.
+
+Findings: of 155,775 referrals that ended in October, only 36.6% finished a course of treatment. Another 35.5% ended without being seen and 26.7% ended after one treatment. Among finished courses, 65.1% waited over 28 days between first and second treatment and 24.3% waited over 90 days. Stepping up to high intensity took 82.7 days on average. Reliable recovery was 47.3% against a 51% target, a gap of about 2,018 recoveries in the month, and only 9 of 36 ICBs met the target. Access within six weeks has slipped from 88.6% in October 2025 to 84.1%. Recovery also varied by ethnic group, from 48.5% for White patients to 41.9% for the Other group. Herefordshire and Worcestershire reached 90% within six weeks with 47% reliable recovery.
+
+Limitations: monthly counts are not one cohort, so referrals received, accessed and ended in October are different groups. Waiting and outcome rates cover finished courses only. Ethnicity rates come without group denominators in this file, and case mix and deprivation are not included, so ICB differences are not adjusted for need.
+
+Recommendation: manage the second wait and the step up queue as formally as first access, and review why over a third of ended referrals were never seen.
+
+#NHSInformatics #DataAnalytics #HealthcareData #MentalHealth #SeniorDataAnalyst

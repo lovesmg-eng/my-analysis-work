@@ -1,0 +1,23 @@
+{
+  "dataset": "ONS UK Economic Accounts time series (UKEA)",
+  "release_date": "22 December 2026",
+  "next_release": "25 March 2027",
+  "download_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/unitedkingdomeconomicaccounts/current/ukea.xlsx",
+  "dataset_page": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/unitedkingdomeconomicaccounts",
+  "file": "ukea.xlsx",
+  "bytes": 9956562,
+  "sha256": "f8d88a830631a1d1b79ab06a8af2577bc754ed699beb4d94150ef5305ed884a8",
+  "series": {
+    "debt_income_ratio_published": "CVZI",
+    "loans_liability_gbp_m": "NIWK",
+    "disposable_income_gbp_m": "HABN",
+    "interest_paid_gbp_m": "HACY",
+    "interest_received_gbp_m": "HAXV",
+    "saving_ratio_pct": "DGD8",
+    "saving_non_pension_pp": "JS8S",
+    "saving_pension_pp": "JS97",
+    "deposits_gbp_m": "NIRV",
+    "total_financial_assets_gbp_m": "NITF",
+    "net_lending_pct_gdp": "CT8P"
+  }
+}

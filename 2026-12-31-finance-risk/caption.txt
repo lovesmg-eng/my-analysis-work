@@ -1,0 +1,38 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+UK household debt has stopped falling. It has not started climbing either.
+
+The problem
+A single debt total tells us very little about risk. I assessed household leverage against income, the cost of servicing the debt, the saving buffer behind it, and what a higher average interest rate would do.
+
+Dataset source
+Office for National Statistics, UK Economic Accounts time series (UKEA), released 22 December 2026, covering Quarter 3 2026 with quarterly history.
+https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/unitedkingdomeconomicaccounts
+
+Data preparation
+Debt to income is the loan stock divided by four quarters of gross disposable income, which reconciles to the published ratio of 117.0%. The interest burden is four quarters of interest paid over the same income. The stress test adds 1 percentage point to the average rate paid on the whole loan stock.
+
+KPIs
+Debt to income, debt and income growth, interest paid as a share of income, saving ratio and its pension and non-pension parts, deposit cover of debt, net interest, and the stress test cost.
+
+Findings
+Risk rating: AMBER. Stable leverage, thinning buffer.
+Household debt was £2,238 billion in Quarter 3 2026, up £59.2 billion or 2.7% in a year. Disposable income over the same year rose 2.3% to £1,912 billion, so debt grew slightly faster than income.
+Debt was 117.0% of annual disposable income, flat for three quarters and up from 116.6% a year earlier. That ends a long decline from the 156.7% peak in 2008, but the level remains far below that peak.
+Debt service is getting cheaper. Interest paid was £83.8 billion over the year, 4.38% of income, down from 4.78% a year earlier.
+The buffer is thinner. The saving ratio was 7.9%, down from 8.5% a year earlier, and only 3.2 points of it came from non-pension saving. The rest was pension saving, which cannot be drawn on quickly.
+The aggregate balance sheet still looks strong. Deposits of £2,332 billion cover 104% of household debt, households received £9.8 billion more interest than they paid, and the sector was a net lender at 1.8% of GDP.
+The stress test shows the exposure. A 1 point rise in the average rate on the whole loan stock would add £22.4 billion a year in interest, 1.17% of income. With no change in spending, the saving ratio would fall from 7.9% to about 6.7%.
+
+Limitations
+These are sector totals. They hide distribution, so the households carrying the debt may hold few of the deposits. The stress test is a simple sensitivity, not a forecast, and it assumes no repayment, refinancing or spending response. National accounts figures are revised each release.
+
+Recommendation
+Watch debt growth against income growth, and the non-pension saving contribution, rather than the debt total alone. Leverage is stable for now. The margin for absorbing higher rates is what is shrinking.
+
+Is a flat debt to income ratio reassuring if the saving buffer behind it is getting thinner?
+
+Dataset source: ONS UK Economic Accounts (UKEA), Quarter 3 2026. Analysis by Emmanuel Chukwukereuba.
+
+#Finance #RiskAssessment #HouseholdDebt #DataAnalytics #UKEconomy

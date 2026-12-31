@@ -1,0 +1,36 @@
+APPROVAL FIRST: Emmanuel, please approve before posting. Nothing has been posted. The text below the line is ready for you to post yourself on LinkedIn with dashboard.png.
+--------------------------------------------------------------------------------
+
+Retail spending rose 5.6% in a year. The quantity bought barely moved.
+
+The problem
+Spending figures mix together higher prices and fuller baskets. I separated the two in the November 2026 retail sales data for Great Britain, and looked at which sectors are actually growing.
+
+Dataset source
+Office for National Statistics, Retail Sales Index time series (DRSI), released 18 December 2026, covering November 2026 with monthly history. Seasonally adjusted index levels, 2024 = 100.
+https://www.ons.gov.uk/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current
+
+Data preparation
+Changes were calculated from the index levels in the dataset. The three month change compares the September to November 2026 average with June to August 2026. Fuel is shown separately because its prices moved so sharply.
+
+KPIs
+Volume and spending excluding fuel, implied price change, volume by sector over one year and against November 2019, three month volume including and excluding fuel, and the online share of sales.
+
+Findings
+Excluding fuel, spending rose 5.6% in the year to November 2026. Volume rose 2.9% and implied prices rose 2.5%, so roughly half the extra spending bought more goods and half paid higher prices.
+The recent picture is weaker. Volume excluding fuel fell 0.1% over the three months to November. All retailing including fuel rose 0.1%, only because fuel volumes recovered after a weak summer. Fuel prices were still 26.4% higher than a year earlier.
+Growth is narrow. Non-store retailing volume rose 10.5% in a year and other non-food stores rose 8.4%. Food stores were flat at 0.0%, clothing and footwear fell 0.1% and department stores rose 0.3%.
+Against November 2019 the split is stark. Non-store volume is 26.5% higher. Food store volume is 5.6% lower while food prices are 37.5% higher. Fuel volume is 14.7% lower.
+Online took 29.8% of sales excluding fuel in November, up 1.6 points in a year and 10.5 points since November 2019, worth about £2.94 billion a week. Food remains the exception at 10.6% online.
+
+Limitations
+This covers Great Britain, not the whole UK, and November is a first estimate that will be revised. The November reporting period runs from 1 to 28 November and includes Black Friday, so seasonal adjustment matters. Index levels are rounded to one decimal place, so very small changes should be read as broadly flat.
+
+Recommendation
+Judge consumer demand on volume excluding fuel, sector by sector, not on spending alone. Higher tills do not mean fuller baskets.
+
+Are households buying more, or mainly paying more for the same basket?
+
+Dataset source: ONS Retail Sales Index (DRSI), November 2026. Analysis by Emmanuel Chukwukereuba.
+
+#Finance #DataAnalytics #RetailSales #UKEconomy #ConsumerSpending

@@ -1,0 +1,11 @@
+{
+  "dataset": "ONS Retail Sales Index time series (DRSI)",
+  "release_date": "18 December 2026",
+  "next_release": "22 January 2027",
+  "download_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.xlsx",
+  "dataset_page": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current",
+  "file": "drsi.xlsx",
+  "bytes": 1853789,
+  "sha256": "8d1c588bff7fb3d3f687e8141fa8b511e6279fdddf642506f6233d04ca961a6b",
+  "downloaded": "31 December 2026"
+}

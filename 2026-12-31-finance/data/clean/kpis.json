@@ -1,0 +1,332 @@
+{
+  "manifest": {
+    "dataset": "ONS Retail Sales Index time series (DRSI)",
+    "release_date": "18 December 2026",
+    "next_release": "22 January 2027",
+    "download_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.xlsx",
+    "dataset_page": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current",
+    "file": "drsi.xlsx",
+    "bytes": 1853789,
+    "sha256": "8d1c588bff7fb3d3f687e8141fa8b511e6279fdddf642506f6233d04ca961a6b",
+    "downloaded": "31 December 2026"
+  },
+  "raw_shape_rows_cols": [
+    667,
+    622
+  ],
+  "series_titles": {
+    "vol_all": "RSI:Volume Seasonally Adjusted:All Retailers inc fuel:All Business Index",
+    "vol_ex_fuel": "RSI:Volume Seasonally Adjusted:All Retailers ex fuel:All Business Index",
+    "val_all": "RSI:Value Seasonally Adjusted:All Retailers inc fuel:All Business Index",
+    "val_ex_fuel": "RSI:Value Seasonally Adjusted:All Retailers ex fuel:All Business Index",
+    "defl_all": "AGG 21: Implied Deflator Index: All retailing including automotive fuel",
+    "defl_ex_fuel": "AGG 21X: Implied Deflator Index: All retailing excluding automotive fuel",
+    "vol_food": "RSI:Predominantly food stores (vol sa):All Business Index",
+    "vol_nonfood": "RSI:Predominantly non-food stores (vol sa):All Business Index",
+    "vol_department": "RSI:Non-specialised stores (vol sa):All Business Index",
+    "vol_clothing": "RSI:textiles:clothing:footwear (vol sa):All Business Index",
+    "vol_household": "RSI:Household goods stores (vol sa):All Business Index",
+    "vol_other_nonfood": "RSI:Other non-food stores (vol sa):All Business Index",
+    "vol_nonstore": "RSI:Volume Seasonally Adjusted:Non-store Retailing:All Business Index",
+    "vol_fuel": "RSI:Volume Seasonally Adjusted:Automotive fuel:All Business Index",
+    "defl_food": "AGG 1: Implied Deflator Index: Predominantly food stores",
+    "defl_nonfood": "AGG 12: Implied Deflator Index:Total Predominantly non-food stores",
+    "defl_nonstore": "AGG 14: Implied Deflator Index: Non store retailing",
+    "defl_fuel": "47.30: Implied Deflator Index: Predominantly automotive fuel",
+    "vol_nsa_all": "RSI:Volume Not seasonally Adjusted:All Retailers inc fuel:All Business Index",
+    "online_share_sa": "RSI: Internet: All Retailing excl auto fuel: All Bus: SA: proportion of retail",
+    "online_weekly_sa": "RSI:Internet: Val SA:All Retailing ex fuel: Average Weekly Sales \u00a3million",
+    "weekly_value_nsa": "Average weekly value for all retailing (\u00a3 million)",
+    "online_share_food": "RSI: Internet: Predominantly Food stores: All Bus: SA: proportion of retail",
+    "online_share_nonfood": "RSI: Internet: Predominantly non-food stores: All Bus: SA: proportion of retail",
+    "online_share_clothing": "RSI: Internet: Textile, clothing & footwear: All Bus: SA: proportion of retail",
+    "online_share_household": "RSI: Internet: Household goods stores: All Bus: SA: proportion of retail",
+    "online_share_other": "RSI: Internet: Other non-food stores: All Bus: SA: proportion of retail",
+    "online_share_nonstore": "RSI: Internet: Non-store retail: All Bus: SA: proportion of retail"
+  },
+  "vol_all": {
+    "nov_2026": 103.6,
+    "mom_pct": 0.2904162633107443,
+    "yoy_pct": 2.6759167492566682,
+    "vs_nov_2019_pct": 0.2904162633107443,
+    "three_month_pct": 0.1293661060802087,
+    "three_month_yoy_pct": 1.5748031496062964
+  },
+  "vol_ex_fuel": {
+    "nov_2026": 104.5,
+    "mom_pct": 0.09578544061301653,
+    "yoy_pct": 2.8543307086614123,
+    "vs_nov_2019_pct": 1.9512195121951237,
+    "three_month_pct": -0.0639795265515164,
+    "three_month_yoy_pct": 1.6596160104132895
+  },
+  "val_all": {
+    "nov_2026": 110.3,
+    "mom_pct": 0.27272727272726893,
+    "yoy_pct": 7.400194741966892,
+    "vs_nov_2019_pct": 29.612220916568745,
+    "three_month_pct": 1.7939993813795185,
+    "three_month_yoy_pct": 6.36716224951519
+  },
+  "val_ex_fuel": {
+    "nov_2026": 109.7,
+    "mom_pct": 0.2742230347349217,
+    "yoy_pct": 5.582290664100098,
+    "vs_nov_2019_pct": 30.5952380952381,
+    "three_month_pct": 0.9564949089786889,
+    "three_month_yoy_pct": 4.270235818992973
+  },
+  "defl_all": {
+    "nov_2026": 106.1,
+    "mom_pct": -0.655430711610494,
+    "yoy_pct": 4.326450344149446,
+    "vs_nov_2019_pct": 28.14009661835748,
+    "three_month_pct": 2.079999999999993,
+    "three_month_yoy_pct": 4.590163934426217
+  },
+  "defl_ex_fuel": {
+    "nov_2026": 104.8,
+    "mom_pct": -0.19047619047619646,
+    "yoy_pct": 2.544031311154593,
+    "vs_nov_2019_pct": 27.339003645200478,
+    "three_month_pct": 1.4520813165537216,
+    "three_month_yoy_pct": 2.5774877650897254
+  },
+  "vol_food": {
+    "nov_2026": 100.3,
+    "mom_pct": -1.0848126232741673,
+    "yoy_pct": 0.0,
+    "vs_nov_2019_pct": -5.555555555555558,
+    "three_month_pct": 0.03309066843149022,
+    "three_month_yoy_pct": 0.33189512114171205
+  },
+  "vol_nonfood": {
+    "nov_2026": 106.1,
+    "mom_pct": 1.143946615824576,
+    "yoy_pct": 3.2101167315174983,
+    "vs_nov_2019_pct": 2.512077294685988,
+    "three_month_pct": 0.19102196752627254,
+    "three_month_yoy_pct": 1.5161290322580845
+  },
+  "vol_department": {
+    "nov_2026": 104.4,
+    "mom_pct": 1.5564202334630517,
+    "yoy_pct": 0.2881844380403509,
+    "vs_nov_2019_pct": -6.785714285714284,
+    "three_month_pct": -0.9863188036907222,
+    "three_month_yoy_pct": -0.3841229193341622
+  },
+  "vol_clothing": {
+    "nov_2026": 105.0,
+    "mom_pct": 0.6711409395973256,
+    "yoy_pct": -0.09514747859181716,
+    "vs_nov_2019_pct": 0.8645533141210526,
+    "three_month_pct": -0.41533546325879245,
+    "three_month_yoy_pct": -1.454315523237426
+  },
+  "vol_household": {
+    "nov_2026": 108.4,
+    "mom_pct": 1.5932521087160367,
+    "yoy_pct": 1.8796992481203034,
+    "vs_nov_2019_pct": -5.327510917030565,
+    "three_month_pct": 0.15537600994408596,
+    "three_month_yoy_pct": 1.9614046187915068
+  },
+  "vol_other_nonfood": {
+    "nov_2026": 106.7,
+    "mom_pct": 1.041666666666674,
+    "yoy_pct": 8.434959349593484,
+    "vs_nov_2019_pct": 15.22678185745141,
+    "three_month_pct": 1.4161570646926025,
+    "three_month_yoy_pct": 4.823685961410495
+  },
+  "vol_nonstore": {
+    "nov_2026": 112.7,
+    "mom_pct": 0.535236396074934,
+    "yoy_pct": 10.49019607843138,
+    "vs_nov_2019_pct": 26.487093153759833,
+    "three_month_pct": -1.0297146219476305,
+    "three_month_yoy_pct": 5.952755905511808
+  },
+  "vol_fuel": {
+    "nov_2026": 94.3,
+    "mom_pct": 1.8358531317494542,
+    "yoy_pct": 0.42598509052182987,
+    "vs_nov_2019_pct": -14.660633484162899,
+    "three_month_pct": 1.9572308807539018,
+    "three_month_yoy_pct": 0.5001786352268667
+  },
+  "defl_food": {
+    "nov_2026": 107.0,
+    "mom_pct": 0.281162136832247,
+    "yoy_pct": 2.5886864813039256,
+    "vs_nov_2019_pct": 37.53213367609256,
+    "three_month_pct": 0.819413803970992,
+    "three_month_yoy_pct": 2.2698209718670093
+  },
+  "defl_nonfood": {
+    "nov_2026": 102.9,
+    "mom_pct": -0.19398642095052043,
+    "yoy_pct": 1.9821605550049526,
+    "vs_nov_2019_pct": 19.373549883990716,
+    "three_month_pct": 1.6134343101745108,
+    "three_month_yoy_pct": 1.9828155981493678
+  },
+  "defl_nonstore": {
+    "nov_2026": 105.0,
+    "mom_pct": -0.6622516556291425,
+    "yoy_pct": 4.581673306772904,
+    "vs_nov_2019_pct": 23.384253819036438,
+    "three_month_pct": 2.935420743639927,
+    "three_month_yoy_pct": 5.094905094905089
+  },
+  "defl_fuel": {
+    "nov_2026": 122.1,
+    "mom_pct": -3.4782608695652195,
+    "yoy_pct": 26.39751552795031,
+    "vs_nov_2019_pct": 40.02293577981651,
+    "three_month_pct": 9.398939304655274,
+    "three_month_yoy_pct": 28.65557865557864
+  },
+  "vol_nsa_all": {
+    "nov_2026": 116.8,
+    "mom_pct": 12.415784408084685,
+    "yoy_pct": 2.907488986784146,
+    "vs_nov_2019_pct": 3.180212014134276,
+    "three_month_pct": 4.866820124958893,
+    "three_month_yoy_pct": 1.787424194063214
+  },
+  "online_share_sa": {
+    "nov_2026": 29.8,
+    "mom_pct": 2.0547945205479534,
+    "yoy_pct": 5.673758865248235,
+    "vs_nov_2019_pct": 54.4041450777202,
+    "three_month_pct": 1.379310344827589,
+    "three_month_yoy_pct": 4.626334519572972
+  },
+  "online_weekly_sa": {
+    "nov_2026": 2937.6,
+    "mom_pct": 2.074429271343692,
+    "yoy_pct": 11.627906976744185,
+    "vs_nov_2019_pct": 101.09529025191675,
+    "three_month_pct": 2.3287153056882115,
+    "three_month_yoy_pct": 9.277049118244808
+  },
+  "weekly_value_nsa": {
+    "nov_2026": 11217.5,
+    "mom_pct": 12.997622693206544,
+    "yoy_pct": 5.817485472794504,
+    "vs_nov_2019_pct": 33.71517802863237,
+    "three_month_pct": 6.872181983672654,
+    "three_month_yoy_pct": 4.5217080480629335
+  },
+  "online_share_food": {
+    "nov_2026": 10.6,
+    "mom_pct": 0.0,
+    "yoy_pct": 9.278350515463929,
+    "vs_nov_2019_pct": 103.84615384615384,
+    "three_month_pct": 2.931596091205213,
+    "three_month_yoy_pct": 8.965517241379306
+  },
+  "online_share_nonfood": {
+    "nov_2026": 26.5,
+    "mom_pct": 2.7131782945736482,
+    "yoy_pct": 3.515625,
+    "vs_nov_2019_pct": 77.85234899328859,
+    "three_month_pct": 2.088772845953013,
+    "three_month_yoy_pct": 1.558441558441559
+  },
+  "online_share_clothing": {
+    "nov_2026": 29.9,
+    "mom_pct": 6.028368794326244,
+    "yoy_pct": 4.545454545454541,
+    "vs_nov_2019_pct": 58.20105820105821,
+    "three_month_pct": -0.23014959723822725,
+    "three_month_yoy_pct": -2.220446049250313e-14
+  },
+  "online_share_household": {
+    "nov_2026": 28.9,
+    "mom_pct": -3.3444816053511683,
+    "yoy_pct": 14.682539682539675,
+    "vs_nov_2019_pct": 96.5986394557823,
+    "three_month_pct": 2.9069767441860517,
+    "three_month_yoy_pct": 15.384615384615397
+  },
+  "online_share_other": {
+    "nov_2026": 24.1,
+    "mom_pct": 4.329004329004338,
+    "yoy_pct": 6.63716814159292,
+    "vs_nov_2019_pct": 113.27433628318585,
+    "three_month_pct": 3.3823529411764808,
+    "three_month_yoy_pct": 4.92537313432837
+  },
+  "online_share_nonstore": {
+    "nov_2026": 90.9,
+    "mom_pct": 0.77605321507761,
+    "yoy_pct": -2.0474137931034364,
+    "vs_nov_2019_pct": 12.360939431396778,
+    "three_month_pct": 0.5943536404160454,
+    "three_month_yoy_pct": 0.25916327286188423
+  },
+  "split_ex_fuel_yoy": {
+    "value_pct": 5.582290664100098,
+    "volume_pct": 2.8543307086614123,
+    "implied_price_pct": 2.544031311154593,
+    "check_product_pct": 5.470977086768247
+  },
+  "ytd": {
+    "vol_all": {
+      "avg_2026": 102.65454545454544,
+      "avg_2025": 101.04545454545455,
+      "pct": 1.5924426450742102
+    },
+    "vol_ex_fuel": {
+      "avg_2026": 103.65454545454546,
+      "avg_2025": 101.47272727272728,
+      "pct": 2.150152302454744
+    },
+    "val_ex_fuel": {
+      "avg_2026": 107.54545454545455,
+      "avg_2025": 103.1,
+      "pct": 4.311789083855055
+    },
+    "vol_food": {
+      "avg_2026": 100.53636363636365,
+      "avg_2025": 100.44545454545454,
+      "pct": 0.09050592813830693
+    },
+    "vol_nonfood": {
+      "avg_2026": 104.60000000000001,
+      "avg_2025": 101.82727272727274,
+      "pct": 2.7229711632889897
+    },
+    "vol_nonstore": {
+      "avg_2026": 110.33636363636364,
+      "avg_2025": 103.5090909090909,
+      "pct": 6.595819427366956
+    },
+    "vol_fuel": {
+      "avg_2026": 92.85454545454544,
+      "avg_2025": 96.81818181818181,
+      "pct": -4.093896713615031
+    },
+    "online_share_sa": {
+      "avg_2026": 28.9,
+      "avg_2025": 27.39090909090909,
+      "pct": 5.509459010952544
+    }
+  },
+  "online_share_pp": {
+    "mom": 0.6000000000000014,
+    "yoy": 1.6000000000000014,
+    "vs_2019": 10.5
+  },
+  "reconciliation": {
+    "mom_calculated": 0.2904162633107443,
+    "mom_published": 0.3,
+    "yoy_calculated": 2.6759167492566682,
+    "yoy_published": 2.7,
+    "three_month_calculated": 0.1293661060802087,
+    "three_month_published": 0.1
+  }
+}

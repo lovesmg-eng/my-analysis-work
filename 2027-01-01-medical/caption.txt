@@ -1,0 +1,17 @@
+At the end of November 2026, 2,170 people with a learning disability and autistic people were in mental health hospitals in England. Admissions and discharges in the month were small, 145 and 175. So where is the pressure?
+
+Problem: the headline count says little about how long people stay, how far from home they are, or whether they have a date to leave. I looked at length of stay, discharge readiness, distance from home, reviews and advocacy in the November data.
+
+Data source: NHS England, Assuring Transformation data tables and CSV for November 2026, from Statistics on people with a learning disability and autistic people in mental health hospitals, published 17 December 2026. Source: https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-november-2026-mhsds-october-2026
+
+Data checks: counts are rounded to the nearest 5 in the source, so shares are approximate. Length of stay bands sum to 2,165 against the 2,170 total, and distance from home was recorded for 1,810 people.
+
+KPIs: inpatients and monthly flow, total length of stay, length of stay by learning disability and autism category, planned discharge dates, clinically ready patients and delay reasons, distance from home, Care (Education) and Treatment Reviews, named coordinators and advocacy.
+
+Findings: the average total stay so far was 1,672 days, about 4.6 years. 61.8% had been in hospital over a year, 47.5% over two years and 320 people (14.7%) over ten years. Only 365 people (16.8%) had a planned transfer or discharge date, while 1,740 (80.2%) had none and 95 planned dates were already overdue. 260 people (12.0%) were clinically ready for discharge but still in hospital, with a median delay of 286 days. Housing was the primary delay reason for 80 of them. Distance matters too: 545 people were over 50km from home, and among those 100km or more away, 65.3% had been in hospital over two years. People with a learning disability only stay longest, with 64.2% over two years against 37.3% for autistic people only. 480 people (22.1%) had never had a Care (Education) and Treatment Review, 550 (25.3%) had no named care coordinator recorded, and 665 (30.6%) had neither an IMHA nor an IMCA advocate. The Midlands held the largest share at 440 people (20.3%), and Herefordshire and Worcestershire had 20.
+
+Limitations: counts are rounded to the nearest 5 and small values are suppressed. Length of stay is time so far for people still in hospital, not completed stays, so it understates final stay length. Distance was missing for about one in six people. Case mix, need and local service supply are not in this dataset, so group and regional differences are not adjusted.
+
+Recommendation: treat discharge capacity, especially housing, and distance from home as the main flow measures, with a planned date, a current review and a named coordinator for every person.
+
+#NHSInformatics #DataAnalytics #HealthcareData #LearningDisability #SeniorDataAnalyst

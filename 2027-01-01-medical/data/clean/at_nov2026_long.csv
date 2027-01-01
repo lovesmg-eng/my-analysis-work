@@ -1,0 +1,1174 @@
+Table,IC_PeriodEnd,DataFrequency,Geography,Unit,Measure,Dimension,Dimension2,Value
+1.1,30/11/2026,Monthly,National,Number,PatientFlow,All inpatients (at month end),Null,2170.0
+1.1,30/11/2026,Monthly,National,Number,PatientFlow,In care over a month,Null,2045.0
+1.1,30/11/2026,Monthly,National,Number,PatientFlow,Admitted within the month (but not discharged),Null,125.0
+1.1,30/11/2026,Monthly,National,Number,PatientFlow,Discharged within the month (but not admitted),Null,155.0
+1.1,30/11/2026,Monthly,National,Number,PatientFlow,Admitted and discharged within the month,Null,20.0
+1.1,30/11/2026,Monthly,National,Number,Submissions,Total commissioners,Null,160.0
+1.1,30/11/2026,Monthly,National,Number,Submissions,Commissioners submitted,Null,154.0
+1.1,30/11/2026,Monthly,National,Number,Submissions,Commissioners not submitted,Null,0.0
+1.1,30/11/2026,Monthly,National,Number,Submissions,Commissioners with no patients,Null,6.0
+1.1,30/11/2026,Monthly,National,Number,Exclusions,All inpatients (at month end),Null,35.0
+1.1,30/11/2026,Monthly,National,Number,Exclusions,Patients recorded as on extended S17 leave linked to a legal judgment (MM/PJ) - not included in inpatient counts in these tables,Null,35.0
+2.1,30/11/2026,Monthly,National,Number,Gender,Male (including trans men),Null,1035.0
+2.1,30/11/2026,Monthly,National,Number,Gender,Female (including trans women),Null,675.0
+2.1,30/11/2026,Monthly,National,Number,Gender,Non-binary,Null,10.0
+2.1,30/11/2026,Monthly,National,Number,Gender,Other,Null,
+2.1,30/11/2026,Monthly,National,Number,Gender,Not known (not recorded),Null,15.0
+2.1,30/11/2026,Monthly,National,Number,Gender,Not stated (person asked but declined to provide a response),Null,
+2.1,30/11/2026,Monthly,National,Number,Gender,Not coded,Null,435.0
+2.1,30/11/2026,Monthly,National,Number,Age,Under 18,Null,205.0
+2.1,30/11/2026,Monthly,National,Number,Age,18 - 24,Null,465.0
+2.1,30/11/2026,Monthly,National,Number,Age,25 - 34,Null,665.0
+2.1,30/11/2026,Monthly,National,Number,Age,35 - 44,Null,445.0
+2.1,30/11/2026,Monthly,National,Number,Age,45 - 54,Null,210.0
+2.1,30/11/2026,Monthly,National,Number,Age,55 - 64,Null,130.0
+2.1,30/11/2026,Monthly,National,Number,Age,65 and over,Null,50.0
+2.1,30/11/2026,Monthly,National,Number,Ethnicity,White,Null,1590.0
+2.1,30/11/2026,Monthly,National,Number,Ethnicity,Mixed,Null,80.0
+2.1,30/11/2026,Monthly,National,Number,Ethnicity,Asian or Asian British,Null,100.0
+2.1,30/11/2026,Monthly,National,Number,Ethnicity,Black or Black British,Null,110.0
+2.1,30/11/2026,Monthly,National,Number,Ethnicity,Other ethnic groups,Null,25.0
+2.1,30/11/2026,Monthly,National,Number,Ethnicity,Not stated / not known,Null,270.0
+2.1,30/11/2026,Monthly,National,Number,Gender Old,All inpatients,Null,2170.0
+2.1,30/11/2026,Monthly,National,Number,GenderSAB,Yes - the person's gender identity is the same as their gender assigned at birth,Null,1635.0
+2.1,30/11/2026,Monthly,National,Number,GenderSAB,No - the person's gender identity is not the same as their gender assigned at birth,Null,50.0
+2.1,30/11/2026,Monthly,National,Number,GenderSAB,Not Known (not asked),Null,135.0
+2.1,30/11/2026,Monthly,National,Number,GenderSAB,Not Stated (person asked but declined to provide a response),Null,
+2.1,30/11/2026,Monthly,National,Number,GenderSAB,Not Recorded,Null,350.0
+2.2,30/11/2026,Monthly,National,Number,LDCat,Learning disability,Null,545.0
+2.2,30/11/2026,Monthly,National,Number,LDCat,Autism,Null,1260.0
+2.2,30/11/2026,Monthly,National,Number,LDCat,Learning disability and autism,Null,365.0
+2.2,30/11/2026,Monthly,National,Number,LDCat,All inpatients,Null,2170.0
+2.2,30/11/2026,Monthly,National,Number,Reason,Assessment or treatment of mental disorder (excludes autism),Null,1205.0
+2.2,30/11/2026,Monthly,National,Number,Reason,Harm to self,Null,570.0
+2.2,30/11/2026,Monthly,National,Number,Reason,Suicidal ideation,Null,270.0
+2.2,30/11/2026,Monthly,National,Number,Reason,Harm to others,Null,580.0
+2.2,30/11/2026,Monthly,National,Number,Reason,Disordered eating,Null,130.0
+2.2,30/11/2026,Monthly,National,Number,Reason,Assessment and/or treatment for offending behaviour,Null,575.0
+2.2,30/11/2026,Monthly,National,Number,Reason,Not recorded,Null,55.0
+2.2,30/11/2026,Monthly,National,Number,Dynamic,Yes - Red/immediate risk of admission,Null,370.0
+2.2,30/11/2026,Monthly,National,Number,Dynamic,Yes - Amber/urgent intervention required to avoid patient becoming at 'immediate risk of admission',Null,105.0
+2.2,30/11/2026,Monthly,National,Number,Dynamic,Yes - Green/risk being effectively managed,Null,30.0
+2.2,30/11/2026,Monthly,National,Number,Dynamic,No,Null,995.0
+2.2,30/11/2026,Monthly,National,Number,Dynamic,Unknown,Null,660.0
+2.2,30/11/2026,Monthly,National,Number,Dynamic,Not recorded,Null,5.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Autism,Null,1270.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Learning disability,Null,800.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Eating disorder,Null,95.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Personality disorder,Null,290.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Physical illness,Null,25.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Mental disorder,Null,775.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Attention deficit hyperactivity disorder (ADHD),Null,170.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Dementia,Null,
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Other,Null,215.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis,Not recorded,Null,55.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Autism,Null,190.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Learning disability,Null,45.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Eating disorder,Null,5.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Personality disorder,Null,30.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Physical illness,Null,
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Mental disorder,Null,85.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Attention deficit hyperactivity disorder (ADHD),Null,15.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Dementia,Null,
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Other,Null,25.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Not different,Null,1285.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Not Known,Null,490.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,Not recorded,Null,55.0
+2.2,30/11/2026,Monthly,National,Number,Diagnosis_Ad,All inpatients,Null,2170.0
+2.2,30/11/2026,Monthly,National,Number,AdType,Planned admission,Null,1110.0
+2.2,30/11/2026,Monthly,National,Number,AdType,Unplanned admission,Null,740.0
+2.2,30/11/2026,Monthly,National,Number,AdType,Not known,Null,315.0
+2.2,30/11/2026,Monthly,National,Number,AdType,Not recorded,Null,
+2.2,30/11/2026,Monthly,National,Number,Source,Usual place of residence,Null,660.0
+2.2,30/11/2026,Monthly,National,Number,Source,Temporary place of residence,Null,20.0
+2.2,30/11/2026,Monthly,National,Number,Source,Penal establishment,Null,215.0
+2.2,30/11/2026,Monthly,National,Number,Source,Secure beds,Null,120.0
+2.2,30/11/2026,Monthly,National,Number,Source,Acute beds,Null,685.0
+2.2,30/11/2026,Monthly,National,Number,Source,Maternity or neonates ward,Null,
+2.2,30/11/2026,Monthly,National,Number,Source,Other hospital,Null,200.0
+2.2,30/11/2026,Monthly,National,Number,Source,Care home,Null,10.0
+2.2,30/11/2026,Monthly,National,Number,Source,Foster care,Null,
+2.2,30/11/2026,Monthly,National,Number,Source,Independent sector hospital,Null,215.0
+2.2,30/11/2026,Monthly,National,Number,Source,Hospice,Null,
+2.2,30/11/2026,Monthly,National,Number,Source,Not yet known,Null,40.0
+2.2,30/11/2026,Monthly,National,Number,Source,Not recorded,Null,
+2.2,30/11/2026,Monthly,National,Number,Respite,Yes,Null,10.0
+2.2,30/11/2026,Monthly,National,Number,Respite,No,Null,2155.0
+2.2,30/11/2026,Monthly,National,Number,Respite,Not recorded,Null,
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult mental health/learning disability,Null,1950.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Acute adult mental health care,Null,515.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Acute older adult mental health care,Null,10.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult Psychiatric Intensive Care Unit,Null,80.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult eating disorders,Null,60.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Mother and baby,Null,
+2.3,30/11/2026,Monthly,National,Number,AdBed,Acute mental health unit for adults with a learning disability and/or autism,Null,195.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult low secure,Null,395.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult medium secure,Null,310.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult high secure,Null,70.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult neuro-psychiatry/acquired brain injury,Null,
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult personality disorder,Null,5.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult mental health services for the deaf,Null,
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult mental health rehabilitation (mainstream service),Null,85.0
+2.3,30/11/2026,Monthly,National,Number,AdBed,Adult mental health rehabilitation for adults with a learning disability and/or autism (specialist service),Null,210.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Children and young people mental health/learning disability,Null,215.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,General child and young person - child (including high dependency),Null,15.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,General child and young person - adolescent (including high dependency),Null,125.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Eating disorders - child and young person,Null,35.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child and young person low secure mental illness,Null,15.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child and young person medium secure mental illness,Null,5.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child mental health admitted patient service for the deaf,Null,
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child and young person low secure learning disabilities,Null,
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child and young person medium secure learning disabilities,Null,
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Severe Obsessive Compulsive Disorder and Body Dysmorphic Disorder - young person,Null,
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child and young person Psychiatric Intensive Care Unit,Null,15.0
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child and young person learning disabilities,Null,
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Child and young person autism,Null,
+2.3,30/11/2026,Monthly,National,Number,ChiBed,Not recorded,Null,
+2.3,30/11/2026,Monthly,National,Number,WardSec,General,Null,1275.0
+2.3,30/11/2026,Monthly,National,Number,WardSec,Psychiatric intensive care unit,Null,95.0
+2.3,30/11/2026,Monthly,National,Number,WardSec,Low secure,Null,410.0
+2.3,30/11/2026,Monthly,National,Number,WardSec,Medium secure,Null,320.0
+2.3,30/11/2026,Monthly,National,Number,WardSec,High secure,Null,70.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,Informal,Null,195.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,Subject to the Mental Health Act 1983,Null,1950.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,MHA Part II,Null,1230.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,MHA Part III with no restrictions,Null,195.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,MHA Part III with restrictions,Null,525.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,Mental Capacity Act,Null,5.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,MHA Other,Null,
+2.3,30/11/2026,Monthly,National,Number,LegStat,Detained Under Other Acts,Null,10.0
+2.3,30/11/2026,Monthly,National,Number,LegStat,Unknown,Null,10.0
+2.3,30/11/2026,Monthly,National,Number,Support,Yes (one or more from below):,Null,465.0
+2.3,30/11/2026,Monthly,National,Number,Support,Appointee,Null,230.0
+2.3,30/11/2026,Monthly,National,Number,Support,Someone with parental responsibility,Null,195.0
+2.3,30/11/2026,Monthly,National,Number,Support,Local Authority,Null,35.0
+2.3,30/11/2026,Monthly,National,Number,Support,Attorney under Mental Capacity Act,Null,
+2.3,30/11/2026,Monthly,National,Number,Support,Attorney under last or enduring power of attorney,Null,10.0
+2.3,30/11/2026,Monthly,National,Number,Support,Deputy appointed by the Court of Protection,Null,10.0
+2.3,30/11/2026,Monthly,National,Number,Support,No,Null,425.0
+2.3,30/11/2026,Monthly,National,Number,Support,Don't know,Null,1225.0
+2.3,30/11/2026,Monthly,National,Number,Key,Yes,Null,705.0
+2.3,30/11/2026,Monthly,National,Number,Key,No,Null,1460.0
+2.3,30/11/2026,Monthly,National,Number,Key,Not recorded,Null,
+2.3,30/11/2026,Monthly,National,Number,EHC,Yes,Null,230.0
+2.3,30/11/2026,Monthly,National,Number,EHC,No,Null,280.0
+2.3,30/11/2026,Monthly,National,Number,EHC,Not recorded,Null,
+2.3,30/11/2026,Monthly,National,Number,LACLegStat,Yes,Null,35.0
+2.3,30/11/2026,Monthly,National,Number,LACLegStat,No,Null,165.0
+2.4,30/11/2026,Monthly,National,Number,Use,IMHA,Null,1460.0
+2.4,30/11/2026,Monthly,National,Number,Use,IMCA,Null,605.0
+2.4,30/11/2026,Monthly,National,Number,Use,Neither,Null,665.0
+2.4,30/11/2026,Monthly,National,Number,Use,Not recorded,Null,
+2.4,30/11/2026,Monthly,National,Number,Use,All inpatients,Null,2170.0
+2.4,30/11/2026,Monthly,National,Number,NoIMHA,Patients with no IMHA,Null,710.0
+2.4,30/11/2026,Monthly,National,Number,NoIMHA,Patient has made a capacitated decision to not to have an IMHA,Null,165.0
+2.4,30/11/2026,Monthly,National,Number,NoIMHA,On waiting list for an IMHA advocate,Null,180.0
+2.4,30/11/2026,Monthly,National,Number,NoIMHA,None available,Null,80.0
+2.4,30/11/2026,Monthly,National,Number,NoIMHA,Not recorded,Null,
+2.4,30/11/2026,Monthly,National,Number,NoIMHA,Not eligible,Null,280.0
+2.4,30/11/2026,Monthly,National,Number,NoIMCA,Patients with no IMCA,Null,1565.0
+2.4,30/11/2026,Monthly,National,Number,NoIMCA,On waiting list for an IMCA advocate,Null,295.0
+2.4,30/11/2026,Monthly,National,Number,NoIMCA,None available,Null,125.0
+2.4,30/11/2026,Monthly,National,Number,NoIMCA,Not recorded,Null,
+2.4,30/11/2026,Monthly,National,Number,NoIMCA,Not eligible,Null,1140.0
+2.4,30/11/2026,Monthly,National,Number,Type,Non-statutory / citizen advocate: family member,Null,810.0
+2.4,30/11/2026,Monthly,National,Number,Type,Non-statutory / citizen advocate: social care advocate,Null,310.0
+2.4,30/11/2026,Monthly,National,Number,Type,"Non-statutory / citizen advocate: friend, independent person or other",Null,200.0
+2.4,30/11/2026,Monthly,National,Number,QPM,Yes,Null,1570.0
+2.4,30/11/2026,Monthly,National,Number,QPM,No,Null,535.0
+2.4,30/11/2026,Monthly,National,Number,QPM,Not recorded,Null,60.0
+2.5,30/11/2026,Monthly,National,Number,NewStat,All new admissions,Null,115.0
+2.5,30/11/2026,Monthly,National,Number,NewStat,All transfer admissions,Null,35.0
+2.5,30/11/2026,Monthly,National,Number,NewStat,All admissions (includes admissions from the community and transfers from another hospital),Null,145.0
+2.5,30/11/2026,Monthly,National,Number,AdStat,First admissions in 30 days,Null,105.0
+2.5,30/11/2026,Monthly,National,Number,AdStat,Readmissions in the last 30 days,Null,10.0
+2.5,30/11/2026,Monthly,National,Number,AdStat,First admissions in a year,Null,80.0
+2.5,30/11/2026,Monthly,National,Number,AdStat,Readmissions in the last year,Null,35.0
+2.5,30/11/2026,Monthly,National,Number,AdStat,Transfers,Null,30.0
+2.5,30/11/2026,Monthly,National,Number,Transfers,Total transfers,Null,30.0
+2.5,30/11/2026,Monthly,National,Number,Transfers,Increased security level,Null,5.0
+2.5,30/11/2026,Monthly,National,Number,Transfers,Decreased security level,Null,10.0
+2.5,30/11/2026,Monthly,National,Number,Transfers,Same security level,Null,15.0
+2.5,30/11/2026,Monthly,National,Number,PreCTR,Yes - C(E)TR only,Null,5.0
+2.5,30/11/2026,Monthly,National,Number,PreCTR,Yes - LAEP only,Null,40.0
+2.5,30/11/2026,Monthly,National,Number,PreCTR,Yes - Both,Null,
+2.5,30/11/2026,Monthly,National,Number,PreCTR,No,Null,90.0
+2.5,30/11/2026,Monthly,National,Number,PreCTR,Not applicable,Null,10.0
+2.5,30/11/2026,Monthly,National,Number,PreCTR,Not recorded,Null,
+2.5,30/11/2026,Monthly,National,Number,PreCTR,"Community C(E)TR completed in 0 - 7 days prior to admission
+",Null,5.0
+2.5,30/11/2026,Monthly,National,Number,PreCTR,Community C(E)TR completed in 8 - 14 days prior to admission,Null,
+2.5,30/11/2026,Monthly,National,Number,PreCTR,Community C(E)TR completed 15 or more days before admission,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Usual place of residence,Null,70.0
+2.5,30/11/2026,Monthly,National,Number,Source,Temporary place of residence,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Penal establishment,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Secure beds,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Acute beds,Null,30.0
+2.5,30/11/2026,Monthly,National,Number,Source,Maternity or neonates ward,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Other hospital,Null,30.0
+2.5,30/11/2026,Monthly,National,Number,Source,Care home,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Foster care,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Independent sector hospital,Null,5.0
+2.5,30/11/2026,Monthly,National,Number,Source,Hospice,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Not yet known,Null,
+2.5,30/11/2026,Monthly,National,Number,Source,Not recorded,Null,
+2.6,30/11/2026,Monthly,National,Number,DPlan,Other hospital beds,Null,30.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Secure beds,Null,5.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Acute beds,Null,20.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Rehabilitation beds,Null,5.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Other beds,Null,
+2.6,30/11/2026,Monthly,National,Number,DPlan,Community setting,Null,125.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Independent living,Null,15.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Supported housing,Null,35.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Family home,Null,60.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Care home,Null,10.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Residential school or college,Null,
+2.6,30/11/2026,Monthly,National,Number,DPlan,Not recorded,Null,15.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,Other setting,Null,5.0
+2.6,30/11/2026,Monthly,National,Number,DPlan,All discharges/transfers,Null,175.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Discharged to community settings,Null,130.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Independent living,Null,25.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Supported housing,Null,35.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Family home,Null,65.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Care home,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Residential school or college,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Discharged to local authority foster care,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Discharged to hospice,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Discharged to temporary place of residence,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Transferred to other hospital beds,Null,40.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Acute hospital for physical health care,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Other mental health or learning disability bed,Null,40.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Other reasons for record closure,Null,5.0
+2.6,30/11/2026,Monthly,National,Number,DAct,Transferred to prison,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,No longer in scope,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Patient died,Null,
+2.6,30/11/2026,Monthly,National,Number,DAct,Other,Null,
+2.6,30/11/2026,Monthly,National,Number,LOS,Up to three months,Null,80.0
+2.6,30/11/2026,Monthly,National,Number,LOS,Three months up to six months,Null,25.0
+2.6,30/11/2026,Monthly,National,Number,LOS,Six months up to one year,Null,10.0
+2.6,30/11/2026,Monthly,National,Number,LOS,One year up to two years,Null,10.0
+2.6,30/11/2026,Monthly,National,Number,LOS,Two years up to five years,Null,10.0
+2.6,30/11/2026,Monthly,National,Number,LOS,Five years up to ten years,Null,
+2.6,30/11/2026,Monthly,National,Number,LOS,More than ten years,Null,
+2.6,30/11/2026,Monthly,National,Number,TotLOS,Up to three months,Null,75.0
+2.6,30/11/2026,Monthly,National,Number,TotLOS,Three months up to six months,Null,25.0
+2.6,30/11/2026,Monthly,National,Number,TotLOS,Six months up to one year,Null,10.0
+2.6,30/11/2026,Monthly,National,Number,TotLOS,One year up to two years,Null,10.0
+2.6,30/11/2026,Monthly,National,Number,TotLOS,Two years up to five years,Null,5.0
+2.6,30/11/2026,Monthly,National,Number,TotLOS,Five years up to ten years,Null,
+2.6,30/11/2026,Monthly,National,Number,TotLOS,More than ten years,Null,
+2.6,30/11/2026,Monthly,National,Number,AdStat,Readmissions in the last year,Null,40.0
+2.6,30/11/2026,Monthly,National,Number,AdStat,First admissions in a year,Null,110.0
+2.6,30/11/2026,Monthly,National,Number,AdStat,Transfers,Null,20.0
+3.1,30/11/2026,Monthly,National,Number,CC,Yes,Null,1615.0
+3.1,30/11/2026,Monthly,National,Number,CC,No,Null,550.0
+3.1,30/11/2026,Monthly,National,Number,CC,All inpatients,Null,2170.0
+3.1,30/11/2026,Monthly,National,Number,Review,Up to 4 weeks,Null,440.0
+3.1,30/11/2026,Monthly,National,Number,Review,4 to 8 weeks,Null,255.0
+3.1,30/11/2026,Monthly,National,Number,Review,8 to 12 weeks,Null,210.0
+3.1,30/11/2026,Monthly,National,Number,Review,12 to 26 weeks,Null,335.0
+3.1,30/11/2026,Monthly,National,Number,Review,26 to 52 weeks,Null,255.0
+3.1,30/11/2026,Monthly,National,Number,Review,More than 52 weeks,Null,370.0
+3.1,30/11/2026,Monthly,National,Number,Review,No review date,Null,300.0
+3.1,30/11/2026,Monthly,National,Number,CVisU18,Oversight visit in the last 6 weeks,Null,85.0
+3.1,30/11/2026,Monthly,National,Number,CVisU18,Oversight visit (but not in the last 6 weeks),Null,60.0
+3.1,30/11/2026,Monthly,National,Number,CVisU18,Not had an oversight visit,Null,10.0
+3.1,30/11/2026,Monthly,National,Number,CVisU18,Children who had not yet been in hospital for 6 weeks,Null,50.0
+3.1,30/11/2026,Monthly,National,Number,CVisAd,Oversight visit in the last 8 weeks,Null,795.0
+3.1,30/11/2026,Monthly,National,Number,CVisAd,Oversight visit (but not in the last 8 weeks),Null,750.0
+3.1,30/11/2026,Monthly,National,Number,CVisAd,Not had an oversight visit,Null,235.0
+3.1,30/11/2026,Monthly,National,Number,CVisAd,Adults who had not yet been in hospital for 8 weeks,Null,185.0
+3.2,30/11/2026,Monthly,National,Number,PlanDate,Yes,Null,365.0
+3.2,30/11/2026,Monthly,National,Number,PlanDate,No,Null,1740.0
+3.2,30/11/2026,Monthly,National,Number,PlanDate,Don't know,Null,65.0
+3.2,30/11/2026,Monthly,National,Number,PlanDate,All inpatients,Null,2170.0
+3.2,30/11/2026,Monthly,National,Number,PlanTime,Up to three months,Null,110.0
+3.2,30/11/2026,Monthly,National,Number,PlanTime,Three months up to six months,Null,50.0
+3.2,30/11/2026,Monthly,National,Number,PlanTime,Six months up to one year,Null,60.0
+3.2,30/11/2026,Monthly,National,Number,PlanTime,One year up to two years,Null,40.0
+3.2,30/11/2026,Monthly,National,Number,PlanTime,Two years up to five years,Null,5.0
+3.2,30/11/2026,Monthly,National,Number,PlanTime,More than 5 years,Null,
+3.2,30/11/2026,Monthly,National,Number,PlanTime,Planned transfer overdue,Null,95.0
+3.2,30/11/2026,Monthly,National,Number,Aware,Yes,Null,495.0
+3.2,30/11/2026,Monthly,National,Number,Aware,No,Null,145.0
+3.2,30/11/2026,Monthly,National,Number,Aware,Not known,Null,245.0
+3.2,30/11/2026,Monthly,National,Number,Aware,No transfer/discharge planned,Null,1280.0
+3.2,30/11/2026,Monthly,National,Number,AwarePlan,Planned transfer/discharge date which LA is aware of,Null,210.0
+3.2,30/11/2026,Monthly,National,Number,AwarePlan,Planned transfer/discharge date which LA is not aware of,Null,140.0
+3.2,30/11/2026,Monthly,National,Number,AwarePlan,No planned transfer/discharge date,Null,1805.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Community setting,Null,650.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Independent living,Null,50.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Supported housing,Null,325.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Family home,Null,190.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Care home,Null,85.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Residential school or college,Null,
+3.2,30/11/2026,Monthly,National,Number,DPlan,Hospital setting,Null,85.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Secure beds,Null,55.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Acute beds,Null,15.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Rehabilitation beds,Null,10.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Other beds,Null,
+3.2,30/11/2026,Monthly,National,Number,DPlan,Other,Null,1435.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Other setting,Null,215.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,No transfer/discharge planned,Null,1225.0
+3.2,30/11/2026,Monthly,National,Number,DPlan,Not recorded,Null,
+3.2,30/11/2026,Monthly,National,Number,Agreed,Patient,Null,330.0
+3.2,30/11/2026,Monthly,National,Number,Agreed,Family/carer,Null,275.0
+3.2,30/11/2026,Monthly,National,Number,Agreed,Advocate,Null,305.0
+3.2,30/11/2026,Monthly,National,Number,Agreed,Provider clinical team,Null,350.0
+3.2,30/11/2026,Monthly,National,Number,Agreed,Local community support team,Null,320.0
+3.2,30/11/2026,Monthly,National,Number,Agreed,Commissioners,Null,350.0
+3.3,30/11/2026,Monthly,National,Number,CTO,Yes,Null,160.0
+3.3,30/11/2026,Monthly,National,Number,CTO,No,Null,2010.0
+3.3,30/11/2026,Monthly,National,Number,CTO,All inpatients,Null,2170.0
+3.3,30/11/2026,Monthly,National,Number,CarePlan,"Currently receiving active treatment plan, discharge plan not in place",Null,1465.0
+3.3,30/11/2026,Monthly,National,Number,CarePlan,"Currently receiving active treatment, and working towards discharge or with discharge plan in place ",Null,435.0
+3.3,30/11/2026,Monthly,National,Number,CarePlan,Clinically ready for discharge but unable to discharge due to legal restrictions,Null,20.0
+3.3,30/11/2026,Monthly,National,Number,CarePlan,Clinically suitable for transfer to another inpatient setting,Null,10.0
+3.3,30/11/2026,Monthly,National,Number,CarePlan,Clinically ready for discharge,Null,240.0
+3.3,30/11/2026,Monthly,National,Number,CarePlan,Not recorded,Null,
+3.3,30/11/2026,Monthly,National,Number,Family,Family involved,Null,1030.0
+3.3,30/11/2026,Monthly,National,Number,Family,No - at request of patient,Null,135.0
+3.3,30/11/2026,Monthly,National,Number,Family,No - family access restricted,Null,30.0
+3.3,30/11/2026,Monthly,National,Number,Family,No family involved,Null,155.0
+3.3,30/11/2026,Monthly,National,Number,Family,No family living,Null,15.0
+3.3,30/11/2026,Monthly,National,Number,Family,Unknown,Null,805.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Assessment Delays,Null,10.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Assessment Delays,Null,
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Community Health Services,Null,15.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Community Health Services,Null,5.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Delay in Funding Agreement,Null,20.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Delay in Funding Agreement,Null,15.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Delay in Reaching Agreement,Null,10.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Delay in Reaching Agreement,Null,10.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Hospital Staff Shortages,Null,
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Hospital Staff Shortages,Null,
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Housing,Null,95.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Housing,Null,80.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Legal,Null,35.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Legal,Null,25.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,No reason and/or other reason given,Null,65.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,No reason and/or other reason given,Null,70.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Patient or Family Choice,Null,20.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Patient or Family Choice,Null,15.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Social Care,Null,45.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Social Care,Null,35.0
+3.3,30/11/2026,Monthly,National,Number,NewCRFDAll,Social Care - Childrens,Null,
+3.3,30/11/2026,Monthly,National,Number,NewCRFDPrim,Social Care - Childrens,Null,
+3.3,30/11/2026,Monthly,National,Number,CRFDTotal,Total patients clinically ready for discharge,Null,260.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayStats,Lower Quartile,Null,90.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayStats,Median,Null,286.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayStats,Upper Quartile,Null,550.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayCats,0-3 months,Null,65.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayCats,3-6 months,Null,35.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayCats,6-12 months,Null,60.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayCats,1 year up to 2 years,Null,55.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayCats,2 years up to 5 years,Null,35.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayCats,5 years up to 10 years,Null,5.0
+3.3,30/11/2026,Monthly,National,Number,LengthOfDelayCats,More than 10 years,Null,
+2.7,30/11/2026,Monthly,National,Number,LOS,Up to three months,Null,400.0
+2.7,30/11/2026,Monthly,National,Number,LOS,Three months up to six months,Null,310.0
+2.7,30/11/2026,Monthly,National,Number,LOS,Six months up to one year,Null,325.0
+2.7,30/11/2026,Monthly,National,Number,LOS,One year up to two years,Null,355.0
+2.7,30/11/2026,Monthly,National,Number,LOS,Two years up to five years,Null,505.0
+2.7,30/11/2026,Monthly,National,Number,LOS,Five years up to ten years,Null,215.0
+2.7,30/11/2026,Monthly,National,Number,LOS,More than ten years,Null,60.0
+2.7,30/11/2026,Monthly,National,Number,LOS,All inpatients,Null,2170.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,Up to three months,Null,310.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,Three months up to six months,Null,255.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,Six months up to one year,Null,260.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,One year up to two years,Null,310.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,Two years up to five years,Null,415.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,Five years up to ten years,Null,295.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,More than ten years,Null,320.0
+2.7,30/11/2026,Monthly,National,Number,LOS,Average (days),Null,832.0
+2.7,30/11/2026,Monthly,National,Number,TotLOS,Average (days),Null,1672.0
+3.4,30/11/2026,Monthly,National,Number,CTRRecent,Up to three months,Null,565.0
+3.4,30/11/2026,Monthly,National,Number,CTRRecent,Three months up to six months,Null,430.0
+3.4,30/11/2026,Monthly,National,Number,CTRRecent,Six months up to one year,Null,460.0
+3.4,30/11/2026,Monthly,National,Number,CTRRecent,More than one year,Null,235.0
+3.4,30/11/2026,Monthly,National,Number,CTRRecent,No C(E)TR,Null,480.0
+3.4,30/11/2026,Monthly,National,Number,CTRRecent,All inpatients,Null,2170.0
+3.4,30/11/2026,Monthly,National,Number,CTRNext,Up to three months,Null,510.0
+3.4,30/11/2026,Monthly,National,Number,CTRNext,Three months up to six months,Null,345.0
+3.4,30/11/2026,Monthly,National,Number,CTRNext,Six months up to one year,Null,290.0
+3.4,30/11/2026,Monthly,National,Number,CTRNext,Scheduled C(E)TR passed,Null,285.0
+3.4,30/11/2026,Monthly,National,Number,CTRNext,No scheduled C(E)TR,Null,740.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,Patients with a C(E)TR in the month,Null,200.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,"Ready for discharge, discharge plan in place, discharge date in next 1 month",Null,5.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,"Ready for discharge, discharge plan in place, discharge date in next 2-3 months",Null,10.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,"Ready for discharge, discharge plan in place, discharge date in next 4-6 months",Null,5.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,"Ready for discharge, discharge plan in place, discharge date in next 6-12 months",Null,
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,"Ready for discharge, no discharge plan",Null,20.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,"Ready for discharge, discharge plan in place but no specified date",Null,10.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,"Not ready for discharge, needs to be in a hospital bed for care & treatment",Null,120.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,No outcome as patient made a capacitated decision to decline C(ET)R,Null,5.0
+3.4,30/11/2026,Monthly,National,Number,CTROutcome,No outcome as C(E)TR did not take place for reason other than patient declined,Null,15.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,All,1275.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,0-3mth,285.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,3-6mth,205.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,6mth-1yr,205.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,1-2yr,200.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,2-5yr,175.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,5-10yr,95.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,General,10yr+,110.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,All,70.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,3-6mth,
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,6mth-1yr,
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,1-2yr,
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,2-5yr,10.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,5-10yr,15.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,High secure,10yr+,45.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,All,410.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,0-3mth,5.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,3-6mth,10.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,6mth-1yr,20.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,1-2yr,50.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,2-5yr,115.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,5-10yr,125.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Low secure,10yr+,90.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,All,320.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,3-6mth,10.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,6mth-1yr,25.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,1-2yr,40.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,2-5yr,105.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,5-10yr,65.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Medium secure,10yr+,70.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,All,95.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,0-3mth,20.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,3-6mth,20.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,6mth-1yr,15.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,1-2yr,20.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,2-5yr,15.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,5-10yr,
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,Psychiatric intensive care unit,10yr+,
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,All,2170.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,0-3mth,310.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,3-6mth,255.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,6mth-1yr,260.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,1-2yr,310.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,2-5yr,415.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,5-10yr,295.0
+4.1,30/11/2026,Monthly,National,Number,WardSec_TotLOS,All inpatients,10yr+,320.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),All,195.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),0-3mth,80.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),3-6mth,45.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),6mth-1yr,35.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),1-2yr,20.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),2-5yr,15.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),5-10yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Informal (not subject to act),10yr+,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,All,5.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,3-6mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,6mth-1yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,1-2yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,2-5yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,5-10yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Mental Capacity Act,10yr+,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,All,10.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,3-6mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,6mth-1yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,1-2yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,2-5yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,5-10yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Detained Under Other Acts,10yr+,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,All,1230.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,0-3mth,225.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,3-6mth,185.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,6mth-1yr,195.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,1-2yr,225.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,2-5yr,200.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,5-10yr,125.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part II,10yr+,80.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,All,195.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,3-6mth,5.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,6mth-1yr,10.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,1-2yr,20.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,2-5yr,60.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,5-10yr,50.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with no restrictions,10yr+,45.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,All,525.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,3-6mth,15.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,6mth-1yr,20.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,1-2yr,40.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,2-5yr,135.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,5-10yr,120.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Part III with restrictions,10yr+,195.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,All,10.0
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,3-6mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,6mth-1yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,1-2yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,2-5yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,5-10yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,Unknown,10yr+,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,All,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,0-3mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,3-6mth,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,6mth-1yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,1-2yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,2-5yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,5-10yr,
+4.1,30/11/2026,Monthly,National,Number,LegStat_TotLOS,MHA Other,10yr+,
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,All,565.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,0-3mth,105.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,3-6mth,85.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,6mth-1yr,85.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,1-2yr,90.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,2-5yr,95.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,5-10yr,50.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,Up to 10km,10yr+,55.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,All,285.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,0-3mth,70.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,3-6mth,45.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,6mth-1yr,40.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,1-2yr,40.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,2-5yr,35.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,5-10yr,25.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,10 to 20km,10yr+,25.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,All,245.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,0-3mth,15.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,3-6mth,20.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,6mth-1yr,20.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,1-2yr,30.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,2-5yr,50.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,5-10yr,45.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,100km or more,10yr+,65.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,All,415.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,0-3mth,75.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,3-6mth,55.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,6mth-1yr,60.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,1-2yr,55.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,2-5yr,70.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,5-10yr,50.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,20 to 50km,10yr+,50.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,All,300.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,0-3mth,35.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,3-6mth,30.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,6mth-1yr,30.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,1-2yr,50.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,2-5yr,70.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,5-10yr,45.0
+4.1,30/11/2026,Monthly,National,Number,Distance_TotLOS,50 to 100km,10yr+,45.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,All,465.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_Inf,55.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_Pt2,350.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_Pt3_nores,25.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_Pt3_res,30.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,18 - 24,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,All,665.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_Inf,50.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_Pt2,385.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_Pt3_nores,85.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_Pt3_res,135.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_OtherNonMHA,5.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,25 - 34,LS_UnknownMHA,5.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,All,445.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_Inf,25.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_Pt2,175.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_Pt3_nores,55.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_Pt3_res,185.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,35 - 44,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,All,210.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_Inf,20.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_Pt2,95.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_Pt3_nores,10.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_Pt3_res,75.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,45 - 54,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,All,130.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_Inf,5.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_Pt2,50.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_Pt3_nores,15.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_Pt3_res,60.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,55 - 64,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,All,50.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_Inf,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_Pt2,10.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_Pt3_nores,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_Pt3_res,35.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,65 and over,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,All,205.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_Inf,35.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_Pt2,160.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_Pt3_nores,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_Pt3_res,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,Under 18,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,All,2170.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_Inf,195.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_Pt2,1230.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_Pt3_nores,195.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_Pt3_res,525.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_MCA,5.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_OtherNonMHA,10.0
+4.2,30/11/2026,Monthly,National,Number,Age_Wardsec,All inpatients,LS_UnknownMHA,10.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,All,1275.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_Inf,180.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_Pt2,935.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_Pt3_nores,35.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_Pt3_res,105.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_MCA,5.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,General,LS_UnknownMHA,10.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,All,70.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_Inf,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_Pt2,20.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_Pt3_nores,10.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_Pt3_res,40.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,High secure,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,All,410.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_Inf,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_Pt2,115.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_Pt3_nores,95.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_Pt3_res,200.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Low secure,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,All,320.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_Inf,5.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_Pt2,85.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_Pt3_nores,50.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_Pt3_res,175.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Medium secure,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,All,95.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_Inf,5.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_Pt2,80.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_Pt3_nores,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_Pt3_res,5.0
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,WardSec_Wardsec,Psychiatric intensive care unit,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,All,565.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_Inf,70.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_Pt2,345.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_Pt3_nores,40.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_Pt3_res,105.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,Up to 10km,LS_UnknownMHA,5.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,All,285.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_Inf,35.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_Pt2,180.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_Pt3_nores,10.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_Pt3_res,50.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,10 to 20km,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,All,245.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_Inf,10.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_Pt2,145.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_Pt3_nores,30.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_Pt3_res,60.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,100km or more,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,All,415.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_Inf,40.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_Pt2,240.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_Pt3_nores,25.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_Pt3_res,100.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_OtherNonMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,20 to 50km,LS_UnknownMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,All,300.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_Inf,15.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_Pt2,155.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_Pt3_nores,35.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_Pt3_res,90.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_OtherMHA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_MCA,
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_OtherNonMHA,5.0
+4.2,30/11/2026,Monthly,National,Number,Distance_Wardsec,50 to 100km,LS_UnknownMHA,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),All,675.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),Under18,150.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),18-24,215.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),25-34,160.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),35-44,85.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),45-54,45.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),55-64,15.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Female (including trans women),65over,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),All,1035.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),Under18,50.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),18-24,175.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),25-34,340.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),35-44,255.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),45-54,105.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),55-64,75.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Male (including trans men),65over,35.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,All,10.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,Under18,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,18-24,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,25-34,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,35-44,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,45-54,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,55-64,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Non-binary,65over,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,All,435.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,Under18,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,18-24,65.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,25-34,160.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,35-44,100.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,45-54,55.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,55-64,35.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not coded,65over,10.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),All,15.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),Under18,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),18-24,5.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),25-34,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),35-44,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),45-54,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),55-64,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not known (not recorded),65over,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,All,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,Under18,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,18-24,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,25-34,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,35-44,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,45-54,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,55-64,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Other,65over,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,All,2170.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,Under18,205.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,18-24,465.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,25-34,665.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,35-44,445.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,45-54,210.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,55-64,130.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,All inpatients,65over,50.0
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),All,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),Under18,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),18-24,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),25-34,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),35-44,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),45-54,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),55-64,
+4.3,30/11/2026,Monthly,National,Number,Gender_Age,Not stated (person asked but declined to provide a response),65over,
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,All,1275.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,Under18,170.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,18-24,350.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,25-34,345.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,35-44,185.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,45-54,125.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,55-64,70.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,General,65over,30.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,All,70.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,Under18,
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,18-24,
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,25-34,25.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,35-44,25.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,45-54,10.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,55-64,
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,High secure,65over,
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,All,410.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,Under18,15.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,18-24,40.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,25-34,140.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,35-44,125.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,45-54,45.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,55-64,35.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Low secure,65over,15.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,All,320.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,Under18,5.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,18-24,45.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,25-34,125.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,35-44,90.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,45-54,25.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,55-64,15.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Medium secure,65over,5.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,All,95.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,Under18,15.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,18-24,25.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,25-34,35.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,35-44,15.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,45-54,5.0
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,55-64,
+4.3,30/11/2026,Monthly,National,Number,WardSec_Age,Psychiatric intensive care unit,65over,
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,All,565.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,Under18,55.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,18-24,135.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,25-34,175.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,35-44,110.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,45-54,55.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,55-64,25.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,Up to 10km,65over,20.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,All,285.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,Under18,30.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,18-24,75.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,25-34,80.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,35-44,50.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,45-54,30.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,55-64,15.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,10 to 20km,65over,5.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,All,245.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,Under18,25.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,18-24,55.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,25-34,65.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,35-44,55.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,45-54,20.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,55-64,20.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,100km or more,65over,
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,All,415.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,Under18,50.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,18-24,90.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,25-34,110.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,35-44,75.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,45-54,50.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,55-64,25.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,20 to 50km,65over,10.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,All,300.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,Under18,35.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,18-24,55.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,25-34,105.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,35-44,60.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,45-54,25.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,55-64,15.0
+4.3,30/11/2026,Monthly,National,Number,Distance_Age,50 to 100km,65over,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment plan, discharge plan not in place",All,1465.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment plan, discharge plan not in place",NoDate,215.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment plan, discharge plan not in place",0-12wks,615.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment plan, discharge plan not in place",12-26wks,230.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment plan, discharge plan not in place",26-52wks,155.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment plan, discharge plan not in place",52wks,250.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge,All,240.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge,NoDate,10.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge,0-12wks,120.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge,12-26wks,35.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge,26-52wks,25.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge,52wks,50.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment, and working towards discharge or with discharge plan in place ",All,435.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment, and working towards discharge or with discharge plan in place ",NoDate,80.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment, and working towards discharge or with discharge plan in place ",0-12wks,165.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment, and working towards discharge or with discharge plan in place ",12-26wks,60.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment, and working towards discharge or with discharge plan in place ",26-52wks,65.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,"Currently receiving active treatment, and working towards discharge or with discharge plan in place ",52wks,60.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Not recorded,All,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Not recorded,NoDate,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Not recorded,0-12wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Not recorded,12-26wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Not recorded,26-52wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Not recorded,52wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically suitable for transfer to another inpatient setting,All,10.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically suitable for transfer to another inpatient setting,NoDate,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically suitable for transfer to another inpatient setting,0-12wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically suitable for transfer to another inpatient setting,12-26wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically suitable for transfer to another inpatient setting,26-52wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically suitable for transfer to another inpatient setting,52wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge but unable to discharge due to legal restrictions,All,20.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge but unable to discharge due to legal restrictions,NoDate,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge but unable to discharge due to legal restrictions,0-12wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge but unable to discharge due to legal restrictions,12-26wks,5.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge but unable to discharge due to legal restrictions,26-52wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,Clinically ready for discharge but unable to discharge due to legal restrictions,52wks,
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,All inpatients,All,2170.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,All inpatients,NoDate,300.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,All inpatients,0-12wks,910.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,All inpatients,12-26wks,335.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,All inpatients,26-52wks,255.0
+4.4,30/11/2026,Monthly,National,Number,CarePlan_Review,All inpatients,52wks,370.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All admissions (includes admissions from the community and transfers from another hospital),All,145.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All admissions (includes admissions from the community and transfers from another hospital),LD,10.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All admissions (includes admissions from the community and transfers from another hospital),Aut,115.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All admissions (includes admissions from the community and transfers from another hospital),LD_Aut,20.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Discharges to community settings,All,130.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Discharges to community settings,LD,15.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Discharges to community settings,Aut,105.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Discharges to community settings,LD_Aut,10.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All discharges/transfers,All,175.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All discharges/transfers,LD,20.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All discharges/transfers,Aut,140.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,All discharges/transfers,LD_Aut,15.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,First admissions within a year,All,80.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,First admissions within a year,LD,5.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,First admissions within a year,Aut,65.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,First admissions within a year,LD_Aut,10.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Readmissions within a year ,All,35.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Readmissions within a year ,LD,
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Readmissions within a year ,Aut,30.0
+4.5,30/11/2026,Monthly,National,Number,AdmDis_LDCat,Readmissions within a year ,LD_Aut,5.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,18 - 24,All,465.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,18 - 24,LD,45.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,18 - 24,Aut,345.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,18 - 24,LD_Aut,75.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,25 - 34,All,665.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,25 - 34,LD,130.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,25 - 34,Aut,400.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,25 - 34,LD_Aut,135.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,35 - 44,All,445.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,35 - 44,LD,170.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,35 - 44,Aut,200.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,35 - 44,LD_Aut,80.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,45 - 54,All,210.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,45 - 54,LD,80.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,45 - 54,Aut,90.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,45 - 54,LD_Aut,40.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,55 - 64,All,130.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,55 - 64,LD,80.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,55 - 64,Aut,30.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,55 - 64,LD_Aut,20.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,65 and over,All,50.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,65 and over,LD,35.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,65 and over,Aut,10.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,65 and over,LD_Aut,10.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,Under 18,All,205.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,Under 18,LD,10.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,Under 18,Aut,180.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,Under 18,LD_Aut,15.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,All inpatients,All,2170.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,All inpatients,LD,545.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,All inpatients,Aut,1260.0
+4.6,30/11/2026,Monthly,National,Number,All_Age_LDCat,All inpatients,LD_Aut,365.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,18 - 24,All,30.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,18 - 24,LD,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,18 - 24,Aut,25.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,18 - 24,LD_Aut,5.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,25 - 34,All,60.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,25 - 34,LD,20.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,25 - 34,Aut,20.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,25 - 34,LD_Aut,20.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,35 - 44,All,55.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,35 - 44,LD,25.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,35 - 44,Aut,15.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,35 - 44,LD_Aut,10.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,45 - 54,All,10.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,45 - 54,LD,5.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,45 - 54,Aut,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,45 - 54,LD_Aut,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,55 - 64,All,10.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,55 - 64,LD,5.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,55 - 64,Aut,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,55 - 64,LD_Aut,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,65 and over,All,5.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,65 and over,LD,5.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,65 and over,Aut,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,65 and over,LD_Aut,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Under 18,All,35.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Under 18,LD,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Under 18,Aut,35.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Under 18,LD_Aut,
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Patients with planned transfer/discharge date of which authority is aware2,All,210.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Patients with planned transfer/discharge date of which authority is aware2,LD,65.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Patients with planned transfer/discharge date of which authority is aware2,Aut,95.0
+4.6,30/11/2026,Monthly,National,Number,AwarePlan_Age_LDCat,Patients with planned transfer/discharge date of which authority is aware2,LD_Aut,45.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,18 - 24,All,230.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,18 - 24,LD,15.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,18 - 24,Aut,170.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,18 - 24,LD_Aut,45.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,25 - 34,All,330.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,25 - 34,LD,60.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,25 - 34,Aut,195.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,25 - 34,LD_Aut,70.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,35 - 44,All,185.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,35 - 44,LD,75.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,35 - 44,Aut,70.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,35 - 44,LD_Aut,40.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,45 - 54,All,80.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,45 - 54,LD,30.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,45 - 54,Aut,35.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,45 - 54,LD_Aut,15.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,55 - 64,All,40.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,55 - 64,LD,30.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,55 - 64,Aut,10.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,55 - 64,LD_Aut,5.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,65 and over,All,20.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,65 and over,LD,15.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,65 and over,Aut,
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,65 and over,LD_Aut,
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Under 18,All,140.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Under 18,LD,5.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Under 18,Aut,125.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Under 18,LD_Aut,10.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Patients whose family were involved in discussing care plan,All,1030.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Patients whose family were involved in discussing care plan,LD,230.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Patients whose family were involved in discussing care plan,Aut,605.0
+4.6,30/11/2026,Monthly,National,Number,Family_Age_LDCat,Patients whose family were involved in discussing care plan,LD_Aut,190.0
+4.7,30/11/2026,Monthly,National,Number,All_LDCat,All inpatients,All,2170.0
+4.7,30/11/2026,Monthly,National,Number,All_LDCat,All inpatients,LD,545.0
+4.7,30/11/2026,Monthly,National,Number,All_LDCat,All inpatients,Aut,1260.0
+4.7,30/11/2026,Monthly,National,Number,All_LDCat,All inpatients,LD_Aut,365.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health/learning disability,All,1950.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health/learning disability,LD,530.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health/learning disability,Aut,1065.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health/learning disability,LD_Aut,350.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute adult mental health care,All,515.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute adult mental health care,LD,85.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute adult mental health care,Aut,360.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute adult mental health care,LD_Aut,70.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute older adult mental health care,All,10.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute older adult mental health care,LD,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute older adult mental health care,Aut,5.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute older adult mental health care,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult Psychiatric Intensive Care Unit,All,80.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult Psychiatric Intensive Care Unit,LD,15.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult Psychiatric Intensive Care Unit,Aut,50.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult Psychiatric Intensive Care Unit,LD_Aut,15.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult eating disorders,All,60.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult eating disorders,LD,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult eating disorders,Aut,60.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult eating disorders,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Mother and baby,All,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Mother and baby,LD,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Mother and baby,Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Mother and baby,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute mental health unit for adults with a learning disability and/or autism,All,195.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute mental health unit for adults with a learning disability and/or autism,LD,45.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute mental health unit for adults with a learning disability and/or autism,Aut,80.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Acute mental health unit for adults with a learning disability and/or autism,LD_Aut,70.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult low secure,All,395.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult low secure,LD,155.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult low secure,Aut,165.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult low secure,LD_Aut,70.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult medium secure,All,310.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult medium secure,LD,95.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult medium secure,Aut,170.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult medium secure,LD_Aut,45.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult high secure,All,70.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult high secure,LD,30.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult high secure,Aut,30.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult high secure,LD_Aut,15.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult neuro-psychiatry/acquired brain injury,All,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult neuro-psychiatry/acquired brain injury,LD,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult neuro-psychiatry/acquired brain injury,Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult neuro-psychiatry/acquired brain injury,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult personality disorder,All,5.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult personality disorder,LD,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult personality disorder,Aut,5.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult personality disorder,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health services for the deaf,All,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health services for the deaf,LD,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health services for the deaf,Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health services for the deaf,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation (mainstream service),All,85.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation (mainstream service),LD,15.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation (mainstream service),Aut,60.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation (mainstream service),LD_Aut,5.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation for adults with a learning disability and/or autism (specialist service),All,210.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation for adults with a learning disability and/or autism (specialist service),LD,85.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation for adults with a learning disability and/or autism (specialist service),Aut,70.0
+4.7,30/11/2026,Monthly,National,Number,AdBed_LDCat,Adult mental health rehabilitation for adults with a learning disability and/or autism (specialist service),LD_Aut,55.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Children and young people mental health/learning disability,All,215.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Children and young people mental health/learning disability,LD,10.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Children and young people mental health/learning disability,Aut,190.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Children and young people mental health/learning disability,LD_Aut,15.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - child (including high dependency),All,15.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - child (including high dependency),LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - child (including high dependency),Aut,15.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - child (including high dependency),LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - adolescent (including high dependency),All,125.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - adolescent (including high dependency),LD,5.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - adolescent (including high dependency),Aut,115.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,General child and young person - adolescent (including high dependency),LD_Aut,5.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Eating disorders - child and young person,All,35.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Eating disorders - child and young person,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Eating disorders - child and young person,Aut,35.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Eating disorders - child and young person,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure mental illness,All,15.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure mental illness,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure mental illness,Aut,10.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure mental illness,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure mental illness,All,5.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure mental illness,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure mental illness,Aut,5.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure mental illness,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child mental health admitted patient service for the deaf,All,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child mental health admitted patient service for the deaf,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child mental health admitted patient service for the deaf,Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child mental health admitted patient service for the deaf,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure learning disabilities,All,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure learning disabilities,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure learning disabilities,Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person low secure learning disabilities,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure learning disabilities,All,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure learning disabilities,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure learning disabilities,Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person medium secure learning disabilities,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Severe Obsessive Compulsive Disorder and Body Dysmorphic Disorder - young person,All,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Severe Obsessive Compulsive Disorder and Body Dysmorphic Disorder - young person,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Severe Obsessive Compulsive Disorder and Body Dysmorphic Disorder - young person,Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Severe Obsessive Compulsive Disorder and Body Dysmorphic Disorder - young person,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person Psychiatric Intensive Care Unit,All,15.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person Psychiatric Intensive Care Unit,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person Psychiatric Intensive Care Unit,Aut,10.0
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person Psychiatric Intensive Care Unit,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person learning disabilities,All,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person learning disabilities,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person learning disabilities,Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person learning disabilities,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person autism,All,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person autism,LD,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person autism,Aut,
+4.7,30/11/2026,Monthly,National,Number,ChiBed_LDCat,Child and young person autism,LD_Aut,
+4.7,30/11/2026,Monthly,National,Number,NotRecorded_LDCat,Not recorded,All,
+4.7,30/11/2026,Monthly,National,Number,NotRecorded_LDCat,Not recorded,LD,
+4.7,30/11/2026,Monthly,National,Number,NotRecorded_LDCat,Not recorded,Aut,
+4.7,30/11/2026,Monthly,National,Number,NotRecorded_LDCat,Not recorded,LD_Aut,
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,More than ten years,All,320.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,More than ten years,LD,150.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,More than ten years,Aut,100.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,More than ten years,LD_Aut,65.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Five years up to ten years,All,295.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Five years up to ten years,LD,100.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Five years up to ten years,Aut,130.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Five years up to ten years,LD_Aut,65.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Two years up to five years,All,415.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Two years up to five years,LD,100.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Two years up to five years,Aut,240.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Two years up to five years,LD_Aut,75.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Up to three months,All,310.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Up to three months,LD,35.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Up to three months,Aut,225.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Up to three months,LD_Aut,50.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Six months up to one year,All,260.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Six months up to one year,LD,45.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Six months up to one year,Aut,185.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Six months up to one year,LD_Aut,30.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Three months up to six months,All,255.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Three months up to six months,LD,40.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Three months up to six months,Aut,180.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,Three months up to six months,LD_Aut,35.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,One year up to two years,All,310.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,One year up to two years,LD,65.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,One year up to two years,Aut,200.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,One year up to two years,LD_Aut,45.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,All inpatients,All,2170.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,All inpatients,LD,545.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,All inpatients,Aut,1260.0
+4.8,30/11/2026,Monthly,National,Number,TotLOS_LDCat,All inpatients,LD_Aut,365.0

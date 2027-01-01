@@ -1,0 +1,8 @@
+code,region,people,general_incl_picu,low_secure,medium_secure,high_secure,share_pct,secure_pct
+Y56,London Commissioning Region,275,145,50,70,15,12.7,49.1
+Y58,South West Commissioning Region,195,125,25,40,0,9.0,33.3
+Y59,South East Commissioning Region,350,220,70,45,15,16.1,37.1
+Y60,Midlands Commissioning Region,440,295,90,45,10,20.3,33.0
+Y61,East Of England Commissioning Region,235,175,30,25,0,10.8,23.4
+Y62,North West Commissioning Region,255,155,60,30,10,11.8,39.2
+Y63,North East And Yorkshire Commissioning Region,415,245,85,70,15,19.1,41.0

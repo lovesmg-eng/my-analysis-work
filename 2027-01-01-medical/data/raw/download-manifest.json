@@ -1,0 +1,32 @@
+{
+  "downloaded": "2027-01-01",
+  "publication": "Statistics on people with a learning disability and autistic people in mental health hospitals, AT: November 2026, MHSDS: October 2026",
+  "publication_date": "2026-12-17",
+  "publication_url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-november-2026-mhsds-october-2026",
+  "files": [
+    {
+      "file": "LD_AT_DataTables_Nov2026.xlsx",
+      "sha256": "e2ec35747ca42792e933a214719d4003ea4ce4171df93026a867754d1e132b14",
+      "bytes": 11254146,
+      "url": "https://files.digital.nhs.uk/9B/26E297/LD_AT_DataTables_Nov2026.xlsx"
+    },
+    {
+      "file": "LD_AT_Nov2026.csv",
+      "sha256": "95fa9ddd20f8f9f46a58120d0c91a7b5ff4cc9713cd8d7b1b83f9c61e6328e0d",
+      "bytes": 99495,
+      "url": "https://files.digital.nhs.uk/DE/948EFC/LD_AT_Nov2026.csv"
+    },
+    {
+      "file": "LD_MHSDS_DataTables_Oct2026.xlsx",
+      "sha256": "bc1f59462bbda662dcbffb70eb2f73559364d8fea72a17fcf4c54c5e3c4a37bb",
+      "bytes": 208646,
+      "url": "https://files.digital.nhs.uk/EE/E99726/LD_MHSDS_DataTables_Oct2026.xlsx"
+    },
+    {
+      "file": "LDA_MHSDS_Oct2026.csv",
+      "sha256": "3fe108216c2a43792c8fbd8872d22a97886dbfd9c969e699fb17905fd0e4057c",
+      "bytes": 1500740,
+      "url": "https://files.digital.nhs.uk/14/02B2F2/LDA_MHSDS_Oct2026.csv"
+    }
+  ]
+}

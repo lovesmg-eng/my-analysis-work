@@ -1,0 +1,9 @@
+UK inflation is stuck at 3.6%, and food is no longer the main problem.
+
+CPI rose 3.6% in the 12 months to November 2026, the 26th month in a row above the 2% target. Transport contributed 0.89 percentage points and housing, water and fuels 0.69 points, so together they supplied 1.58 of the 3.54 points from the 12 divisions. Vehicle fuels rose 27.9% in a year, household energy 7.9% and actual rents 4.1%, while food inflation eased to 1.5%.
+
+The pressure is broad rather than narrow. Nine of the 12 divisions are rising faster than 2% a year, the median division rose 3.7%, services inflation is 3.7% and core CPI is 2.7%. Since November 2019 prices overall are up 33.2%, so a £100 basket then costs £133.18 today, with housing, water and fuels up 47.0% and food up 39.9% over the seven years.
+
+Dataset source: Office for National Statistics, Consumer price inflation time series (MM23), November 2026, released 16 December 2026.
+
+#UKInflation #CPI #FinanceData #DataAnalysis #CostOfLiving

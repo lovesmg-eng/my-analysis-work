@@ -1,0 +1,9 @@
+{
+  "dataset": "ONS Consumer price inflation time series (MM23)",
+  "dataset_page": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceindices/current",
+  "download_url": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceindices/current/mm23.csv",
+  "downloaded": "2027-01-01",
+  "file": "mm23.csv",
+  "bytes": 23269863,
+  "sha256": "f206f77d12f705a7318a8629ec9bd5a305b507324d710a2650142387b83c69b6"
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "Bank of England Statistical Interactive Database: Money and Credit / Effective Rates series (October 2026 release, published 30 November 2026) and quarterly write-offs to Q3 2026; Credit Conditions Survey 2026 Q3 annex net balances (published 8 October 2026)",
+  "release_pages": [
+    "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026",
+    "https://www.bankofengland.co.uk/credit-conditions-survey/2026/2026-q3"
+  ],
+  "downloaded": "2027-01-01",
+  "files": {
+    "boe_consumer_credit_monthly.csv": {
+      "download_url": "https://www.bankofengland.co.uk/boeapps/iadb/fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2015&Dateto=31/Dec/2026&SeriesCodes=LPMBI2O,LPMVZRJ,LPMB4TS,LPMB3PS,LPMVZQX,LPMB4TU,CFMZ6IR,CFMZ6IS,IUMCCTL,IUMBEDR,LPMB4TC,LPMVVUZ&CSVF=TN&UsingCodes=Y&VPD=Y",
+      "bytes": 10800,
+      "sha256": "c9dd52c95ea3c43e3cb5a913dbd89b5e434a7539b1d7eaf72509f5a0eaa27854"
+    },
+    "boe_writeoffs_quarterly.csv": {
+      "download_url": "https://www.bankofengland.co.uk/boeapps/iadb/fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2015&Dateto=31/Dec/2026&SeriesCodes=RPQTFHE,RPQTFHF,RPQTFHG&CSVF=TN&UsingCodes=Y&VPD=Y",
+      "bytes": 1206,
+      "sha256": "44ad9de722248b3debc80704f14e6b6a01a645ed4722ab47859dd20e346c98b2"
+    }
+  },
+  "series": {
+    "LPMBI2O": "Consumer credit outstanding, total excl. student loans, \u00a3m, SA",
+    "LPMVZRJ": "Credit card balances outstanding, \u00a3m, SA",
+    "LPMB4TS": "Other consumer credit outstanding excl. student loans, \u00a3m, SA",
+    "LPMB3PS": "Net consumer credit borrowing in month, \u00a3m, SA",
+    "LPMVZQX": "Net credit card borrowing in month, \u00a3m, SA",
+    "LPMB4TU": "Net other consumer credit borrowing in month, \u00a3m, SA",
+    "CFMZ6IR": "Effective rate on interest-charging credit cards, %",
+    "CFMZ6IS": "Composite effective rate on all credit card balances, %",
+    "IUMCCTL": "Quoted representative credit card rate, %",
+    "IUMBEDR": "Official Bank Rate, end month, %",
+    "LPMB4TC": "Published 12-month consumer credit growth, % (check only)",
+    "LPMVVUZ": "Published 12-month credit card growth, % (check only)",
+    "RPQTFHE": "Quarterly write-offs, credit card lending, \u00a3m, NSA",
+    "RPQTFHF": "Quarterly write-offs, other lending to individuals, \u00a3m, NSA",
+    "RPQTFHG": "Quarterly write-offs, all lending to individuals, \u00a3m, NSA"
+  }
+}

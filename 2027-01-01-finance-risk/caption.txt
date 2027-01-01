@@ -1,0 +1,9 @@
+UK unsecured borrowing is growing at close to 10% a year, and credit card defaults are still rising.
+
+Consumer credit owed reached £262.6 billion in October 2026, excluding student loans, with £84.1 billion on credit cards. Annual growth was 9.8% overall and 13.0% for cards, the sixth month in a row at 9% or more. Net borrowing averaged £2.0 billion a month in 2026, against £1.1 billion in 2019.
+
+The detail matters. Households borrowed a net £23.7 billion over 12 months, but balances rose £18.0 billion, because write-offs, loan sales and other adjustments removed £5.7 billion. Card write-offs reached £1.46 billion in the year to Q3 2026, up 28.8%, equal to 1.81% of average card balances and over four times the rate on other consumer credit. With the average rate on interest-charging cards at 21.48%, about £33 billion of card balances bearing interest cost roughly £7.1 billion a year. Lenders expect card defaults to rise again in Q4, so my risk rating is AMBER-RED.
+
+Dataset source: Bank of England Money and Credit and Effective Rates, October 2026, published 30 November 2026; Credit Conditions Survey 2026 Q3; quarterly write-offs to Q3 2026.
+
+#ConsumerCredit #CreditRisk #UKFinance #DataAnalysis #FinancialStability

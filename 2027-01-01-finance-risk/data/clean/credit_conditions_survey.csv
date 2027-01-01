@@ -1,0 +1,7 @@
+quarter,credit_card_defaults_past,credit_card_defaults_expected_next,other_unsecured_defaults_past,other_unsecured_defaults_expected_next,total_unsecured_defaults_past,total_unsecured_defaults_expected_next,unsecured_availability_past,card_scoring_criteria_past
+2025 Q2,3.3,3.3,-11.1,-4.7,1.2,2.2,11.3,21.0
+2025 Q3,3.9,10.5,2.9,7.0,3.7,10.0,7.6,17.7
+2025 Q4,10.7,11.7,18.1,18.1,11.8,12.6,10.6,5.9
+2026 Q1,18.6,11.1,17.2,-1.4,18.4,9.3,-2.8,-4.4
+2026 Q2,37.4,23.2,21.5,2.6,33.6,16.1,24.3,-18.6
+2026 Q3,25.7,23.1,10.2,-7.8,23.4,18.6,-11.0,-17.1

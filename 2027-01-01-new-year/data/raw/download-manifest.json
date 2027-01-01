@@ -1,0 +1,17 @@
+{
+  "dataset": "ONS Retail Sales Index Pounds Data",
+  "release": "Retail Sales Index, Great Britain, November 2026",
+  "published": "18 December 2026",
+  "next_release": "22 January 2027",
+  "download_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/poundsdatatotalretailsales/current/poundsdata.xlsx",
+  "dataset_page": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/datasets/poundsdatatotalretailsales",
+  "file": "poundsdata.xlsx",
+  "bytes": 2645882,
+  "sha256": "5392e23f43cc2310a45a80579f8e008e9111f97d293ef4547b197668d7fd7202",
+  "downloaded": "1 January 2027",
+  "sheets_used": [
+    "ValNSAW",
+    "ValNSAWD",
+    "VolNSAW"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "manifest": {
+    "dataset": "ONS Retail Sales Index Pounds Data",
+    "release": "Retail Sales Index, Great Britain, November 2026",
+    "published": "18 December 2026",
+    "next_release": "22 January 2027",
+    "download_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/poundsdatatotalretailsales/current/poundsdata.xlsx",
+    "dataset_page": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/datasets/poundsdatatotalretailsales",
+    "file": "poundsdata.xlsx",
+    "bytes": 2645882,
+    "sha256": "5392e23f43cc2310a45a80579f8e008e9111f97d293ef4547b197668d7fd7202",
+    "downloaded": "1 January 2027",
+    "sheets_used": [
+      "ValNSAW",
+      "ValNSAWD",
+      "VolNSAW"
+    ]
+  },
+  "jan_2026_weekly_gbp_m": 8659,
+  "dec_2025_weekly_gbp_m": 11120,
+  "weekly_drop_gbp_m": 2461,
+  "jan_2026_drop_pct": -22.1,
+  "median_jan_drop_2015_2026_pct": -28.1,
+  "median_jan_drop_2001_2026_pct": -29.4,
+  "smallest_drop_since_2001": true,
+  "previous_smallest": {
+    "year": 2024,
+    "pct": -24.1
+  },
+  "jan_2026_yoy_value_pct": 6.6,
+  "dec_2025_yoy_value_pct": 0.0,
+  "jan_2026_yoy_volume_pct": 5.4,
+  "jan_2026_volume_drop_pct": -21.5,
+  "month_profile_ratio": {
+    "1": 0.877,
+    "2": 0.905,
+    "3": 0.942,
+    "4": 0.973,
+    "5": 0.979,
+    "6": 0.98,
+    "7": 1.001,
+    "8": 0.968,
+    "9": 0.967,
+    "10": 1.019,
+    "11": 1.154,
+    "12": 1.264
+  },
+  "drop_contribution_pct": {
+    "food_stores": 25.7,
+    "non_food_stores": 62.8,
+    "non_store": 11.5
+  },
+  "sectors": [
+    {
+      "sector": "all_ex_fuel",
+      "jan_2026_gbp_m_per_week": 8659,
+      "dec_2025_gbp_m_per_week": 11120,
+      "jan_2026_vs_dec_2025_pct": -22.1,
+      "median_jan_drop_2015_2026_pct": -28.1,
+      "median_jan_drop_2001_2026_pct": -29.4,
+      "jan_2026_yoy_pct": 6.6,
+      "dec_2025_yoy_pct": 0.0,
+      "feb_vs_jan_2026_pct": 0.9,
+      "median_feb_vs_jan_2015_2026_pct": 2.4
+    },
+    {
+      "sector": "food_stores",
+      "jan_2026_gbp_m_per_week": 3917,
+      "dec_2025_gbp_m_per_week": 4549,
+      "jan_2026_vs_dec_2025_pct": -13.9,
+      "median_jan_drop_2015_2026_pct": -18.8,
+      "median_jan_drop_2001_2026_pct": -18.8,
+      "jan_2026_yoy_pct": 4.7,
+      "dec_2025_yoy_pct": 2.5,
+      "feb_vs_jan_2026_pct": 1.8,
+      "median_feb_vs_jan_2015_2026_pct": 4.6
+    },
+    {
+      "sector": "non_food_stores",
+      "jan_2026_gbp_m_per_week": 3413,
+      "dec_2025_gbp_m_per_week": 4959,
+      "jan_2026_vs_dec_2025_pct": -31.2,
+      "median_jan_drop_2015_2026_pct": -36.8,
+      "median_jan_drop_2001_2026_pct": -37.1,
+      "jan_2026_yoy_pct": 5.7,
+      "dec_2025_yoy_pct": -2.8,
+      "feb_vs_jan_2026_pct": 1.3,
+      "median_feb_vs_jan_2015_2026_pct": 0.8
+    },
+    {
+      "sector": "clothing",
+      "jan_2026_gbp_m_per_week": 928,
+      "dec_2025_gbp_m_per_week": 1494,
+      "jan_2026_vs_dec_2025_pct": -37.9,
+      "median_jan_drop_2015_2026_pct": -41.4,
+      "median_jan_drop_2001_2026_pct": -41.6,
+      "jan_2026_yoy_pct": 7.8,
+      "dec_2025_yoy_pct": 1.5,
+      "feb_vs_jan_2026_pct": -3.4,
+      "median_feb_vs_jan_2015_2026_pct": -3.5
+    },
+    {
+      "sector": "household_goods",
+      "jan_2026_gbp_m_per_week": 684,
+      "dec_2025_gbp_m_per_week": 688,
+      "jan_2026_vs_dec_2025_pct": -0.6,
+      "median_jan_drop_2015_2026_pct": -7.6,
+      "median_jan_drop_2001_2026_pct": -15.1,
+      "jan_2026_yoy_pct": 3.9,
+      "dec_2025_yoy_pct": -3.8,
+      "feb_vs_jan_2026_pct": -3.8,
+      "median_feb_vs_jan_2015_2026_pct": -1.5
+    },
+    {
+      "sector": "other_stores",
+      "jan_2026_gbp_m_per_week": 1190,
+      "dec_2025_gbp_m_per_week": 1725,
+      "jan_2026_vs_dec_2025_pct": -31.0,
+      "median_jan_drop_2015_2026_pct": -39.9,
+      "median_jan_drop_2001_2026_pct": -38.3,
+      "jan_2026_yoy_pct": 9.7,
+      "dec_2025_yoy_pct": -5.4,
+      "feb_vs_jan_2026_pct": 7.2,
+      "median_feb_vs_jan_2015_2026_pct": 7.5
+    },
+    {
+      "sector": "non_store",
+      "jan_2026_gbp_m_per_week": 1329,
+      "dec_2025_gbp_m_per_week": 1612,
+      "jan_2026_vs_dec_2025_pct": -17.6,
+      "median_jan_drop_2015_2026_pct": -24.3,
+      "median_jan_drop_2001_2026_pct": -24.9,
+      "jan_2026_yoy_pct": 14.6,
+      "dec_2025_yoy_pct": 2.1,
+      "feb_vs_jan_2026_pct": -3.3,
+      "median_feb_vs_jan_2015_2026_pct": -0.8
+    },
+    {
+      "sector": "fuel",
+      "jan_2026_gbp_m_per_week": 754,
+      "dec_2025_gbp_m_per_week": 788,
+      "jan_2026_vs_dec_2025_pct": -4.4,
+      "median_jan_drop_2015_2026_pct": -4.2,
+      "median_jan_drop_2001_2026_pct": -3.8,
+      "jan_2026_yoy_pct": -7.7,
+      "dec_2025_yoy_pct": -6.1,
+      "feb_vs_jan_2026_pct": 5.1,
+      "median_feb_vs_jan_2015_2026_pct": 6.8
+    },
+    {
+      "sector": "alcohol_tobacco_shops",
+      "jan_2026_gbp_m_per_week": 63,
+      "dec_2025_gbp_m_per_week": 83,
+      "jan_2026_vs_dec_2025_pct": -23.7,
+      "median_jan_drop_2015_2026_pct": -42.2,
+      "median_jan_drop_2001_2026_pct": -31.6,
+      "jan_2026_yoy_pct": -6.0,
+      "dec_2025_yoy_pct": -11.6,
+      "feb_vs_jan_2026_pct": -0.1,
+      "median_feb_vs_jan_2015_2026_pct": 12.2
+    },
+    {
+      "sector": "chemists",
+      "jan_2026_gbp_m_per_week": 169,
+      "dec_2025_gbp_m_per_week": 250,
+      "jan_2026_vs_dec_2025_pct": -32.4,
+      "median_jan_drop_2015_2026_pct": -40.8,
+      "median_jan_drop_2001_2026_pct": -41.8,
+      "jan_2026_yoy_pct": 13.1,
+      "dec_2025_yoy_pct": -13.7,
+      "feb_vs_jan_2026_pct": 5.0,
+      "median_feb_vs_jan_2015_2026_pct": 5.2
+    }
+  ]
+}

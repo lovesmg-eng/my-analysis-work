@@ -1,0 +1,17 @@
+Happy New Year. January is normally where shop spending falls off a cliff. Last January, it fell less than in any January since 2001.
+
+Weekly retail sales excluding fuel were £8,659m in January 2026 against £11,120m in December 2025, a fall of 22.1%, or £2,461m less spent every week. The typical January drop is 28.1% (median, 2015 to 2026).
+
+Problem: a smaller January drop can mean two opposite things, a strong January or a weak Christmas. I separated the two by looking at December and January against the same month a year earlier, sector by sector.
+
+Data source: ONS Retail Sales Index Pounds Data, average weekly sales, not seasonally adjusted, November 2026 release published 18 December 2026. https://www.ons.gov.uk/businessindustryandtrade/retailindustry/datasets/poundsdatatotalretailsales
+
+KPIs: January against December weekly sales, the typical January drop since 2001 and since 2015, December and January year on year growth in value and volume, sector January drops against their typical January, and each sector's share of the weekly fall.
+
+Findings: December 2025 was flat, up 0.0% on December 2024, while January 2026 rose 6.6% in value and 5.4% in volume. So both were true: a soft Christmas and a strong January. Non-food stores supplied 62.8% of the weekly fall and clothing fell 37.9%, but household goods barely moved, down 0.6% against a typical 7.6% January drop. Non-store retailing fell 17.6% from December yet rose 14.6% on January 2025, the fastest growth here. Alcohol and tobacco shops fell 23.7%, far less than their typical 42.2% January drop, but were still 6.0% below a year earlier, while chemists rose 13.1% year on year. January is normally the quietest month of the year: weekly sales run at 87.7% of an average month, against 126.4% in December.
+
+Limitations: these are not seasonally adjusted weekly averages, so the number of trading weeks and where Christmas falls move each January. Value figures include price changes, so volume is shown alongside. Great Britain only, and retail only, so pubs, restaurants, gyms and travel sit outside this dataset.
+
+Recommendation: judge January against last January, not against December. The December comparison mostly measures Christmas. The year on year comparison measures the customer.
+
+#NewYear #RetailSales #DataAnalytics #UKEconomy #SeniorDataAnalyst

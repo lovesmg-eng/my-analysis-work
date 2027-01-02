@@ -1,0 +1,9 @@
+Service,Job Role,Filled posts,Vacant posts,Vacancy rate,Turnover rate,Leavers,Hourly Pay,Zero-hours contract - Yes,vacancy_share_pct
+All services,All job roles,1590000,96000,0.062,0.221,320000,14.08,0.21,100.0
+All services,Care worker,740000,56000,0.078,0.282,187000,12.95,0.29,58.333333333333336
+CQC Care only home,All job roles,320000,12000,0.04,0.214,62000,13.33,0.1,12.5
+CQC Care only home,Care worker,148000,6000,0.044,0.265,35000,12.75,0.13,6.25
+CQC Care home with nursing,All job roles,295000,11000,0.039,0.278,73000,14.29,0.1,11.458333333333332
+CQC Care home with nursing,Care worker,140000,5800,0.045,0.318,40000,12.75,0.12,6.041666666666667
+CQC Non-residential,All job roles,580000,52000,0.09,0.235,124000,13.42,0.34,54.166666666666664
+CQC Non-residential,Care worker,360000,39000,0.109,0.286,93000,13.0,0.44,40.625

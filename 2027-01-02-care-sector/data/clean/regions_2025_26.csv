@@ -1,0 +1,10 @@
+region,filled_posts,vacant_posts,vacancy_rate,turnover_rate_la_ind,leavers_la_ind,hourly_pay_la_ind,zero_hours_la_ind
+London,214000,15000,0.073,0.19,32000,14.81,0.34
+East Midlands,145000,9400,0.066,0.232,28000,13.77,0.18
+South East,255000,16000,0.064,0.241,51000,14.27,0.19
+Eastern,172000,10500,0.063,0.233,34000,14.01,0.2
+North West,225000,14000,0.063,0.219,41000,14.03,0.18
+South West,170000,10000,0.06,0.256,37000,14.07,0.15
+Yorkshire and the Humber,158000,8800,0.057,0.227,30000,13.92,0.16
+West Midlands,169000,8800,0.054,0.216,31000,13.77,0.22
+North East,82000,3900,0.049,0.209,14500,13.93,0.17

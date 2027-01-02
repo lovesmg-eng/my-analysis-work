@@ -1,0 +1,15 @@
+Vacancies in adult social care in England fell to 6.2% in 2025/26, with 96,000 vacant posts and 1.59 million filled posts. That is real progress from 10.4% in 2021/22. But turnover is still 22.1%, about 320,000 leavers in the year, so the sector must recruit more than three people for every vacant post just to stand still.
+
+Problem: the headline vacancy rate hides where the pressure sits. I looked at vacancies and turnover by role, service and region.
+
+Data source: Skills for Care, Adult Social Care Workforce Data Set (ASC-WDS) regional and trended data downloads, 2025/26. Source: https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/About-our-data/Data-downloads.aspx
+
+KPIs: filled and vacant posts, vacancy rate, turnover and leavers, vacancy share by role and service, mean hourly pay, zero hours contracts, nationality, and regional vacancy rates including the West Midlands and Worcestershire.
+
+Findings: 81,000 of the 96,000 vacancies, 84.4%, are in direct care. Non-residential care, mainly care at home, holds 52,000 vacancies at a 9.0% rate, against about 4% in care homes. Care workers have a 7.8% vacancy rate and 28.2% turnover, with about 187,000 leavers. Registered manager posts are 10.2% vacant. Care worker mean hourly pay is £12.95 and 29% are on zero hours contracts, rising to 44% in non-residential care. The West Midlands vacancy rate is 5.4% and Worcestershire is 4.4%, both below England, but West Midlands turnover is still 21.6%.
+
+Limitations: ASC-WDS figures are modelled estimates from employer returns and are rounded, so shares are approximate. Regional vacancies sum to 96,400 against 96,000 for England. Vacancy means posts employers are actively recruiting to, not unmet need for care.
+
+Recommendation: judge workforce health on turnover and time to fill in non-residential direct care, not on the headline vacancy rate alone.
+
+#SocialCare #WorkforceData #DataAnalytics #CareSector #SeniorDataAnalyst

@@ -37,6 +37,7 @@ Medical (NHS), finance, cybersecurity and HSE analysis using Python, SQL and pub
 - [2027-01-01-new-year](2027-01-01-new-year/)
 - [2027-01-01-finance](2027-01-01-finance/)
 - [2027-01-01-finance-risk](2027-01-01-finance-risk/)
+- [2027-01-02-care-sector](2027-01-02-care-sector/)
 
 ## Skills
 Python, SQL, Power BI, Tableau, Excel, ETL, data quality, NHS informatics, finance data, health and safety data, cybersecurity data.
